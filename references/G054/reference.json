@@ -1,0 +1,85 @@
+{
+  "id": "G054",
+  "room": "阅读角",
+  "name": "双层波形小吊灯",
+  "category": "灯具",
+  "quantity": "1 盏",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "通顶柜侧临窗悬挂，灯罩上下叠成两个起伏轮廓，下端露短金属杆",
+  "material": "乳白透光罩、黑细线、银色圆顶座",
+  "scale": "比较顶柜横缝与顶座垂距",
+  "method": "车削灯罩，内置暖光与细线",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 2,
+      "box": [
+        782,
+        61,
+        930,
+        469
+      ],
+      "crop": "references/G054/00m02s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m02s.webp",
+      "sha256": "dfb89b5847e40447e32c79b9ae618188166a528b6cc224a8fedb11d021ddd2f8",
+      "pixels": [
+        161,
+        784
+      ]
+    },
+    {
+      "t": 138,
+      "box": [
+        509,
+        293,
+        571,
+        449
+      ],
+      "crop": "references/G054/02m18s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp",
+      "sha256": "805db52db1147b6789515d1c28a78ddfd578acf62ef83955c67dca50f18affc4",
+      "pixels": [
+        68,
+        301
+      ]
+    },
+    {
+      "t": 1,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m01s-入户第一眼.jpg"
+    },
+    {
+      "t": 6,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m06s.webp"
+    },
+    {
+      "t": 7,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m07s.webp"
+    },
+    {
+      "t": 136,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m16s.webp"
+    },
+    {
+      "t": 137,
+      "file": "villa-concept/方案A/原片参考/关键视图/02m17s-沿餐桌向内看.jpg"
+    }
+  ],
+  "role": "主件",
+  "brief": "单细线悬下双层乳白波形灯罩，底端留短杆",
+  "generated": {
+    "file": "references/G054/generated/G054-01.png",
+    "note": "依据玄关和餐厨回看机位保留单线、金属圆顶座、乳白双波轮廓与底部短杆。过曝处的灯罩曲面及吊线长度为推定。",
+    "pixels": [
+      724,
+      2172
+    ],
+    "inputs": [
+      "references/G054/00m02s.png",
+      "references/G054/02m18s.png"
+    ]
+  },
+  "model": "assets/阅读角/G054/asset.json"
+}

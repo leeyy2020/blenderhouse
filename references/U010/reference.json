@@ -1,0 +1,71 @@
+{
+  "id": "U010",
+  "room": "主卧",
+  "name": "窗下软包长凳与圆枕",
+  "category": "家具",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "沿窗底放置，薄黑框架支撑浅色长垫，上有横向圆柱枕，反向机位可见另一侧小摆件",
+  "material": "奶白软包、细黑金属架",
+  "scale": "按窗洞宽和床垫高度比较，反向机位补右端长度",
+  "method": "硬表面支架，分件细分软垫和枕",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 115,
+      "box": [
+        735,
+        476,
+        1000,
+        540
+      ],
+      "crop": "references/U010/01m55s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m55s.webp",
+      "sha256": "3b81c908d3a86e0687373ef1c8240e51f72f9a40da4ed2aaaad5df242a995649",
+      "pixels": [
+        287,
+        124
+      ]
+    },
+    {
+      "t": 107,
+      "box": [
+        431,
+        490,
+        610,
+        538
+      ],
+      "crop": "references/U010/01m47s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m47s.webp",
+      "sha256": "21eaa03f3009dc78dc0883aee27d9764b9dee3a23c4ee4fb3942747e460e2207",
+      "pixels": [
+        194,
+        93
+      ]
+    },
+    {
+      "t": 106,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m46s-从浴室回望床区.jpg"
+    }
+  ],
+  "role": "主件",
+  "brief": "还原长条软包、细黑底架和圆柱枕，借主卫回望镜头核对右端。",
+  "parts": [
+    "U011"
+  ],
+  "generated": {
+    "file": "references/U010/generated/U010-01.png",
+    "note": "依照两个方向露出的坐垫、横置圆柱枕与黑色细腿还原窗下长凳。圆枕靠一侧，框架背面与腿间距为推定，省去玩偶。",
+    "pixels": [
+      2172,
+      724
+    ],
+    "inputs": [
+      "references/U010/01m55s.png",
+      "references/U010/01m47s.png"
+    ]
+  }
+}

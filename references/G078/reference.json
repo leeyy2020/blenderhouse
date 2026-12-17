@@ -1,0 +1,72 @@
+{
+  "id": "G078",
+  "room": "后院",
+  "name": "瓷砖洗手台与百叶柜门",
+  "category": "厨卫",
+  "quantity": "1 座",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "长池末端紧挨后院玻璃门，台面左边探出，下面双扇横百叶柜门。字幕明确为瓷砖砌筑",
+  "material": "浅米台体、白色薄台面、近黑百叶门",
+  "scale": "由双门等分、花池侧墙和台上盆宽度比较",
+  "method": "Blender 砌台与柜门分开，百叶型材阵列",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 24,
+      "box": [
+        311,
+        534,
+        686,
+        664
+      ],
+      "crop": "references/G078/00m24s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m24s-洗手台与平台高差.jpg",
+      "sha256": "e7761e7246698675461cf8e78df049dd500b7f498d3d5a22a265c17ac78a7952",
+      "pixels": [
+        406,
+        250
+      ]
+    },
+    {
+      "t": 22,
+      "box": [
+        449,
+        554,
+        829,
+        685
+      ],
+      "crop": "references/G078/00m22s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m22s.webp",
+      "sha256": "318b36be289c8932118a4dfd0b1219415f40339a31141a011f0b471a1cda52fb",
+      "pixels": [
+        412,
+        253
+      ]
+    },
+    {
+      "t": 19,
+      "box": [
+        774,
+        623,
+        1000,
+        825
+      ],
+      "crop": "references/G078/00m19s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m19s-木平台与长花池.jpg",
+      "sha256": "1b55f23949b939e53f20bbd4f7d93a2dfa0dafb4304d109594bba7520215de89",
+      "pixels": [
+        245,
+        388
+      ]
+    },
+    {
+      "t": 23,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m23s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "固定砌筑洗手台与花池相接"
+}

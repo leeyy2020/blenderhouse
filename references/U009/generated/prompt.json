@@ -1,0 +1,16 @@
+{
+  "id": "U009",
+  "paths": [
+    "references/U009/01m55s.png",
+    "references/U009/01m46s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 is a close view of the translucent white curtain and image 2 shows the full width of the same bedroom window from a distance. Reconstruct one uninterrupted, fully drawn floor-length WHITE sheer gauze curtain hanging in air as a single installed curtain asset, viewed nearly straight on, with evenly spaced long fine vertical folds. Width a little greater than its height. Fine, almost transparent voile, narrow concealed top heading and subtle stitched hem with gently relaxed waves at the lower edge. Soft cool-white cloth with very light gray shading in the folds. Preserve its semi-transparent gauze qualities with variable alpha where light passes through the hanging cloth. The light blue window tint in the photo is environmental, leave the fabric white. No view through to an exterior, no window frame, wall, ceiling, hardware, roller, central opening, drapery swags, lampshade, rod, floor, bench or decor. Show the full uninterrupted hem and top.",
+  "file": "references/U009/generated/U009-01.png",
+  "note": "按窗边白纱帘的连续竖褶和透光感补图。帘头和下摆受吊顶、窗凳遮挡，宽度、褶量及落地高度需按窗洞调整。",
+  "method": "内置 ImageGen",
+  "sha256": "e9cda343825b3b500db2c77f599be39265aaae949140c65fe3a0619a62e86a06",
+  "inputSHA256": [
+    "11d5488e15c78bfaffaa8ca1769347a495b3d8bfbf89826988488329257315df",
+    "2f127aad9744591d3d6e23627fcac66f569cd5ff207bc2c1c33114f278067274"
+  ]
+}

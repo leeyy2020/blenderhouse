@@ -1,0 +1,18 @@
+{
+  "id": "G062",
+  "paths": [
+    "references/G062/02m18s.png",
+    "references/G062/00m07s.png",
+    "references/G062/00m38s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One complete indoor Christmas tree cutout. Images 1 and 2 give its shape and ornamentation, image 3 is a close look from below to identify the darker undersides of the branches. A tall slender irregular cone, width slightly over half its height. Fine, dark forest green needle branches with natural staggered tips. Preserve the slightly right-leaning top twig with a few silvery strands. Tiny restrained warm-white pin lights dotted among the branches and long narrow vertical silver tinsel icicles scattered individually, with a few delicate silver snowflakes. Preserve the dark green texture and open negative spaces between tips. Bottom branches nearly conceal a low, plain dark stand. Product shot from straight ahead, full tip to base. No baubles, stars, red ribbon, presents, decorative pot, furniture, extra garlands, snow, glass floor or surroundings.",
+  "file": "references/G062/generated/G062-01.png",
+  "note": "据两处餐厨回望及井口仰视还原深绿针叶、竖向银饰和暖色灯串。木桌挡住的下层枝梢、树架和灯点数目为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "d9e4df1331f0ba8c4aa166a93f17208b4802e5eb18f33b6a03b3acd926f17cdf",
+  "inputSHA256": [
+    "e6d83175445ae0504ceae2ed7c3df74e0600d8df56738446575a1014a20f8dbb",
+    "aef7d7a136c854683ff3ae2e9ef4a5619dfd6d2472518a0fadf124afd894dc1f",
+    "0646e237087015cb837e9e6cd8df1ef376f392c977f39bf525b5471868555bc4"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "G084",
+  "room": "后院",
+  "name": "壁挂炉下方管线与泵件",
+  "category": "设备",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "机身底部接多根白色包管、黄色管道与红色阀件，靠近绿植的灰盒和绿色泵体局部可见",
+  "material": "白色包覆层、彩色阀件及金属接头",
+  "scale": "按机身底宽、可见管间距定位",
+  "method": "仅建外观，分层曲线管和接头",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 26,
+      "box": [
+        495,
+        408,
+        653,
+        593
+      ],
+      "crop": "references/G084/00m26s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m26s-回看外墙与窗.jpg",
+      "sha256": "d97f4a9b7d0d8b8a54ba25420abf0c439dee705d5025ddc863e593d3b5b32fa5",
+      "pixels": [
+        172,
+        356
+      ]
+    },
+    {
+      "t": 125,
+      "box": [
+        163,
+        636,
+        568,
+        958
+      ],
+      "crop": "references/G084/02m05s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m05s.webp",
+      "sha256": "9dcc37d5edcbb20d5c385dd173e29265d8e147ec612991a372784b08b0fe027b",
+      "pixels": [
+        438,
+        619
+      ]
+    },
+    {
+      "t": 67,
+      "box": [
+        177,
+        646,
+        443,
+        773
+      ],
+      "crop": "references/G084/01m07s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m07s.webp",
+      "sha256": "92a26de7069a2e91dc844c7e55c2342d1093bfa3f49f81b524d16919ef6beeb2",
+      "pixels": [
+        288,
+        245
+      ]
+    },
+    {
+      "t": 27,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m27s.webp"
+    },
+    {
+      "t": 28,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m28s.webp"
+    },
+    {
+      "t": 68,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m08s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "管线只作壁挂设备外形参照"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "G014",
+  "room": "健身区",
+  "name": "黑芯嵌入筒灯",
+  "category": "灯具",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "从玄关过道延至健身区，顶面含单点和双点排列，左侧镜像不计",
+  "material": "白窄边、黑色深杯",
+  "scale": "按相邻顶面风口长度与双灯间隔复核",
+  "method": "嵌入式灯杯实例与射灯光源",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 3,
+      "box": [
+        247,
+        130,
+        315,
+        166
+      ],
+      "crop": "references/G014/00m03s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m03s.webp",
+      "sha256": "c860fab66377e0917505d66a38be507d345cfb8b45e833748e7cdb2a1deef228",
+      "pixels": [
+        75,
+        70
+      ]
+    },
+    {
+      "t": 5,
+      "box": [
+        334,
+        265,
+        784,
+        318
+      ],
+      "crop": "references/G014/00m05s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m05s.webp",
+      "sha256": "5a4351810dc165460ba50da58d96bb642fe6a895689c8981fe2fbf1d4c183c2e",
+      "pixels": [
+        487,
+        103
+      ]
+    },
+    {
+      "t": 4,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m04s-健身区与镜墙.jpg"
+    },
+    {
+      "t": 77,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m17s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "记录嵌入灯位和过道照明"
+}

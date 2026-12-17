@@ -1,0 +1,18 @@
+{
+  "id": "G038",
+  "paths": [
+    "references/G038/02m09s.png",
+    "references/G038/00m10s.png",
+    "references/G038/02m08s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Reconstruct the small vertical botanical print seen in the three reference images. Image 2 gives the best view of the drawn motif, 1 and 3 confirm the framing. Show one complete nearly frontal upright portrait frame with width about .80 times height, a very narrow dark walnut satin rim and a wide warm-white mat. A small muted blush beige rectangular inset with a single very sparse delicate sprig centered slightly left, drawn with hair-thin faded umber lines and a few tiny muted dark leaves and flower heads, stem trailing toward bottom right. Keep the modest scale of the botanical and generous blank space. Subtle paper texture, tiny natural internal shadow in mat. No reflection streak across print, glass glare, lettering, numbers, watermark, label or surroundings.",
+  "file": "references/G038/generated/G038-01.png",
+  "note": "依据近景中留白、粉色底衬和植物细线恢复正视外观。枝叶走势和纸张纹理按可见部分推定。",
+  "method": "内置 ImageGen",
+  "sha256": "570275d71ca4e1700e4189a00ca6a2b30e14fca58ee3a8b3832e22e558c4a43b",
+  "inputSHA256": [
+    "ef0568e79e52638d2dff9ba0129b0d27270c326eaab471535f0dfaf8a23799a6",
+    "ef5bfac6492bbfd2cf92abf0b467e5b7ffa817ad36d58b951423ca3c20e16258",
+    "51c2e715de77186de45eee298bb7cb97c1f6ca891788ab4cd199c8597541e207"
+  ]
+}

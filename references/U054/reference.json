@@ -1,0 +1,68 @@
+{
+  "id": "U054",
+  "room": "主卫",
+  "name": "架上深色瓶插白花",
+  "category": "装饰",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "黑色架顶层，深色药瓶形花器带浅色方标签，露出绿叶和白花",
+  "material": "深棕玻璃、绿色长叶、白色花瓣",
+  "scale": "与墙上控制面板及架宽对照",
+  "method": "剖面旋转瓶体，简化花叶",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 107,
+      "box": [
+        25,
+        487,
+        135,
+        583
+      ],
+      "crop": "references/U054/01m47s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m47s.webp",
+      "sha256": "21eaa03f3009dc78dc0883aee27d9764b9dee3a23c4ee4fb3942747e460e2207",
+      "pixels": [
+        119,
+        185
+      ]
+    },
+    {
+      "t": 106,
+      "box": [
+        60,
+        479,
+        147,
+        570
+      ],
+      "crop": "references/U054/01m46s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m46s-从浴室回望床区.jpg",
+      "sha256": "15954aba1c2d39f0f10d9d6b42d819d2a2c644271754d40db6c8db96c27c3f2c",
+      "pixels": [
+        95,
+        176
+      ]
+    },
+    {
+      "t": 105,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m45s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "复原深棕窄口瓶、方形浅标签、绿叶与白花的轮廓。",
+  "generated": {
+    "file": "references/U054/generated/U054-01.png",
+    "note": "按层架上的暗棕色窄口瓶与白花轮廓补全，浅色标签保留留白。花瓣、叶片数量和背面玻璃厚度由小幅参考图推定。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/U054/01m47s.png",
+      "references/U054/01m46s.png"
+    ]
+  }
+}

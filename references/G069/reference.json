@@ -1,0 +1,80 @@
+{
+  "id": "G069",
+  "room": "后院",
+  "name": "浅色方砖休息区",
+  "category": "户外",
+  "quantity": "1 片",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "伞座与桌椅落在浅色铺地内，靠屋侧和右边衔接木平台",
+  "material": "米白色哑光砖，淡灰窄缝",
+  "scale": "按约 30 ㎡ 后院总面积和木平台内沿扣除范围",
+  "method": "透视匹配砖缝，单独控制铺地标高",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 16,
+      "box": [
+        0,
+        657,
+        542,
+        772
+      ],
+      "crop": "references/G069/00m16s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m16s-院门与铺地分界.jpg",
+      "sha256": "47dc86055ab59bc23b7b2af5a08680f44d37f23addbc887fcc9bd69ef8db082c",
+      "pixels": [
+        586,
+        222
+      ]
+    },
+    {
+      "t": 21,
+      "box": [
+        126,
+        615,
+        984,
+        905
+      ],
+      "crop": "references/G069/00m21s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m21s-遮阳伞下的座位.jpg",
+      "sha256": "b70da0f1ac4befa1ec70a6227e3cbd7811eacb0e974e55c2670b6414ef8a8073",
+      "pixels": [
+        927,
+        558
+      ]
+    },
+    {
+      "t": 15,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m15s.webp"
+    },
+    {
+      "t": 17,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m17s.webp"
+    },
+    {
+      "t": 20,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m20s.webp"
+    },
+    {
+      "t": 22,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m22s.webp"
+    },
+    {
+      "t": 24,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m24s-洗手台与平台高差.jpg"
+    },
+    {
+      "t": 25,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m25s.webp"
+    },
+    {
+      "t": 26,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m26s-回看外墙与窗.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "按铺地边界核对伞座及桌椅落点"
+}

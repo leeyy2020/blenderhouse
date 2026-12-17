@@ -1,0 +1,76 @@
+{
+  "id": "G045",
+  "room": "餐厨",
+  "name": "轨道射灯",
+  "category": "灯具",
+  "quantity": "1 轨，至少 2 头",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "咖啡柜与餐桌之间的黑色顶轨，圆筒灯头一个向下、一个斜射",
+  "material": "哑黑轨道和细圆筒",
+  "scale": "按吊灯长度及同墙柜体分缝推算灯距",
+  "method": "轨道挤出，灯头实例与可调射灯",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 7,
+      "box": [
+        209,
+        238,
+        990,
+        307
+      ],
+      "crop": "references/G045/00m07s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m07s.webp",
+      "sha256": "77af180be91533932cce2496be4dfa227e2039daace691284abe9653176b3137",
+      "pixels": [
+        845,
+        134
+      ]
+    },
+    {
+      "t": 138,
+      "box": [
+        132,
+        215,
+        979,
+        285
+      ],
+      "crop": "references/G045/02m18s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp",
+      "sha256": "805db52db1147b6789515d1c28a78ddfd578acf62ef83955c67dca50f18affc4",
+      "pixels": [
+        916,
+        136
+      ]
+    },
+    {
+      "t": 6,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m06s.webp"
+    },
+    {
+      "t": 128,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp"
+    },
+    {
+      "t": 129,
+      "file": "villa-concept/方案A/原片参考/关键视图/02m09s-窗与玻璃门并排.jpg"
+    },
+    {
+      "t": 135,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m15s.webp"
+    },
+    {
+      "t": 136,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m16s.webp"
+    },
+    {
+      "t": 137,
+      "file": "villa-concept/方案A/原片参考/关键视图/02m17s-沿餐桌向内看.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "按轨道和筒头朝向复现餐桌补光"
+}

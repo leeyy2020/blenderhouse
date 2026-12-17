@@ -1,0 +1,76 @@
+{
+  "id": "U043",
+  "room": "主卫",
+  "name": "手持花洒与混水阀",
+  "category": "厨卫",
+  "quantity": "1 套",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "顶喷下方，矩形控制板带切换钮、扁柄，细长手持喷头向左上斜置，软管自然交叉垂下",
+  "material": "镀铬亮面、银色软管",
+  "scale": "以混水阀面板宽度与坐台上方的软管余量控制比例",
+  "method": "阀体和喷头硬表面分件，曲线扫掠软管",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 100,
+      "box": [
+        433,
+        377,
+        617,
+        674
+      ],
+      "crop": "references/U043/01m40s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m40s.webp",
+      "sha256": "e4d042c1ab647e26a0b5a9bf9a383706310afba0177ba29515b5ea086bd7a159",
+      "pixels": [
+        200,
+        572
+      ]
+    },
+    {
+      "t": 99,
+      "box": [
+        441,
+        353,
+        626,
+        650
+      ],
+      "crop": "references/U043/01m39s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m39s.webp",
+      "sha256": "39f88413a87c9b538751c1f9617c766029aa2fbe2166a0e6892ce40eed45f8c2",
+      "pixels": [
+        201,
+        571
+      ]
+    },
+    {
+      "t": 96,
+      "box": [
+        878,
+        417,
+        1000,
+        636
+      ],
+      "crop": "references/U043/01m36s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m36s.webp",
+      "sha256": "71c2d4c8245c44d59ee009cb40cf4a59feacf1c6a5a3b0951b44c0cf2bf5fa3d",
+      "pixels": [
+        132,
+        422
+      ]
+    },
+    {
+      "t": 97,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m37s-淋浴区与浴缸.jpg"
+    },
+    {
+      "t": 98,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m38s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "手持花洒和阀体随淋浴墙布置，软管高度参照坐台。"
+}

@@ -1,0 +1,94 @@
+{
+  "id": "G017",
+  "room": "餐厨",
+  "name": "岛台白色弯龙头与圆盆",
+  "category": "厨卫",
+  "quantity": "1 套",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "圆弧白龙头位于小圆盆边，近侧有短控制杆。与窗下镀铬龙头分开建",
+  "material": "白色半哑光龙头与同色台下盆",
+  "scale": "以圆盆直径、岛台进深和龙头拱高互校",
+  "method": "曲线放样龙头，车削盆体并开台面孔",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已随主件制作",
+  "refs": [
+    {
+      "t": 8,
+      "box": [
+        590,
+        428,
+        780,
+        534
+      ],
+      "crop": "references/G017/00m08s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m08s-岛台与餐桌.jpg",
+      "sha256": "086d54378dc21c4ee4d7210e2b5d08546038cf8a2c83542a742cf3a7736fb919",
+      "pixels": [
+        206,
+        205
+      ]
+    },
+    {
+      "t": 129,
+      "box": [
+        171,
+        475,
+        299,
+        565
+      ],
+      "crop": "references/G017/02m09s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/02m09s-窗与玻璃门并排.jpg",
+      "sha256": "003af3580e8eb8bb27e3740a7991fcf58c790378a92194ca17ff6de96922b187",
+      "pixels": [
+        139,
+        173
+      ]
+    },
+    {
+      "t": 128,
+      "box": [
+        373,
+        470,
+        456,
+        550
+      ],
+      "crop": "references/G017/02m08s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp",
+      "sha256": "e9afc623734fe558e3318d781f20f0cfba601a3b143ac67ed24008e399bb90cd",
+      "pixels": [
+        91,
+        154
+      ]
+    },
+    {
+      "t": 135,
+      "box": [
+        0,
+        743,
+        131,
+        809
+      ],
+      "crop": "references/G017/02m15s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m15s.webp",
+      "sha256": "dbd1ccb9fa26f0a98f7ef4eaddf91cb8cddf793ba2026f83be55c6493df7fbac",
+      "pixels": [
+        142,
+        128
+      ]
+    },
+    {
+      "t": 9,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m09s.webp"
+    },
+    {
+      "t": 10,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp"
+    }
+  ],
+  "parent": "G016",
+  "role": "随件",
+  "brief": "白色弯龙头与小圆盆随岛台开孔定位",
+  "model": "assets/餐厨/G016/asset.json"
+}

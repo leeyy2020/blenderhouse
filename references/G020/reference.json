@@ -1,0 +1,146 @@
+{
+  "id": "G020",
+  "room": "餐厨",
+  "name": "弧背软包餐椅",
+  "category": "家具",
+  "quantity": "4 把",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "长桌两侧各两把，无扶手，背板环抱，椅背下缘与软垫留缝，细腿延至椅背外侧",
+  "material": "米灰细格织物、灰褐金属腿、黑脚套",
+  "scale": "由座面与桌底距离、同侧两椅中心距定比例",
+  "method": "Pixal3D 辅助造型，Blender 重做椅架和织纹后实例化",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 8,
+      "box": [
+        87,
+        544,
+        392,
+        765
+      ],
+      "crop": "references/G020/00m08s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m08s-岛台与餐桌.jpg",
+      "sha256": "086d54378dc21c4ee4d7210e2b5d08546038cf8a2c83542a742cf3a7736fb919",
+      "pixels": [
+        331,
+        425
+      ]
+    },
+    {
+      "t": 138,
+      "box": [
+        635,
+        642,
+        911,
+        917
+      ],
+      "crop": "references/G020/02m18s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp",
+      "sha256": "805db52db1147b6789515d1c28a78ddfd578acf62ef83955c67dca50f18affc4",
+      "pixels": [
+        299,
+        529
+      ]
+    },
+    {
+      "t": 129,
+      "box": [
+        65,
+        589,
+        403,
+        825
+      ],
+      "crop": "references/G020/02m09s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/02m09s-窗与玻璃门并排.jpg",
+      "sha256": "003af3580e8eb8bb27e3740a7991fcf58c790378a92194ca17ff6de96922b187",
+      "pixels": [
+        366,
+        454
+      ]
+    },
+    {
+      "t": 137,
+      "box": [
+        0,
+        601,
+        1000,
+        825
+      ],
+      "crop": "references/G020/02m17s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/02m17s-沿餐桌向内看.jpg",
+      "sha256": "a5b42a52d6a0e3448b4edbb69ce2c06cfa61819618736b31e76310ab4edc6d5a",
+      "pixels": [
+        1080,
+        431
+      ]
+    },
+    {
+      "t": 6,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m06s.webp"
+    },
+    {
+      "t": 7,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m07s.webp"
+    },
+    {
+      "t": 9,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m09s.webp"
+    },
+    {
+      "t": 10,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp"
+    },
+    {
+      "t": 11,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m11s.webp"
+    },
+    {
+      "t": 12,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m12s-餐桌、院门与楼梯.jpg"
+    },
+    {
+      "t": 13,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m13s.webp"
+    },
+    {
+      "t": 128,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp"
+    },
+    {
+      "t": 135,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m15s.webp"
+    },
+    {
+      "t": 136,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m16s.webp"
+    },
+    {
+      "t": 139,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m19s.webp"
+    },
+    {
+      "t": 140,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m20s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "弧背与座垫间留缝，金属细腿沿椅背外侧上伸",
+  "generated": {
+    "file": "references/G020/generated/G020-01.png",
+    "note": "由椅背与侧面推定餐桌遮挡的座面和前腿。优先核对椅背外侧支杆，织纹密度与管径以原片为准。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/G020/00m08s.png",
+      "references/G020/02m18s.png",
+      "references/G020/02m09s.png"
+    ]
+  },
+  "model": "assets/餐厨/G020/asset.json"
+}

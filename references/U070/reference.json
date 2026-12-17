@@ -1,0 +1,52 @@
+{
+  "id": "U070",
+  "room": "次卧",
+  "name": "半高窗与白纱帘",
+  "category": "建筑",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "方案补绘",
+  "notes": "书桌和床上方的采光窗，补绘内景可见竖向分格，纱帘落到桌面稍上方",
+  "material": "浅窗框、透光白纱",
+  "scale": "按补绘图窗台与桌面高差估算窗洞",
+  "method": "参数化窗框，单独建立纱帘褶皱",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": "J18",
+      "box": [
+        432,
+        199,
+        930,
+        547
+      ],
+      "crop": "references/U070/design-J18.png",
+      "file": "villa-concept/方案A/原片层级校准稿/18-二层次卧补绘.jpg",
+      "sha256": "1ddb42c2dcffbfd59a33a5f77df89df6f205ed13bc46fa73f11e18879b723941",
+      "pixels": [
+        541,
+        505
+      ]
+    },
+    {
+      "t": "J04",
+      "box": [
+        565,
+        840,
+        759,
+        871
+      ],
+      "crop": "references/U070/design-J04.png",
+      "file": "villa-concept/方案A/原片层级校准稿/04-二层套房俯视.jpg",
+      "sha256": "59df9ee783bd3761c97b6667311d765c48b72217fe0f0786fffd74168f0c7a37",
+      "pixels": [
+        221,
+        44
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "窗洞与短纱帘仅见于补绘，保留采光意向待确认。"
+}

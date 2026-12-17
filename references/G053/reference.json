@@ -1,0 +1,54 @@
+{
+  "id": "G053",
+  "room": "一层楼梯",
+  "name": "梯后插枝与小台面",
+  "category": "植物",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "隔断前小台面上可见透明花器与龟背竹叶，和院门另一侧落地水培分开",
+  "material": "绿叶、透明玻璃，浅木台边",
+  "scale": "参照首段踏步和隔断边框",
+  "method": "枝叶复用 G039，独立摆位",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已随主件制作",
+  "refs": [
+    {
+      "t": 12,
+      "box": [
+        627,
+        502,
+        749,
+        615
+      ],
+      "crop": "references/G053/00m12s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m12s-餐桌、院门与楼梯.jpg",
+      "sha256": "ddeef240d93d51137a545bf486039397a4251fbd02d9fc12c7707590c0a59d7b",
+      "pixels": [
+        132,
+        218
+      ]
+    },
+    {
+      "t": 11,
+      "box": [
+        804,
+        502,
+        929,
+        610
+      ],
+      "crop": "references/G053/00m11s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m11s.webp",
+      "sha256": "602bb15fedf40a55ab72fcc7017b7d672de0ddb491f570f82ed3f02d8cf77440",
+      "pixels": [
+        136,
+        209
+      ]
+    }
+  ],
+  "parent": "G039",
+  "role": "随件",
+  "brief": "复用水培叶片，梯后小台面单独摆放一瓶",
+  "model": "assets/餐厨/G039/asset.json"
+}

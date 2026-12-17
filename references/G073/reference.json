@@ -1,0 +1,76 @@
+{
+  "id": "G073",
+  "room": "后院",
+  "name": "伞后黑色条形墙件",
+  "category": "灯具",
+  "quantity": "1 件",
+  "priority": "B",
+  "evidence": "多视角推定",
+  "notes": "伞后浅色墙上有细长黑条，靠近墙顶。用途可能是壁灯，未见点亮",
+  "material": "深色窄长条、边缘平直",
+  "scale": "按墙顶至桌面间距和相邻花池宽度定位",
+  "method": "简化条形外壳，发光单独控制",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 15,
+      "box": [
+        393,
+        482,
+        545,
+        501
+      ],
+      "crop": "references/G073/00m15s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m15s.webp",
+      "sha256": "54b166614af7f73f93672ec70506f0afcd4991fe4cbad46b3598068c737e57dd",
+      "pixels": [
+        165,
+        37
+      ]
+    },
+    {
+      "t": 21,
+      "box": [
+        288,
+        476,
+        443,
+        500
+      ],
+      "crop": "references/G073/00m21s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m21s-遮阳伞下的座位.jpg",
+      "sha256": "b70da0f1ac4befa1ec70a6227e3cbd7811eacb0e974e55c2670b6414ef8a8073",
+      "pixels": [
+        168,
+        47
+      ]
+    },
+    {
+      "t": 20,
+      "box": [
+        248,
+        477,
+        407,
+        498
+      ],
+      "crop": "references/G073/00m20s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m20s.webp",
+      "sha256": "7c630a885bf43ca675c15b4dbeda577778d2792bd386956ba3b39517c2c9e339",
+      "pixels": [
+        173,
+        42
+      ]
+    },
+    {
+      "t": 16,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m16s-院门与铺地分界.jpg"
+    },
+    {
+      "t": 17,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m17s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "伞后墙面黑条疑似灯具，点亮状态待核"
+}

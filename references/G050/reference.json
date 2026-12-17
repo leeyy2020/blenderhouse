@@ -1,0 +1,76 @@
+{
+  "id": "G050",
+  "room": "一层楼梯",
+  "name": "浅灰折板楼梯",
+  "category": "建筑",
+  "quantity": "1 段可见",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "由黑柱旁起步，踏面与踢面同色，底板转为斜切。上段转折及楼板位置待交叉校验",
+  "material": "浅灰细颗粒石材质感",
+  "scale": "依据连续踏面间隔与黑柱底端立面校正",
+  "method": "Blender 参数化踏步及斜底板",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 12,
+      "box": [
+        558,
+        461,
+        1000,
+        732
+      ],
+      "crop": "references/G050/00m12s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m12s-餐桌、院门与楼梯.jpg",
+      "sha256": "ddeef240d93d51137a545bf486039397a4251fbd02d9fc12c7707590c0a59d7b",
+      "pixels": [
+        478,
+        521
+      ]
+    },
+    {
+      "t": 11,
+      "box": [
+        729,
+        520,
+        1000,
+        736
+      ],
+      "crop": "references/G050/00m11s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m11s.webp",
+      "sha256": "602bb15fedf40a55ab72fcc7017b7d672de0ddb491f570f82ed3f02d8cf77440",
+      "pixels": [
+        293,
+        416
+      ]
+    },
+    {
+      "t": 14,
+      "box": [
+        687,
+        646,
+        981,
+        830
+      ],
+      "crop": "references/G050/00m14s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m14s.webp",
+      "sha256": "a7010a041af02d8b24fda1b979affada0d7c911f5fc653429fa253b1572335a1",
+      "pixels": [
+        319,
+        354
+      ]
+    },
+    {
+      "t": 10,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp"
+    },
+    {
+      "t": 13,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m13s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "核对首级宽度与梯段坡度"
+}

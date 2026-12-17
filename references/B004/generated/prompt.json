@@ -1,0 +1,18 @@
+{
+  "id": "B004",
+  "paths": [
+    "references/B004/01m05s.png",
+    "references/B004/01m04s.png",
+    "references/B004/01m24s.png"
+  ],
+  "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Isolate the large plain rectangular woven floor rug only, fully unrolled, with ALL FOUR square corners visible. Image 1 shows its overall color and proportions, image 2 the edge and border and image 3 the weave. The broad face is a near-solid pale oatmeal beige, with a very subtle mottled fine tight low loop woven texture. A flat slightly lighter narrow band runs around the full perimeter, finished with a very fine cord binding. The whole rug is very thin and sits completely level. Use a high near-overhead oblique view, the long side roughly horizontal and turned about 12 degrees, a long to short side ratio around 1.45. Clearly reveal the woven surface and thin near edge. No patterns, fringe, pile tufts, fold, curls, daisy pillow, coffee table, greenery or sofa. Transparent alpha beyond all four edges.",
+  "file": "references/B004/generated/B004-01.png",
+  "note": "依据近景补全浅燕麦色细圈织面、浅边带和锁边。四角未同时入镜，长宽比与背面厚度为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "9cdc5046436318780158054edc07b44d938946b6bbb8380dd8958a4e464aeed0",
+  "inputSHA256": [
+    "2138f553d696a06531bae4316ccf61321e2ed4ba6349736f09de78b57906469a",
+    "1ed85358aa4157a72cc1c3207007ab171b535a31a7572f09b1f238244330d97d",
+    "0010c4d6e380f6ff6d1006b904e86c2ccec357d60e8bccf9bbad76d0a050b63f"
+  ]
+}

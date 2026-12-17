@@ -1,0 +1,121 @@
+{
+  "id": "B001",
+  "room": "地下客厅",
+  "name": "奶油色三座模块沙发",
+  "category": "家具",
+  "quantity": "1 组",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "背靠照片墙一侧，面向投影幕。三段宽坐包和低靠背各自分缝，扶手前端向下圆收，底座内缩。",
+  "material": "暖象牙白细绒面，同色滚边与浅压缝",
+  "scale": "用俯拍地毯长边和三段坐宽核对总宽，侧视图依手柄和边几定扶手高度",
+  "method": "Pixal3D 试轮廓，Blender 分件细分、雕刻受压面和缝线",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 34,
+      "box": [
+        0,
+        546,
+        681,
+        772
+      ],
+      "crop": "references/B001/00m34s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg",
+      "sha256": "aeae64fded0215ec9b24f7d25a710a48e8de1baf4e06639b5bab34672f724df5",
+      "pixels": [
+        736,
+        435
+      ]
+    },
+    {
+      "t": 52,
+      "box": [
+        0,
+        552,
+        484,
+        772
+      ],
+      "crop": "references/B001/00m52s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+      "sha256": "991962f29c642d913350dc54ced18eea09f39efc55af2ad2cfcb67ea2509ab7f",
+      "pixels": [
+        523,
+        424
+      ]
+    },
+    {
+      "t": 40,
+      "box": [
+        0,
+        651,
+        1000,
+        1000
+      ],
+      "crop": "references/B001/00m40s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m40s-从高处俯看客厅.jpg",
+      "sha256": "cefc460bd2a0f8ef0745f7d76810d6a3290dba9b8649f527316efb009c743562",
+      "pixels": [
+        1080,
+        671
+      ]
+    },
+    {
+      "t": 45,
+      "box": [
+        0,
+        618,
+        1000,
+        1000
+      ],
+      "crop": "references/B001/00m45s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m45s.webp",
+      "sha256": "bab9272741484fec63ae73f44b093462bc6a2d83968598b919af2d70e0087a58",
+      "pixels": [
+        1080,
+        734
+      ]
+    },
+    {
+      "t": 31,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m31s.webp"
+    },
+    {
+      "t": 33,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp"
+    },
+    {
+      "t": 66,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m06s.webp"
+    },
+    {
+      "t": 83,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m23s.webp"
+    },
+    {
+      "t": 84,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m24s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "先还原三段坐包、低靠背和内收底座，左扶手受遮挡，可按右侧轮廓补全。",
+  "parts": [
+    "B002",
+    "B003"
+  ],
+  "generated": {
+    "file": "references/B001/generated/B001-01.png",
+    "note": "参考三段坐包和细滚边补出被枝叶挡住的左扶手。左右对称、靠背分缝和底座厚度属于推定，抱枕另列。",
+    "pixels": [
+      1536,
+      1024
+    ],
+    "inputs": [
+      "references/B001/00m34s.png",
+      "references/B001/00m52s.png",
+      "references/B001/00m40s.png"
+    ]
+  }
+}

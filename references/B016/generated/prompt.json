@@ -1,0 +1,16 @@
+{
+  "id": "B016",
+  "paths": [
+    "references/B016/00m31s.png",
+    "references/B016/00m33s.png"
+  ],
+  "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. This single decorative arrangement consists of ONE squat angular black bud vase holding sparse asymmetrical bare branches. Use image 1 for the entire frontal silhouette and image 2 for the side view. Match the small very dark charcoal ceramic vessel at bottom center, a compact diamond profile with a tiny round neck, sloped shoulders, widest around the upper middle then tapered down to a short flat foot. Vessel height is around one quarter the whole arrangement. Two or three dark tan branching twigs fan widely, one arches left almost horizontally and one rises diagonally to upper right. Very thin natural branchlets with scattered tiny subdued beige dry seed buds, mostly bare with abundant space between branches. Render sharp hairline branch contours and complete tips with alpha. Straight front view with the faintest downward tilt. No leaves, large flowers, lamps, books, cabinet or framed photos.",
+  "file": "references/B016/generated/B016-01.png",
+  "note": "保留矮扁黑色花器、小口与左右不等高疏枝。原片枝梢与照片墙重叠，分枝位置和苞点密度按相邻帧推定。",
+  "method": "内置 ImageGen",
+  "sha256": "a2da5f458601a2cb67f17c8dff978574bb5e217561b6a1183647a3773d6b182b",
+  "inputSHA256": [
+    "64ddfc6c822970e92d9acba61ec0e71dd4f8c3e153c92430735aaa87dabee73d",
+    "e86ee3edb5168c59dadaa33cae5391b6491d405fb440838cedb1adbb66d7c46e"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "U052",
+  "room": "主卫",
+  "name": "门旁黑色三层架",
+  "category": "家具",
+  "quantity": "1 座",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "从卫浴回望套房，推拉门左侧靠墙放置。上下三层薄板，最左端被画面截断",
+  "material": "细黑方管、黑色薄板",
+  "scale": "用下层高篮和中层浅篮估算层间净高",
+  "method": "参数化框架和层板",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 106,
+      "box": [
+        0,
+        548,
+        186,
+        758
+      ],
+      "crop": "references/U052/01m46s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m46s-从浴室回望床区.jpg",
+      "sha256": "15954aba1c2d39f0f10d9d6b42d819d2a2c644271754d40db6c8db96c27c3f2c",
+      "pixels": [
+        201,
+        404
+      ]
+    },
+    {
+      "t": 105,
+      "box": [
+        0,
+        483,
+        194,
+        682
+      ],
+      "crop": "references/U052/01m45s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m45s.webp",
+      "sha256": "91591b74bdd92b4b0f60415089d24ec6e55fe682a9c6e61200369d14d6dab442",
+      "pixels": [
+        210,
+        383
+      ]
+    },
+    {
+      "t": 107,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m47s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "还原黑色方管支架与三层薄板，画面左端截断，架宽待核。",
+  "generated": {
+    "file": "references/U052/generated/U052-01.png",
+    "note": "依照门侧三层薄板及右端细黑立柱还原空架，原片左侧和背部被切出画面，宽度与后柱位置属推定，去除收纳篮。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/U052/01m46s.png",
+      "references/U052/01m45s.png"
+    ]
+  }
+}

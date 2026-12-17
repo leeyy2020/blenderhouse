@@ -1,0 +1,68 @@
+{
+  "id": "G088",
+  "room": "后院",
+  "name": "外墙通透雨棚",
+  "category": "建筑",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "从伞下回望可见深色梁柱与分格顶板，侧墙以外部分可能属于邻户，边界待核",
+  "material": "灰褐型材，半透明顶板",
+  "scale": "依外墙窗顶、花池侧立柱和梁跨投影核对",
+  "method": "参数化梁格与透光板",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 22,
+      "box": [
+        4,
+        201,
+        734,
+        371
+      ],
+      "crop": "references/G088/00m22s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m22s.webp",
+      "sha256": "318b36be289c8932118a4dfd0b1219415f40339a31141a011f0b471a1cda52fb",
+      "pixels": [
+        789,
+        328
+      ]
+    },
+    {
+      "t": 19,
+      "box": [
+        206,
+        0,
+        1000,
+        252
+      ],
+      "crop": "references/G088/00m19s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m19s-木平台与长花池.jpg",
+      "sha256": "1b55f23949b939e53f20bbd4f7d93a2dfa0dafb4304d109594bba7520215de89",
+      "pixels": [
+        858,
+        484
+      ]
+    },
+    {
+      "t": 24,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m24s-洗手台与平台高差.jpg"
+    },
+    {
+      "t": 26,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m26s-回看外墙与窗.jpg"
+    },
+    {
+      "t": 27,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m27s.webp"
+    },
+    {
+      "t": 28,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m28s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "记录雨棚分格和投影方向，邻户边界待核"
+}

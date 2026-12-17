@@ -1,0 +1,18 @@
+{
+  "id": "B007",
+  "paths": [
+    "references/B007/01m23s.png",
+    "references/B007/01m06s.png",
+    "references/B007/00m55s.png"
+  ],
+  "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Isolate only the clear cylindrical flower vase. Reference 1 shows the bottom thickness and water line, 2 and 3 the upright form. This is one unadorned nearly straight-sided clear colorless glass cylinder about 2.65 times as tall as its outside diameter. Open circular lip with a thin smooth rolled edge, straight walls and a substantially heavier transparent glass foot integral with the cylinder. Water fills the lower half, a subtle elliptical meniscus. Keep it upright, sightline slightly above the rim, no flowers, foliage, sticks or stems in this asset. Use narrow natural reflected bands along both edges, soft optical refraction, much of the glass and water translucent, distinct thick foot clearly visible, genuine transparent alpha around the cutout. No black table or other scene reflections.",
+  "file": "references/B007/generated/B007-01.png",
+  "note": "依据瓶底折射、水线和侧视比例补出直筒清玻璃瓶。瓶口被枝叶遮住，厚度为推定，绿枝随件另配。",
+  "method": "内置 ImageGen",
+  "sha256": "f5c4b6482a451923cae8a866f156c6160450c82202f016fba2542eb55a35b0d8",
+  "inputSHA256": [
+    "04b4949bec3120c00beeea4e805a45f13dff2d6b8c6d9710172cf973b43413b0",
+    "836bf3a3bbf83d253b273f55cb177d065a8fc72278c74fdd7757e4a983db7d62",
+    "7efb49a8523c8d67f8149de8dee9819d994215f2ce16eab1ed94fd1e01f3fb8f"
+  ]
+}

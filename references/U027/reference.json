@@ -1,0 +1,64 @@
+{
+  "id": "U027",
+  "room": "衣帽间",
+  "name": "条形空调风口",
+  "category": "设备",
+  "quantity": "至少 2 处",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "梳妆柜前与穿衣镜上方各有一处长条格栅，送回风方向待核",
+  "material": "白色窄边框、深色平行缝",
+  "scale": "比对吊顶缝与柜面宽度",
+  "method": "格栅叶片阵列",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 91,
+      "box": [
+        102,
+        203,
+        661,
+        254
+      ],
+      "crop": "references/U027/01m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m31s.webp",
+      "sha256": "69a586c5dc988ef2655baa1623f4bee932be1592666a250ca90961f2c6740304",
+      "pixels": [
+        604,
+        99
+      ]
+    },
+    {
+      "t": 112,
+      "box": [
+        153,
+        125,
+        362,
+        200
+      ],
+      "crop": "references/U027/01m52s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m52s.webp",
+      "sha256": "b842997736b9e21e87574ede2ce4edc762715f6a967fc1b0220b16d481769dd3",
+      "pixels": [
+        226,
+        144
+      ]
+    },
+    {
+      "t": 88,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m28s.webp"
+    },
+    {
+      "t": 89,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m29s-衣帽间旁的玻璃门.jpg"
+    },
+    {
+      "t": 90,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m30s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "两处长条风口用于校对吊顶与高柜的交界。"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "U057",
+  "room": "主卫",
+  "name": "窗帘与淋浴墙顶暗藏灯带",
+  "category": "灯具",
+  "quantity": "2 段可见",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "窗帘顶端横向暖光，右侧淋浴凹墙另有一段，转角连接关系待核",
+  "material": "连续暖白间接光",
+  "scale": "按窗墙宽度和淋浴区墙槽内宽分别确定",
+  "method": "独立灯槽和线形面光，分别调光",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 101,
+      "box": [
+        0,
+        113,
+        996,
+        190
+      ],
+      "crop": "references/U057/01m41s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m41s.webp",
+      "sha256": "0f2b442740eb27c5fed92ba708cd09102310a3e620c0ee9adc2d23bb4220c95c",
+      "pixels": [
+        1076,
+        149
+      ]
+    },
+    {
+      "t": 96,
+      "box": [
+        697,
+        138,
+        1000,
+        224
+      ],
+      "crop": "references/U057/01m36s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m36s.webp",
+      "sha256": "71c2d4c8245c44d59ee009cb40cf4a59feacf1c6a5a3b0951b44c0cf2bf5fa3d",
+      "pixels": [
+        328,
+        167
+      ]
+    },
+    {
+      "t": 93,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m33s-从门口看浴室.jpg"
+    },
+    {
+      "t": 97,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m37s-淋浴区与浴缸.jpg"
+    },
+    {
+      "t": 123,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m03s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "窗帘和淋浴墙上缘分别保留暖色间接照明。"
+}

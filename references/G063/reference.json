@@ -1,0 +1,110 @@
+{
+  "id": "G063",
+  "room": "后院",
+  "name": "偏心悬臂遮阳伞",
+  "category": "户外",
+  "quantity": "1 把",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "立柱和配重在休息区侧边，双层伞布向圆桌伸出，金属伞骨下可见圆形连接件",
+  "material": "沙色布面、浅灰支杆、黑灰配重底座",
+  "scale": "用墙高和圆桌周围三把椅子的覆盖范围核对跨度",
+  "method": "分片布面配曲线伞骨，独立底座与铰接臂",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 21,
+      "box": [
+        0,
+        323,
+        815,
+        462
+      ],
+      "crop": "references/G063/00m21s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m21s-遮阳伞下的座位.jpg",
+      "sha256": "b70da0f1ac4befa1ec70a6227e3cbd7811eacb0e974e55c2670b6414ef8a8073",
+      "pixels": [
+        881,
+        268
+      ]
+    },
+    {
+      "t": 15,
+      "box": [
+        0,
+        354,
+        608,
+        661
+      ],
+      "crop": "references/G063/00m15s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m15s.webp",
+      "sha256": "54b166614af7f73f93672ec70506f0afcd4991fe4cbad46b3598068c737e57dd",
+      "pixels": [
+        657,
+        591
+      ]
+    },
+    {
+      "t": 24,
+      "box": [
+        0,
+        0,
+        1000,
+        263
+      ],
+      "crop": "references/G063/00m24s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m24s-洗手台与平台高差.jpg",
+      "sha256": "e7761e7246698675461cf8e78df049dd500b7f498d3d5a22a265c17ac78a7952",
+      "pixels": [
+        1080,
+        505
+      ]
+    },
+    {
+      "t": 20,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m20s.webp"
+    },
+    {
+      "t": 22,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m22s.webp"
+    },
+    {
+      "t": 23,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m23s.webp"
+    },
+    {
+      "t": 25,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m25s.webp"
+    },
+    {
+      "t": 26,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m26s-回看外墙与窗.jpg"
+    },
+    {
+      "t": 27,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m27s.webp"
+    },
+    {
+      "t": 28,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m28s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "悬臂支杆与偏置底座，双层伞面下露出金属骨架",
+  "generated": {
+    "file": "references/G063/generated/G063-01.png",
+    "note": "以第 21 秒确定伞帽与伞骨，第 15 秒确定侧柱及配重。伞面远端角、背部铰链和被遮挡的底座轮廓为推定。",
+    "pixels": [
+      1587,
+      991
+    ],
+    "inputs": [
+      "references/G063/00m21s.png",
+      "references/G063/00m15s.png",
+      "references/G063/00m24s.png"
+    ]
+  },
+  "model": "assets/后院/G063/asset.json"
+}

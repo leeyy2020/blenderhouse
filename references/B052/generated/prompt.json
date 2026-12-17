@@ -1,0 +1,16 @@
+{
+  "id": "B052",
+  "paths": [
+    "references/B052/00m38s.png",
+    "references/B052/00m37s.png"
+  ],
+  "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Show just the single right-hand study chair cropped beneath the table in both references, pulled clear of all obstructions. Reference 1 shows the pale open-weave cane insert in the back with a dark perimeter, reference 2 shows the dark seat and polished tubular support. Render a full armless chair in a slightly elevated front three-quarter product shot. Its gently reclined, slightly rounded rectangular back is warm light natural rattan cane panel with regularly spaced open holes, edged by a slim very dark brown wood frame. The seat is a separate softly rounded slim dark espresso padded rectangle with a subtly curved front edge. Leave a gap between the seat and backrest. Slender chrome tubular supports trace the sides of the seat, curve down at the front and run back along the floor to form a single stable cantilever frame. Precisely show connections and footprints. No tabletop, other chair, wall, railing, slatted back, armrests, decorative props or added logos.",
+  "file": "references/B052/generated/B052-01.png",
+  "note": "实拍可见浅色网孔靠背、深色框和坐垫，座下露出少量亮色弯管。靠背上部、悬臂支架及落地形态为推定，需进一步核对。",
+  "method": "内置 ImageGen",
+  "sha256": "4c3f3cd160e5fe3d0e483cf135acd83a2ea52d95b12d0d33baec4e70f1927e88",
+  "inputSHA256": [
+    "947188044d035cfc0166bd60edbb6a5c80aeb52b430e351b6baf98d1d904565b",
+    "0598de608cd880b0cdc83590e1e008e5d93083a2a230d6d8e919624409919728"
+  ]
+}

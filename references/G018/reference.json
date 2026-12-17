@@ -1,0 +1,82 @@
+{
+  "id": "G018",
+  "room": "餐厨",
+  "name": "轨道式圆插座",
+  "category": "设备",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "岛台朝向木桌的立面，横槽上至少四个圆形模块，右侧留空轨",
+  "material": "白色壳体、细金属槽",
+  "scale": "由岛台厚边高度和圆盘中心距定位",
+  "method": "阵列圆盘与插孔，独立横槽",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已随主件制作",
+  "refs": [
+    {
+      "t": 129,
+      "box": [
+        59,
+        553,
+        286,
+        584
+      ],
+      "crop": "references/G018/02m09s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/02m09s-窗与玻璃门并排.jpg",
+      "sha256": "003af3580e8eb8bb27e3740a7991fcf58c790378a92194ca17ff6de96922b187",
+      "pixels": [
+        246,
+        61
+      ]
+    },
+    {
+      "t": 69,
+      "box": [
+        0,
+        449,
+        310,
+        503
+      ],
+      "crop": "references/G018/01m09s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m09s.webp",
+      "sha256": "7a3615836e267cbb0033c4d6972860d8a5cbe1c4f46390ad67136bf2b6a78ae1",
+      "pixels": [
+        335,
+        104
+      ]
+    },
+    {
+      "t": 128,
+      "box": [
+        242,
+        546,
+        483,
+        580
+      ],
+      "crop": "references/G018/02m08s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp",
+      "sha256": "e9afc623734fe558e3318d781f20f0cfba601a3b143ac67ed24008e399bb90cd",
+      "pixels": [
+        261,
+        66
+      ]
+    },
+    {
+      "t": 10,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp"
+    },
+    {
+      "t": 70,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m10s.webp"
+    },
+    {
+      "t": 71,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m11s.webp"
+    }
+  ],
+  "parent": "G016",
+  "role": "随件",
+  "brief": "轨道嵌在朝向木桌的厚边，保留圆形模块",
+  "model": "assets/餐厨/G016/asset.json"
+}

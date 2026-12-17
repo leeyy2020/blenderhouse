@@ -1,0 +1,16 @@
+{
+  "id": "U052",
+  "paths": [
+    "references/U052/01m46s.png",
+    "references/U052/01m45s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the height and right edge of the slim black metal three-tier storage rack next to a bathroom door. Image 2 supports its shape and vertical spacing. Reconstruct the empty open-frame shelving unit alone, at a lightly elevated right-front three-quarter view. Compact and upright proportions, about 1.65 times as tall as wide, shelf depth roughly two thirds of the width. Precisely THREE flat matte-black thin rectangular solid shelves in total: top board, middle board, bottom board very close to the ground. Two generous open bays of similar height separated by the middle shelf, bottom bay slightly taller. FOUR slender straight black square-section corner posts connect the shelves, flush edges, no protrusions above the top shelf. Very slim black base rail at the bottom, no decorative trim. Keep both sides and the back completely open and transparent. No baskets, handles, flowers, wall or glass door, white blocks, extra shelves, drawer, wire mesh, wheels, X-braces or props.",
+  "file": "references/U052/generated/U052-01.png",
+  "note": "依照门侧三层薄板及右端细黑立柱还原空架，原片左侧和背部被切出画面，宽度与后柱位置属推定，去除收纳篮。",
+  "method": "内置 ImageGen",
+  "sha256": "3f5e8424b6c26a6814800037a811fa30038e56f94f73c889c19da724f036c55f",
+  "inputSHA256": [
+    "df3aa6a81b9df278e653f662453666804c13900f838aad3d52af206ffc1cf321",
+    "85fbea58a64f63a4cb9ad3a7960d28003be3f4937a5e2eb07d14b997ba2eff5a"
+  ]
+}

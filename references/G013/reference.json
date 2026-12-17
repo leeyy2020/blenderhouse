@@ -1,0 +1,44 @@
+{
+  "id": "G013",
+  "room": "健身区",
+  "name": "深色平板内门",
+  "category": "建筑",
+  "quantity": "1 樘",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "位于组合训练器和天鹅画之间，门扇下半部受人物遮挡，通向何处未定",
+  "material": "近黑色竖纹门板、黑色细框",
+  "scale": "参照画框顶边及同墙开关标高",
+  "method": "参数化门框与门板",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 79,
+      "box": [
+        473,
+        192,
+        681,
+        805
+      ],
+      "crop": "references/G013/01m19s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m19s.webp",
+      "sha256": "6c13b1178af162e1481949b1e7c9b3ba91e645ef10ef92b4c2388999a0af9b65",
+      "pixels": [
+        226,
+        1178
+      ]
+    },
+    {
+      "t": 77,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m17s.webp"
+    },
+    {
+      "t": 78,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m18s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "以门洞边线校正训练器与挂画的位置"
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "shot": 1,
+    "first": 1,
+    "last": 74,
+    "label": "入户",
+    "lens": 20.2,
+    "exposure": -0.935
+  },
+  {
+    "shot": 2,
+    "first": 75,
+    "last": 146,
+    "label": "健身区",
+    "lens": 15.85,
+    "exposure": -0.72
+  },
+  {
+    "shot": 3,
+    "first": 147,
+    "last": 228,
+    "label": "吧台与餐桌",
+    "lens": 21.65,
+    "exposure": -0.86
+  },
+  {
+    "shot": 4,
+    "first": 229,
+    "last": 318,
+    "label": "一体餐岛",
+    "lens": 22.6,
+    "exposure": -0.987
+  },
+  {
+    "shot": 5,
+    "first": 319,
+    "last": 426,
+    "label": "后院门与楼梯",
+    "lens": 19.8,
+    "exposure": -0.982
+  },
+  {
+    "shot": 6,
+    "first": 427,
+    "last": 510,
+    "label": "走向后院",
+    "lens": 20.6,
+    "exposure": -0.77
+  },
+  {
+    "shot": 7,
+    "first": 511,
+    "last": 606,
+    "label": "木平台与院门",
+    "lens": 20.6,
+    "exposure": -0.77
+  },
+  {
+    "shot": 8,
+    "first": 607,
+    "last": 687,
+    "label": "伞下小坐",
+    "lens": 19.1,
+    "exposure": -0.44
+  },
+  {
+    "shot": 9,
+    "first": 688,
+    "last": 768,
+    "label": "院内回望",
+    "lens": 22.4,
+    "exposure": -0.92
+  },
+  {
+    "shot": 10,
+    "first": 769,
+    "last": 870,
+    "label": "阅读角",
+    "lens": 19.7,
+    "exposure": -0.955
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "id": "B020",
+  "room": "地下客厅",
+  "name": "黑底双椭圆靠墙画",
+  "category": "装饰",
+  "quantity": "1 幅",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "落地斜靠窗旁，部分遮住后方白色肌理画。上小下大的两块不规则浅色图形。",
+  "material": "黑色画面、米色图形、窄浅色侧边",
+  "scale": "用侧窗窗台和黑边几对照画幅高度",
+  "method": "薄板倒角，曲线填充图案并调整倾角",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 66,
+      "box": [
+        268,
+        66,
+        517,
+        285
+      ],
+      "crop": "references/B020/01m06s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m06s.webp",
+      "sha256": "34523eec833bceff893b8775e45eb748db982a7ecc01670d5c27c7f278056f07",
+      "pixels": [
+        270,
+        422
+      ]
+    },
+    {
+      "t": 40,
+      "box": [
+        689,
+        306,
+        987,
+        509
+      ],
+      "crop": "references/B020/00m40s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m40s-从高处俯看客厅.jpg",
+      "sha256": "cefc460bd2a0f8ef0745f7d76810d6a3290dba9b8649f527316efb009c743562",
+      "pixels": [
+        322,
+        391
+      ]
+    },
+    {
+      "t": 39,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m39s.webp"
+    },
+    {
+      "t": 41,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m41s.webp"
+    },
+    {
+      "t": 65,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m05s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "保留两块大小不同的米色图形及黑底画板，按窗边机位还原斜靠角度。",
+  "generated": {
+    "file": "references/B020/generated/B020-01.png",
+    "note": "按近正面和俯拍两张原片校正画板透视，窄侧边、底色及笔触为估计。",
+    "pixels": [
+      1024,
+      1536
+    ],
+    "inputs": [
+      "references/B020/01m06s.png",
+      "references/B020/00m40s.png"
+    ]
+  }
+}

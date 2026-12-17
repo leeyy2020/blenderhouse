@@ -1,0 +1,16 @@
+{
+  "id": "G039",
+  "paths": [
+    "references/G039/01m20s.png",
+    "references/G039/02m09s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One complete hydroponic arrangement of a few fresh Monstera deliciosa cut stems in the same single clear glass vase. Image 1 is the primary silhouette and material reference, image 2 confirms the asymmetry. Slightly above eye level, nearly frontal view. The clear, modest oval vessel with rounded shoulders, narrower mouth and flat glass bottom sits toward the left half of the assembly. Its height is below half the span of the whole arrangement. Show clear water and a little tangle of thin pale roots at the bottom, several upright natural green petioles, a large deep split heart-shaped dark green glossy leaf front and center, a few smaller leaves above and behind, and one conspicuously long, pale-green drooping leaf out to the right. Strong natural fenestrations through the leaf silhouettes. Preserve the loose asymmetrical form, do not thicken into a potted bush. No cabinet, wall or door.",
+  "file": "references/G039/generated/G039-01.png",
+  "note": "按两处原片保留水培瓶底细根、中央深绿裂叶及右侧下垂浅叶。花器背侧、水线与被叶片遮住的茎秆为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "e0485029acb29c763dc85570db5a85967b087b603732109b949fde22e1796ea2",
+  "inputSHA256": [
+    "a93b91dfc091efdfd49397007bc06604735631579e6beea70e7caa93722a33bb",
+    "ecd93040e96fb7f62c8b6bdb31917c34b04e2cb6a05b86be55c4b048be09d0a7"
+  ]
+}

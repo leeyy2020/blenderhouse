@@ -1,0 +1,16 @@
+{
+  "id": "G060",
+  "paths": [
+    "references/G060/02m20s.png",
+    "references/G060/00m38s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. A single empty glossy black sculptural small accent table. Image 1 defines the shape and proportions, image 2 viewed from below confirms that this is a continuous solid drum body. Recreate the deep, weighty cylindrical black base, straight sides with a subtle bevel at the bottom, a much shorter recessed round neck abruptly stepped inward at the upper third, and a slightly wider thick circular upper drum with a flat black top and softened undercut. Diameters from bottom to top approximately 0.88, 0.64 and 1.0. Total height about 1.3 times tabletop diameter, with the lower base about 58 percent of the height. A single irregular thin, warm caramel colored vertical streak follows the glossy dark surfaces like the narrow line in image 1. Keep the finish very dark reflective black, with controlled softbox highlights. Frontal, elevated enough to see a thin ellipse of the entire bare top. No flowers, vase, other objects on the table, open storage, legs, handles, fabric or carved ornament.",
+  "file": "references/G060/generated/G060-01.png",
+  "note": "按台面平视及采光井仰视保留黑亮束腰鼓形、上下圆柱比例和细暖色竖线。台面遮挡区、背侧及竖线走向为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "39fc0595cab98cb15acad68a5564ff3e9625724a5019925ddaf40bb5fba414ae",
+  "inputSHA256": [
+    "d4cecd23c9400213de7ef363b2a5d2e49799d9cc0da68d0132b51435cbe61a8b",
+    "467b49c3560bacc8c648e2d17ab88d7af6fb46e331058e6d9ff97ecca0571303"
+  ]
+}

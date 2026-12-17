@@ -1,0 +1,60 @@
+{
+  "id": "U039",
+  "room": "主卫",
+  "name": "暖光分层窄壁龛",
+  "category": "家具",
+  "quantity": "1 列",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "毛巾架右侧，贴近洗坐台端头，深色通高竖条中部三格内嵌暖光，上下封板",
+  "material": "深炭色半反光柜体、暖色层板灯",
+  "scale": "用三层净高及泵瓶高度比对，按墙高定上下封板",
+  "method": "切出柜槽，独立层板和线形光源",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 103,
+      "box": [
+        708,
+        77,
+        852,
+        767
+      ],
+      "crop": "references/U039/01m43s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m43s.webp",
+      "sha256": "3e77f08305f2b1855f9e1900a38e86ac8e7c42542873e00ca71027ec584fb0f4",
+      "pixels": [
+        157,
+        1326
+      ]
+    },
+    {
+      "t": 98,
+      "box": [
+        414,
+        219,
+        495,
+        674
+      ],
+      "crop": "references/U039/01m38s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m38s.webp",
+      "sha256": "62845b639f932bb1f7976615fd848a254d9b016b9d597d5448463cb479a37c3c",
+      "pixels": [
+        88,
+        875
+      ]
+    },
+    {
+      "t": 97,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m37s-淋浴区与浴缸.jpg"
+    },
+    {
+      "t": 95,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m35s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "深色三格窄壁龛及层板灯嵌入隔墙，随浴室硬装处理。"
+}

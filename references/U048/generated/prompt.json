@@ -1,0 +1,14 @@
+{
+  "id": "U048",
+  "paths": [
+    "references/U048/01m33s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 is the only cropped reference for a tall built-in linen and vanity storage cabinet at the side of a bathroom counter. Isolate that cabinet as a standalone millwork component in a single front-right three-quarter view, showing the same two different faces as the photo. Tall narrow rectangular cabinet reaching all the way from its very low dark recessed toe kick to a flat top, its height about 3.8 times the width. The face toward camera left has a warm gray-taupe matte stone veneer with extremely fine subtle ivory mineral streaks. At mid height there are two stacked rectangular open cubbies, separated by one thin horizontal shelf with the same finish, dark recessed interior; keep these shelves empty. The side facing right consists of flush light warm gray vertical cabinetry panels with fine shadow seams and one dark recessed rectangular opening at eye level, narrow horizontal reveal below. Keep the same proportions as the crop and restore the unseen bottom with a minimal smooth panel. No hardware, lights, loose toiletries, flowers, compact mirror, neighboring sink counter, chair, floor, walls, room light or any other structure. Product edges sharp, restrained bevels.",
+  "file": "references/U048/generated/U048-01.png",
+  "note": "依据台盆侧一个斜角画面补出石纹端面双龛、浅色柜面和侧开口。整柜宽深、下段门缝和踢脚缺少实拍，按常规柜体推定。",
+  "method": "内置 ImageGen",
+  "sha256": "0cd8669117cc49f96d09d922a69b5fb185ed87266ed0582274c2a90c20f42717",
+  "inputSHA256": [
+    "0b35194a2d0a3b1351c4fd60b5023e54deebaab9c74e91c7475b9b511a7a85d8"
+  ]
+}

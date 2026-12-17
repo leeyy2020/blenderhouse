@@ -1,0 +1,64 @@
+{
+  "id": "G097",
+  "room": "餐厨",
+  "name": "挂画下方插座与开关",
+  "category": "设备",
+  "quantity": "2 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "画下左右分布两组，靠窗一侧含圆形凸出件，近门一组为双联白面板",
+  "material": "哑白面板、浅色圆件",
+  "scale": "以画框宽度和岛台上沿作为标高参照",
+  "method": "薄板倒角，插座与双联面板拆件",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 129,
+      "box": [
+        320,
+        473,
+        600,
+        510
+      ],
+      "crop": "references/G097/02m09s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/02m09s-窗与玻璃门并排.jpg",
+      "sha256": "003af3580e8eb8bb27e3740a7991fcf58c790378a92194ca17ff6de96922b187",
+      "pixels": [
+        303,
+        72
+      ]
+    },
+    {
+      "t": 128,
+      "box": [
+        509,
+        468,
+        792,
+        501
+      ],
+      "crop": "references/G097/02m08s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp",
+      "sha256": "e9afc623734fe558e3318d781f20f0cfba601a3b143ac67ed24008e399bb90cd",
+      "pixels": [
+        307,
+        64
+      ]
+    },
+    {
+      "t": 10,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp"
+    },
+    {
+      "t": 80,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m20s.webp"
+    },
+    {
+      "t": 141,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m21s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "面板用于复核挂画和岛台标高"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "G030",
+  "room": "餐厨",
+  "name": "斜面抽油烟机",
+  "category": "电器",
+  "quantity": "1 台",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "灶台上方斜面机身嵌入吊柜下缘，中央一排触控点",
+  "material": "暖白面板、细灰下沿",
+  "scale": "以双灶总宽校正烟机宽度和安装中线",
+  "method": "硬表面斜壳及独立控制面板",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 8,
+      "box": [
+        687,
+        368,
+        954,
+        433
+      ],
+      "crop": "references/G030/00m08s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m08s-岛台与餐桌.jpg",
+      "sha256": "086d54378dc21c4ee4d7210e2b5d08546038cf8a2c83542a742cf3a7736fb919",
+      "pixels": [
+        290,
+        126
+      ]
+    },
+    {
+      "t": 9,
+      "box": [
+        708,
+        367,
+        979,
+        429
+      ],
+      "crop": "references/G030/00m09s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m09s.webp",
+      "sha256": "da3e64e463e246bfd72c29a0e286618001074cccc5e295238b83317a48dc6494",
+      "pixels": [
+        294,
+        120
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "嵌在吊柜下缘，按灶台中线对位"
+}

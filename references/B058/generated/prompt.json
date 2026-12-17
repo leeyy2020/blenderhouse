@@ -1,0 +1,16 @@
+{
+  "id": "B058",
+  "paths": [
+    "references/B058/00m32s.png",
+    "references/B058/00m31s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Both crops show the same tall cabinet module at the back of the hall. Preserve the first image's asymmetrical arrangement, seen nearly straight on with a small glimpse of its right edge, no vertical convergence. Width about 0.65 of height. Flat tall warm light beige doors extending down to an ivory fluted band near the bottom. Between the tall plain doors a narrow muted warm chestnut vertical column of cabinetry a little LEFT of center. This column is one flush warm brown upper panel, one tall deep rectangular dark brown niche with a shadowed back, then a warm brown lower panel, all aligned. Below the flush doors ONE continuous band of fine vertical cream flutes across the width of the cabinet, band about one tenth of total height. Under it a deep dark recessed kick space across the right two thirds and a block support on the left. Keep very thin neat gaps, matte finish, no pulls. Remove foreground potted plant, all fittings in the niche, wall, floor and all other objects.",
+  "file": "references/B058/generated/B058-01.png",
+  "note": "按正面轮廓补出端景柜的木色凹格、浅色竖纹底带和下部留空。内部深度、侧向收口与悬挑长度为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "8e556b78ecef5e013454ed307ead9209a7f1bae75f2d26c6df51d36bbe959e7b",
+  "inputSHA256": [
+    "3892dd79c91623367222113a7883aefd279ea8b09fa320f2298e75653f7a0057",
+    "f6bead2e25bd6adf00e8b656cde9c6dd26586003a8fdbf7781df57cf978834ef"
+  ]
+}

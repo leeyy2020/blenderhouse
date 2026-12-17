@@ -1,0 +1,52 @@
+{
+  "id": "G027",
+  "room": "餐厨",
+  "name": "黑色高身冰箱",
+  "category": "电器",
+  "quantity": "1 台",
+  "priority": "A",
+  "evidence": "多视角推定",
+  "notes": "嵌入电器左侧，可见门扇分缝和深色凹槽。冰箱用途按外观推定，下部受遮挡",
+  "material": "黑色高光反射面",
+  "scale": "对照右侧上下叠放电器宽度",
+  "method": "硬表面分扇，凹槽嵌件",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 9,
+      "box": [
+        126,
+        347,
+        304,
+        505
+      ],
+      "crop": "references/G027/00m09s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m09s.webp",
+      "sha256": "da3e64e463e246bfd72c29a0e286618001074cccc5e295238b83317a48dc6494",
+      "pixels": [
+        193,
+        304
+      ]
+    },
+    {
+      "t": 8,
+      "box": [
+        99,
+        353,
+        284,
+        510
+      ],
+      "crop": "references/G027/00m08s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m08s-岛台与餐桌.jpg",
+      "sha256": "086d54378dc21c4ee4d7210e2b5d08546038cf8a2c83542a742cf3a7736fb919",
+      "pixels": [
+        201,
+        303
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "嵌入柜体的深色大电器，具体品类待核"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "B002",
+  "room": "地下客厅",
+  "name": "素色方抱枕",
+  "category": "软装",
+  "quantity": "2 只",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "中座、靠琴角一侧各一只，摆放角度与边角压痕不同。",
+  "material": "米白织物，边缘轻微起皱",
+  "scale": "比较同帧靠枕宽度与单座坐包宽度",
+  "method": "共用布料网格，分别模拟靠放姿态",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 52,
+      "box": [
+        93,
+        566,
+        417,
+        656
+      ],
+      "crop": "references/B002/00m52s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+      "sha256": "991962f29c642d913350dc54ced18eea09f39efc55af2ad2cfcb67ea2509ab7f",
+      "pixels": [
+        351,
+        174
+      ]
+    },
+    {
+      "t": 40,
+      "box": [
+        468,
+        852,
+        774,
+        969
+      ],
+      "crop": "references/B002/00m40s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m40s-从高处俯看客厅.jpg",
+      "sha256": "cefc460bd2a0f8ef0745f7d76810d6a3290dba9b8649f527316efb009c743562",
+      "pixels": [
+        331,
+        226
+      ]
+    },
+    {
+      "t": 33,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp"
+    },
+    {
+      "t": 34,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg"
+    },
+    {
+      "t": 54,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp"
+    }
+  ],
+  "parent": "B001",
+  "role": "随件",
+  "brief": "两只素色方枕共用网格，分别调整中座和琴角一端的压痕。"
+}

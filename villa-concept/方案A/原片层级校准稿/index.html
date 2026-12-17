@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>方案 A · 地下客厅与书房夹层</title>
+<style>
+:root{color-scheme:light;--paper:#f7f6f0;--card:#fffefa;--ink:#21342b;--dim:#526159;--line:#cbd2c7;--accent:#33503d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.58 "Source Sans 3","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:1310px;margin:auto;padding:clamp(15px,3.2vw,44px)}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(29px,3.8vw,47px);font-weight:650;letter-spacing:-.055em;line-height:1.2}
+h2{font-size:clamp(21px,2.7vw,31px);font-weight:625;letter-spacing:-.025em;line-height:1.3}
+h3{font-size:17px;font-weight:625}
+a{color:var(--accent);text-underline-offset:.2em}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.kicker,.by,.links,.kind,.hint,.fig-tag,.subhead,.disclosure{color:var(--dim);font-size:13px}
+.kicker{margin-bottom:5px}
+.links,.nav,.refs,.detail-links,.paging{display:flex;flex-wrap:wrap;gap:7px 12px;align-items:center}
+.controls{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0}
+.nav,.refs,.paging{gap:5px}
+.nav a,.refs button,.paging a,.back{display:inline-block;font:inherit;font-size:14px;color:var(--ink);border:1px solid var(--line);padding:6px 11px;background:var(--card);text-decoration:none;border-radius:5px;cursor:pointer}
+.nav a[aria-current=page],.refs button[aria-pressed=true]{background:var(--accent);color:#fff;border-color:transparent}
+.nav a:hover,.refs button:hover,.paging a:hover,.back:hover{box-shadow:inset 0 0 0 1px var(--accent)}
+:focus-visible{outline:2px solid #2f724a;outline-offset:3px}
+#tiles{display:grid;gap:18px;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start}
+.tile{display:block;min-width:0;color:inherit;text-decoration:none}
+.picture{overflow:hidden;border-radius:6px;display:grid;place-items:center;background:#e9ebe3}
+.picture img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}
+.tile:hover img{filter:brightness(1.035)}
+.tile .kind{display:block;margin:8px 0 1px}
+.tile .brief{font-size:14px;line-height:1.55;margin-top:4px}
+#levels{max-width:91ch;color:var(--dim);font-size:14px;margin:20px 0}
+#detail{margin-top:16px}
+.detail-head{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between}
+#title-wrap{margin:15px 0 8px}.by{margin-top:3px}
+#caption{margin:4px 0 14px;max-width:88ch}
+.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.compare figure{min-width:0}
+.compare .image-link{display:grid;place-items:center;width:100%;background:#e9eae2;border-radius:6px;overflow:hidden}
+.compare img{display:block;object-fit:contain;width:100%;height:clamp(310px,54vw,650px)}
+.fig-tag{margin:1px 0 5px}
+.refs{margin-top:9px}.refs button{font-size:12px;padding:4px 7px}
+.detail-links{margin:13px 0 5px;font-size:14px}
+details{font-size:13px;color:var(--dim);margin:10px 0}
+summary{cursor:pointer}
+details p{max-width:95ch}
+footer{border-top:1px solid var(--line);margin-top:25px;padding-top:13px}
+footer .links{margin-top:8px}
+[hidden]{display:none!important}
+@media(max-width:850px){#tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.controls{align-items:flex-start}.compare img{height:clamp(250px,66vw,560px)}}
+@media(max-width:620px){#tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}.tile h3{font-size:15px}.tile .brief{font-size:13px}.nav a{font-size:13px;padding:5px 8px}.refs button{padding:4px 6px}.compare{gap:6px}.compare img{height:clamp(210px,74vw,365px)}.links,.detail-links{gap:5px 12px}.controls{margin:12px 0}.back,.paging a{font-size:13px}.kicker,.hint,.fig-tag{font-size:12px}}
+</style></head><body><main>
+<header><div><p class="kicker">方案 A · 原片层级校准稿</p><h1>地下客厅与书房夹层</h1></div>
+<div class="links"><a href="../../../../threejshousr/villa/index.html">进入三维漫游</a><a href="六组细节对照.jpg" target="_blank" rel="noopener">六组细节对照 ↗</a><a href="../原片参考/index.html" target="_blank" rel="noopener">原片 145 帧 ↗</a></div></header>
+<section id="overview" aria-label="楼层与房间图集">
+<div class="controls"><nav id="groups" class="nav" aria-label="按楼层选图"></nav><p class="hint">点图可放大，并与原帧或布局示意并排查看。</p></div>
+<div id="tiles"></div>
+<p id="levels">书房夹层覆盖客厅的一侧，下面是储物间。屋主在 00:34 标注地下室层高 5.4 米，00:38 的仰视画面拍到了顶部采光井。</p>
+</section>
+<section id="detail" hidden aria-labelledby="detail-title">
+<div class="detail-head"><a class="back" id="back">← 返回本层图集</a><div class="paging"><a id="prev">← 上一张</a><a id="next">下一张 →</a></div></div>
+<div id="title-wrap"><h2 id="detail-title" tabindex="-1"></h2><p id="meta" class="by"></p></div><p id="caption"></p>
+<div class="compare">
+<figure><p id="left-title" class="fig-tag">参考依据</p><a class="image-link" id="source-big" target="_blank" rel="noopener"><img id="source-image" alt=""></a><nav id="evidence" class="refs" aria-label="切换参考依据"></nav></figure>
+<figure><p id="right-title" class="fig-tag">生成效果图</p><a class="image-link" id="art-big" target="_blank" rel="noopener"><img id="art-image" alt=""></a><div class="detail-links"><a id="open-art" target="_blank" rel="noopener">打开原尺寸效果图 ↗</a><a id="in-model" target="_blank" rel="noopener">在三维模型中查看 ↗</a></div></figure>
+</div></section>
+<footer><p class="disclosure">原片来自 @ni尤珍 的《270平叠墅｜今天用roomtour看我家》。俯视图是根据多个镜头拼出的概念布局，完整墙线和尺寸有待核对。房间图分别标有“同机位对照”“多视角推定”或“方案补绘”。</p>
+<div class="links"><a href="../地上两层初稿.html">查看此前的地上两层方案</a></div>
+<details><summary>效果图生成说明与提示词</summary><p>本稿使用内置 ImageGen。对照图均保留作者原始截帧，生成图另存；关系示意中的图上方统一表示后院方向。</p><details><summary>地下客厅层俯视</summary><p lang="en">One single highly readable furnished roof-off architectural floor illustration, lit as an actual miniature architectural model photographed overhead. First input is a conjectural block layout: plain dark lines are cut walls and pale symbols are furniture. Preserve orientation and room relations exactly. The REAR GARDEN direction is the TOP of every plate. Orthographic floor plan, full footprint, off-white clean background, fine charcoal section caps, physically credible soft shadows. No written words, dimensions, arrows, legends, people, montage or extra diagrams. This is a new concept guided by the supplied visual evidence. Architectural concept visualization of the same real-life-feeling Chinese suburban lower-duplex home. Match the reference frames&#x27; finishes: diffuse warm white plaster, large pale grey matte ceramic floor tiles, small amounts of orange honey timber at dining and outdoors, black thin metal frames, glass, cream upholstery, upstairs pale blond planks. Do not distribute wood across every surface. Keep the rectangular openings and the simple household fixtures recognisable. Show the BASEMENT LOWER level ONLY, ceiling and mezzanine floor lifted away. Crop naturally to the underground enclosure; no yard and no exterior bedroom windows. Remove empty upper guide-paper margin. Full rectangle, top is rear. At top-left a low enclosed store with a few shelves, directly behind the sofa; this room is located beneath the future study platform. An ivory three-seat sofa extends LEFT-RIGHT with its back toward the storage and faces the BOTTOM media wall, a very broad pale oatmeal rectangular rug in front, little white daisy-shaped floor cushion with yellow center, no coffee table. At lower/bottom wall, a dark flat projection screen with slim floating pale stone equipment bench. A small nearly black square side table by the sofa. On the RIGHT, a white stair flight rises alongside the open living volume toward the rear mezzanine landing. A black slim digital piano with a bench beside the stairs in the right zone. Upper/right stair bay continues up to ground. Read as the bright high-volume living space from the photographic frames, lit naturally from high above, with modest furnishings, not a cellar or a family room with exterior garden doors. No kitchen, no dining table, no invented rooms in the main living space.</p></details>
+<details><summary>书房夹层俯视剖切</summary><p lang="en">One single highly readable furnished roof-off architectural floor illustration, lit as an actual miniature architectural model photographed overhead. First input is a conjectural block layout: plain dark lines are cut walls and pale symbols are furniture. Preserve orientation and room relations exactly. The REAR GARDEN direction is the TOP of every plate. Orthographic floor plan, full footprint, off-white clean background, fine charcoal section caps, physically credible soft shadows. No written words, dimensions, arrows, legends, people, montage or extra diagrams. This is a new concept guided by the supplied visual evidence. Architectural concept visualization of the same real-life-feeling Chinese suburban lower-duplex home. Match the reference frames&#x27; finishes: diffuse warm white plaster, large pale grey matte ceramic floor tiles, small amounts of orange honey timber at dining and outdoors, black thin metal frames, glass, cream upholstery, upstairs pale blond planks. Do not distribute wood across every surface. Keep the rectangular openings and the simple household fixtures recognisable. This one image is a high OBLIQUE CUTAWAY seen from above the front edge looking toward the REAR study, steep enough to compare to the plan but deliberately showing the vertical offset. Draw a convincing two-level architectural section-model, NOT a flat floorplan. A PARTIAL mezzanine slab across ONLY the rear/top-left band of the room, a long dark walnut/black desk parallel to the edge, one dark chair, glass guardrail, thick smooth WHITE fascia and a softly rounded white landing corner at right which joins the sloping solid white stair on the RIGHT side. Below the slab is the storage room, with doorway facing the living space. The remaining dominant space is visibly OPEN THROUGH in one tall 5.4m living volume: the low ivory couch, large oatmeal rug and small white daisy cushion are seen far lower in the void. A black upright digital piano is at lower right. The ceiling is cut away; daylight enters the top of the high space from a rectangular four-pane lightwell. If represented, show the small lightwell frame HIGH above the room, or just its soft rectangular daylight shadow. Never put blue glazed flooring, a glass table on the sofa, a desk on the main floor, or a second floor over the rug. Upper right stair connects through the stairwell to ground. Preserve the scale and cream-white walls, dark desk and glass edges visible in reference photo 2. One elegant unlabelled model photograph on neutral background.
+
+Final refinement:
+Refine the attached architectural dollhouse cutaway, IMAGE 1 is the edit target. Preserve its exact camera, composition, sofa and lower storage and gallery relationship. Correct the daylight opening: this is a ceiling-off cutaway, so remove the entire detached upright window frame floating above the far/back wall. Make the upper back edge of the far wall continuous and leave clear air above the cut wall caps, with gentle borrowed daylight from a rectangular well above the cut plane. The actual flat overhead lightwell seen from below in image 3 is above this cut and should read only by light falling in, not as an upright outdoor window or floating panel. At the upper landing on the right connect the stair flights plausibly, with real open treads and a visible shared horizontal landing; avoid a solid lid over the top stair or an unconnected flight. Keep the dark horizontal study desk behind a clear glass guard on the PARTIAL rear-left mezzanine, white curved fascia, black console and six square pictures below, small storage entry, ivory segmented sofa and daisy cushion far below, piano to right and most of the room open to double height. Use same quiet whites and warm indirect illumination as photo 2. Single high oblique cutaway, no text, no second image. Keep furnishings as they were.</p></details>
+<p><a href="一层俯视图-修订说明.md">一层俯视图本次修订说明与提示词 ↗</a></p><details><summary>一层俯视初稿</summary><p lang="en">One single highly readable furnished roof-off architectural floor illustration, lit as an actual miniature architectural model photographed overhead. First input is a conjectural block layout: plain dark lines are cut walls and pale symbols are furniture. Preserve orientation and room relations exactly. The REAR GARDEN direction is the TOP of every plate. Orthographic floor plan, full footprint, off-white clean background, fine charcoal section caps, physically credible soft shadows. No written words, dimensions, arrows, legends, people, montage or extra diagrams. This is a new concept guided by the supplied visual evidence. Architectural concept visualization of the same real-life-feeling Chinese suburban lower-duplex home. Match the reference frames&#x27; finishes: diffuse warm white plaster, large pale grey matte ceramic floor tiles, small amounts of orange honey timber at dining and outdoors, black thin metal frames, glass, cream upholstery, upstairs pale blond planks. Do not distribute wood across every surface. Keep the rectangular openings and the simple household fixtures recognisable. Portrait plate. Rebuild the exact organization of input 1, use inputs 2–5 for the highlighted details. MOST IMPORTANT: dining table and sink island are one continuous interlocking construction: near the top-left kitchen window there is an off-white rectangular sink island with WHITE curved faucet; the honey-wood dining table is physically attached to its inner end, projecting downward into the room like the stem of a T. Absolutely no gap or detached dining table. Cream upholstered chairs, delicate linear pendant, tall flush matte-white wall cupboards with a black integrated oven niche. At the middle of the rear facade a wide black-framed glazed sliding patio door with a single solid BLACK pier IMMEDIATELY at its right jamb; the first pale grey stone treads start directly at this pier and climb toward the right, transparent glass railing. Along the same rear facade an ordinary window to the LEFT of the slider. Top part of the image is the 30sqm compact rear patio: matte light pavers in left-center, round dark table/two cream folding chairs under an offset taupe umbrella to left, honey timber raised one shallow step and wrapping an L down the RIGHT side and across the facade, far wall black slatted gate at TOP RIGHT, a low planted bed on the right wall terminating in a white masonry sink with a black louvered cupboard near the house. At the bottom of the house the entry has an off-white cabinet. A small fitness room at bottom right with ONE treadmill and mirrored side wall. Bottom left modest guest WC is a design fill. Main lounge lives in the basement, so no living room sofa on the ground floor. One home, overhead camera exactly 90 degrees downward.</p></details>
+<details><summary>二层套房俯视</summary><p lang="en">Generate ONE photoreal NORTH-UP ORTHOGRAPHIC roof-off plan, clean off-white page margin. Image 1 is the current authoritative room diagram. Render EXACTLY the room locations and door gaps visible in this diagram, as a realistic furnished architectural model of ONE upper floor. All correctly placed objects are more important than styling. The three rooms in the LEFT column must stay in this vertical order: at TOP LEFT the big bathroom, in the MIDDLE LEFT a dressing vestibule with oak floor, at BOTTOM LEFT the primary bedroom. These three zones share one straight UNOBSTRUCTED SIGHTLINE down the page: standing inside the BATHROOM at the top, look down through its half-open black-framed ribbed-glass slider, straight across the middle dressing area, through a broad open bedroom doorway, and see the foot of the main bed in the bottom room. Use photographed reference 2 as proof of this specific line of sight. Do not put a closet, seat or wall on the centerline of either door. In the dressing area, the tall built-ins and arched mirror are ALONG THE LEFT SIDE WALL; the small padded ottoman is off to the left of the clear direct walking line. Bathroom TOP LEFT: white oval tub beside rear window with vertical blinds, clear fixed glass screen and long tiled shower sitting bench against the RIGHT bathroom wall, slim white vanity and black chair LEFT. Bottom-left main bedroom: double ivory bed with head on the RIGHT wall of this bedroom, foot reaching into the bath-to-bed sightline, sheer window at BOTTOM edge. Top CENTER is the small laundry, with two white front-loading appliances at the top, open door into a short hall adjoining the dressing area. TOP RIGHT is two parallel flights of returning stairs. Middle-right landing. Bottom-right one secondary bedroom, smaller bed with sage linen and small desk by window. Overall shell is rectangular. Warm white walls with charcoal cut caps, blond oak in suite and secondary bedroom, pale tile in the bathroom, laundry and landing. Other references for finishes and furniture only. The camera looks straight down at the entire second-floor building footprint. Outside the shell leave an even warm-white paper margin, no garden or grass or patio or terrace, no lettering in the image, no numbers, no text or dimension lines. Keep the full floor crisp and legible.</p></details>
+<details><summary>地下挑空客厅</summary><p lang="en">Use case: photorealistic-natural. Create ONE new photoreal architectural reference rendering, portrait 9:16. The FIRST photograph is a direct camera-match reference: lock its left/right arrangement, framing, viewing height, cabinet seams, door/stair placement, furnishings and scale cues. Later photos are supporting evidence for the SAME space and must not override that first viewpoint. Treat this as an exacting architectural continuity study for a Chinese lower-duplex concept. Avoid generic designer restyling, exaggerated hotel styling, new finishes or a switched camera. Keep the domestic proportions, muted finishes and the light of the first frame. Omit transient residents, pets and onscreen text in the new visual. No diagram, split screen or annotations. Match the 00:34 camera looking across the 5.4m-high basement lounge toward its half-level. Foreground: low segmented IVORY sofa across the left lower half, a broad almost empty pale oatmeal rug, single small white daisy-shaped cushion with yellow center; small dark square side table at near left. Do not insert a central coffee table. Behind sofa are a low dark console and six small square framed pictures in two rows, then a storage doorway beneath the mezzanine. Above: deep opening onto the study, LONG DARK desk behind a transparent glass guard. To the RIGHT the study opens onto a slightly rounded solid white landing fascia, a long WHITE sloping enclosed stair descends from this landing across the right wall with clear glass above. The slim black digital piano and a guitar sit beside its lower end. Cream-white walls, dark small ceiling projector under mezzanine, some natural light from the rectangular opening high at left, warm vertical light accents like the film. No above-ground exterior picture windows, hanging statement chandeliers or full second floor blocking the tall void.</p></details>
+<details><summary>夹层书房</summary><p lang="en">Use case: photorealistic-natural. Create ONE portrait 3:4 architectural interior visualization of a plausible room in the same suburban Chinese lower-duplex concept. The reference photos show neighboring rooms and their material vocabulary. This room&#x27;s unfilmed surfaces are a design proposal: make a restrained, coherent extension of the photographed spaces, naturally proportioned and useful. Match the actual materials, thin dark frames and cabinetry of the photos; avoid luxury catalogue staging. One eye-level image, no people, writing, captions, inset panels, or logos. The images clearly show an OPEN half-storey study balcony, its dark horizontal desk, glass guard and nearby rectangular overhead indoor lightwell. For THIS complementary NEW viewpoint place camera standing at the BACK of that small mezzanine study, looking along the near end of the same long dark walnut desk toward the tall double-height living void. Simple slim office chair in foreground, restrained bookshelf only on a solid side wall, thin clear guard / glazed opening along the edge. At the edge to the RIGHT the curved WHITE landing and white sloping staircase connect down to the basement. Make some of the cream lounge sofa and oatmeal rug visibly MUCH LOWER beyond the guardrail. Frame some of the rectangular white cross-framed four-pane interior lightwell high above the opening, with diffuse light borrowed from the upper space. No flat floor across the void, no dramatic glass atrium, no full height upper lounge window into outdoor scenery, no wall across the balcony edge. Neighborhood home, not an office tower.</p></details>
+<details><summary>从客厅仰看采光井</summary><p lang="en">Generate ONE new architectural concept rendering in portrait 9:16. Match the FIRST photograph&#x27;s actual upward camera angle exactly from within the double-height basement living room. The most important thing is orientation: looking almost straight UP at a rectangular HORIZONTAL lightwell in the CEILING, deeply recessed thickness, with clear glazing divided into FOUR fields by one white cross-shaped mullion. See some diffuse cooler light and foliage through the interior opening; no panorama or outdoor wall window. Directly below its lower visual edge, the mezzanine study is a wide rectangular interior opening behind clear glass, with a long very dark desk and dark chairs visible from below, softly warm interior light. Reproduce the relative scale and alignment of the high rectangle, white reveals, dark desk band and glass edge with the same opposing cool and warm light. Second photo is vertical context only. No people, onscreen text or labels. Not a cutaway or drone view; this is the same architectural eye/tilted-up study in camera as the first frame.</p></details>
+<details><summary>夹层下储物间</summary><p lang="en">Use case: photorealistic-natural. Create ONE portrait 3:4 architectural interior visualization of a plausible room in the same suburban Chinese lower-duplex concept. The reference photos show neighboring rooms and their material vocabulary. This room&#x27;s unfilmed surfaces are a design proposal: make a restrained, coherent extension of the photographed spaces, naturally proportioned and useful. Match the actual materials, thin dark frames and cabinetry of the photos; avoid luxury catalogue staging. One eye-level image, no people, writing, captions, inset panels, or logos. A NEW modest storage-room interior situated directly below the HALF-LEVEL STUDY and behind the basement living room sofa. Normal low ceiling under a mezzanine, not double height inside this storage room. Camera just inside the door looking into an orderly small utility store: two shallow plain shelves down one side, a few matte grey/cream storage bins, a spare folded blanket, cleaning items and small vacuum. Painted warm white, pale gray tile continuous with basement, single simple utility light, no exterior window. Keep everyday scale, left part of ordinary doorway allowed in near foreground. No product labels and avoid itemized security devices or personal valuables.</p></details>
+<details><summary>玄关</summary><p lang="en">Use case: photorealistic-natural. Create ONE new photoreal architectural reference rendering, portrait 9:16. The FIRST photograph is a direct camera-match reference: lock its left/right arrangement, framing, viewing height, cabinet seams, door/stair placement, furnishings and scale cues. Later photos are supporting evidence for the SAME space and must not override that first viewpoint. Treat this as an exacting architectural continuity study for a Chinese lower-duplex concept. Avoid generic designer restyling, exaggerated hotel styling, new finishes or a switched camera. Keep the domestic proportions, muted finishes and the light of the first frame. Omit transient residents, pets and onscreen text in the new visual. No diagram, split screen or annotations. Frame from just inside the entry door. A tall plain warm WHITE floor-to-ceiling built-in cabinet fills the middle with the exact thin vertical/horizontal reveal lines. On its LEFT a narrow open niche with picture and dark flowers vase above a black or charcoal lower block. Daylight comes past its RIGHT side, allowing only a narrow partial sightline into the next lighter space. A sliver of dark doorway at extreme left foreground, light grey tiles extend underneath and around the high cabinet. Keep enclosure restrained, no wood slat feature wall, giant mirror or exhibition furniture. The cabinet screens the interior as seen in the reference.</p></details>
+<details><summary>健身区</summary><p lang="en">Use case: photorealistic-natural. Create ONE new photoreal architectural reference rendering, portrait 9:16. The FIRST photograph is a direct camera-match reference: lock its left/right arrangement, framing, viewing height, cabinet seams, door/stair placement, furnishings and scale cues. Later photos are supporting evidence for the SAME space and must not override that first viewpoint. Treat this as an exacting architectural continuity study for a Chinese lower-duplex concept. Avoid generic designer restyling, exaggerated hotel styling, new finishes or a switched camera. Keep the domestic proportions, muted finishes and the light of the first frame. Omit transient residents, pets and onscreen text in the new visual. No diagram, split screen or annotations. Compact actual home fitness corner as in first image. One real dark treadmill in front of the rear window with closed light venetian blinds; the entire LEFT wall is a mirror that reflects the SAME treadmill so its reflection appears to the left, not a second machine installed. A modest dark cable / multipurpose trainer on the right, white room, tiled floor, minimalist recessed ceiling pin lights, black doorway edge at left foreground. Eye-level view straight in from room entrance. Model physically credible mirror alignment, one real treadmill only, no garish rubber gym logos, colorful commercial machines, ornate decor or massive glazing to the garden.</p></details>
+<details><summary>厨房与一体餐岛</summary><p lang="en">Use case: photorealistic-natural. Create ONE new photoreal architectural reference rendering, portrait 9:16. The FIRST photograph is a direct camera-match reference: lock its left/right arrangement, framing, viewing height, cabinet seams, door/stair placement, furnishings and scale cues. Later photos are supporting evidence for the SAME space and must not override that first viewpoint. Treat this as an exacting architectural continuity study for a Chinese lower-duplex concept. Avoid generic designer restyling, exaggerated hotel styling, new finishes or a switched camera. Keep the domestic proportions, muted finishes and the light of the first frame. Omit transient residents, pets and onscreen text in the new visual. No diagram, split screen or annotations. Re-render the source camera view across the dining/kitchen join. The actual WHITE sink island dominates right foreground, waterfall face and WHITE high gooseneck faucet; wood dining top joins into its end and projects horizontally LEFT at sitting height, in continuous physical contact, with the warm wood edge continuing a short distance beneath the white slab. Keep the black integrated appliance bank at left rear within tall ivory flush cabinets, small open spice shelves beside it, pale shallow hood and black hob at right rear, grey-beige upholstered curved-back chairs below the wood, perfectly horizontal slender clear linear tube pendant hanging from two thin wires, pale grey tile floor. Gentle warm indoor daylight as in frame, modest objects and flowers for scale. Do not split the island and table, add barstools, put a dark faucet at the sink, or turn the kitchen into an all-oak room.</p></details>
+<details><summary>餐厅看后院与楼梯</summary><p lang="en">Use case: photorealistic-natural. Create ONE new photoreal architectural reference rendering, portrait 9:16. The FIRST photograph is a direct camera-match reference: lock its left/right arrangement, framing, viewing height, cabinet seams, door/stair placement, furnishings and scale cues. Later photos are supporting evidence for the SAME space and must not override that first viewpoint. Treat this as an exacting architectural continuity study for a Chinese lower-duplex concept. Avoid generic designer restyling, exaggerated hotel styling, new finishes or a switched camera. Keep the domestic proportions, muted finishes and the light of the first frame. Omit transient residents, pets and onscreen text in the new visual. No diagram, split screen or annotations. Use the first frame as a strict perspective blueprint. At left edge only the corner of the honey-orange dining table and grey chairs; in middle-left a black glazed patio slider with daylight on the pale floor. Through it see a low cream wall and the black vertically ribbed garden gate. Immediately at the slider&#x27;s RIGHT jamb is the very noticeable floor-to-ceiling dark square column. Directly against it start several pale grey angular stone treads climbing UP to picture right with a clear, almost frameless glass balustrade and ribbed glass panel at the upper landing. There is a real drop into the flight below beside that glass. Narrow continuous dark AC slot high above and small recessed spots. Keep room scale and oblique viewing angle intact. Do not put an open strip of wall or a corridor between door and steps, place the steps on the left, or invent a separate living room there.</p></details>
+<details><summary>后院休息区</summary><p lang="en">Use case: photorealistic-natural. Create ONE new photoreal architectural reference rendering, portrait 9:16. The FIRST photograph is a direct camera-match reference: lock its left/right arrangement, framing, viewing height, cabinet seams, door/stair placement, furnishings and scale cues. Later photos are supporting evidence for the SAME space and must not override that first viewpoint. Treat this as an exacting architectural continuity study for a Chinese lower-duplex concept. Avoid generic designer restyling, exaggerated hotel styling, new finishes or a switched camera. Keep the domestic proportions, muted finishes and the light of the first frame. Omit transient residents, pets and onscreen text in the new visual. No diagram, split screen or annotations. Standing on the house edge of the little 30sqm REAR yard looking out toward the party wall from the same oblique angle as frame one. Matte light warm-grey rectangular paving in center/left; large TAUPE cantilever parasol to left over one small black ribbed-pedestal ROUND bistro table, cream folding chairs, modest planted edge. A shallow ONE-STEP rise to honey orange timber: broad strip in foreground turns along photo RIGHT to narrow dark vertical-slat pedestrian gate, right of center in cream boundary wall. Low pale planters with carefully clipped small tree, tropical leafy greenery, tan timber privacy boards on the side boundary, very close ordinary multistory gray/brown homes and foliage peeking above. Keep a slice of canopy beam at upper right, believable intimate proportions and natural sun. No lawn, extra pool, broad stone stairs, excessive symmetry, or wrought iron gates.</p></details>
+<details><summary>后院洗手台与木平台</summary><p lang="en">Use case: photorealistic-natural. Create ONE new photoreal architectural reference rendering, portrait 9:16. The FIRST photograph is a direct camera-match reference: lock its left/right arrangement, framing, viewing height, cabinet seams, door/stair placement, furnishings and scale cues. Later photos are supporting evidence for the SAME space and must not override that first viewpoint. Treat this as an exacting architectural continuity study for a Chinese lower-duplex concept. Avoid generic designer restyling, exaggerated hotel styling, new finishes or a switched camera. Keep the domestic proportions, muted finishes and the light of the first frame. Omit transient residents, pets and onscreen text in the new visual. No diagram, split screen or annotations. Match the cropped close courtyard reverse view at 00:24. Overhead taupe umbrella underside cuts across the top. Against the cream side boundary LEFT runs a low white rectangular flower planter, with a few potted plants and clipped tree. At its RIGHT end abutting the house is a small white masonry washstand, WHITE countertop, small sink, slender tall black arch tap, TWO BLACK LOUVERED cabinet doors below, a green watering can on top. Warm honey horizontal wood privacy slats above the cream wall, dark slim posts and clear canopy at the back; large full-height black-framed GLASS HOUSE opening immediately to RIGHT of washstand. Main floor here is warm brown narrow deck boards, clearly a shallow step HIGHER than the light gray paving at the bottom edge with an L corner. Keep workaday scale and exact relative positions. Do not relocate sink into the house or put it alone on opposite side, substitute solid white cupboard doors or visually flatten the deck edge.</p></details>
+<details><summary>一层客卫</summary><p lang="en">Use case: photorealistic-natural. Create ONE portrait 3:4 architectural interior visualization of a plausible room in the same suburban Chinese lower-duplex concept. The reference photos show neighboring rooms and their material vocabulary. This room&#x27;s unfilmed surfaces are a design proposal: make a restrained, coherent extension of the photographed spaces, naturally proportioned and useful. Match the actual materials, thin dark frames and cabinetry of the photos; avoid luxury catalogue staging. One eye-level image, no people, writing, captions, inset panels, or logos. A very small guest WC off the ground-floor entrance in this concept. Eye-level diagonal view from doorway: one compact wall-hung white toilet, shallow suspended basin with single drawer, small mirror, quiet warm-beige stone-effect tile and pale matte walls, brushed nickel faucet, one hand towel and a small ceiling downlight. Keep a realistic door swing and modest dimensions. Borrow only the warm tile and simple metalwork of the sample photos, not the large upstairs bath layout. No tub, bench, shower or giant window.</p></details>
+<details><summary>主卧床区</summary><p lang="en">Use case: photorealistic-natural. Create ONE new photoreal architectural reference rendering, portrait 9:16. The FIRST photograph is a direct camera-match reference: lock its left/right arrangement, framing, viewing height, cabinet seams, door/stair placement, furnishings and scale cues. Later photos are supporting evidence for the SAME space and must not override that first viewpoint. Treat this as an exacting architectural continuity study for a Chinese lower-duplex concept. Avoid generic designer restyling, exaggerated hotel styling, new finishes or a switched camera. Keep the domestic proportions, muted finishes and the light of the first frame. Omit transient residents, pets and onscreen text in the new visual. No diagram, split screen or annotations. Rebuild the dressing-room-to-bed view from 01:58. Dark glossy trim or jamb occupies the LEFT near foreground, warm flush wardrobe recess can peek from frame left. Double bed head against left wall, foot toward viewer/right, bed on a low pale upholstered base with white lightly rumpled duvet with fine dark piping. Against head wall a dark horizontal headboard strip with warm light tucked ABOVE it, one slender black cylindrical pendant on a long cord, simple dark bedside table and small framed line art. A deep rectangular recess at right BACK contains the window with white translucent curtains, a slim floor lamp and optional low bench. Pale blond plank floor. Keep the intimate doorway framing without a large front-facing panoramic window behind the headboard, sewn button-tufting or grand hotel proportions.</p></details>
+<details><summary>衣帽间</summary><p lang="en">Use case: photorealistic-natural. Create ONE new photoreal architectural reference rendering, portrait 9:16. The FIRST photograph is a direct camera-match reference: lock its left/right arrangement, framing, viewing height, cabinet seams, door/stair placement, furnishings and scale cues. Later photos are supporting evidence for the SAME space and must not override that first viewpoint. Treat this as an exacting architectural continuity study for a Chinese lower-duplex concept. Avoid generic designer restyling, exaggerated hotel styling, new finishes or a switched camera. Keep the domestic proportions, muted finishes and the light of the first frame. Omit transient residents, pets and onscreen text in the new visual. No diagram, split screen or annotations. Re-render the exact 01:29 angle, as if standing just inside the suite. Pale blond plank flooring. Low large warm-white rectangular upholstered ottoman at bottom center; behind it a full-height narrow arched-top floor mirror in the center-left. Immediately to RIGHT of mirror a wide black-framed two-panel translucent vertically ribbed glass slider to the MAIN BATH; through it a soft privacy silhouette of fixtures. To LEFT a narrow closet passage with plain flat off-white wardrobe doors and a dark-framed translucent utility-room door at its far end. Narrow black ceiling track light and pale walls. Keep the mirror reflecting a bed edge only if naturally seen. Avoid enlarging this into an open boutique walk-in closet, walk-through ensuite hotel, or adding a second arch.</p></details>
+<details><summary>主卧大浴室</summary><p lang="en">Use case: photorealistic-natural. Create ONE new photoreal architectural reference rendering, portrait 9:16. The FIRST photograph is a direct camera-match reference: lock its left/right arrangement, framing, viewing height, cabinet seams, door/stair placement, furnishings and scale cues. Later photos are supporting evidence for the SAME space and must not override that first viewpoint. Treat this as an exacting architectural continuity study for a Chinese lower-duplex concept. Avoid generic designer restyling, exaggerated hotel styling, new finishes or a switched camera. Keep the domestic proportions, muted finishes and the light of the first frame. Omit transient residents, pets and onscreen text in the new visual. No diagram, split screen or annotations. Match the precise REF1 bath view. Warm beige stone-tile shower side on RIGHT; along it a LONG low continuous tiled sitting bench, hand shower and square rainhead from the wall. A SINGLE tall nearly frameless clear glass screen runs vertically through the middle, its thin green edge visible. To its left is a white freestanding OVAL tub backed by light-filtering full-height vertical blinds across the far window. Slim dark vertical lit storage recess between tub and shower, towel rail on rear wall, partial black chair with white vanity at near left. Copy the simple warm indirect ceiling strip and recessed black spots. Real bath, regular-sized furniture. Do not omit the tub or bench, mirror the room, use a corner box shower, shiny marble/gold, or replace blinds with an opaque wall.</p></details>
+<details><summary>套房家政间</summary><p lang="en">Use case: photorealistic-natural. Create ONE portrait 3:4 architectural interior visualization of a plausible room in the same suburban Chinese lower-duplex concept. The reference photos show neighboring rooms and their material vocabulary. This room&#x27;s unfilmed surfaces are a design proposal: make a restrained, coherent extension of the photographed spaces, naturally proportioned and useful. Match the actual materials, thin dark frames and cabinetry of the photos; avoid luxury catalogue staging. One eye-level image, no people, writing, captions, inset panels, or logos. A modest upstairs utility/laundry room at the end of the primary suite&#x27;s wardrobe passage seen in reference 1. New angle from the room&#x27;s black-framed translucent door looking into compact practical wash-and-fold space. Two white front-loading laundry appliances along a single wall under one simple matte pale folding counter, one tall narrow off-white storage cupboard, a basket with folded towels, neutral grey floor tile changing to pale blond oak at doorway. Soft diffuse daylight from a small high window. Emphasize the domestic scale and the dark door frame seen in the passage. No garden exterior door, no giant walk-in closet or luxury laundromat. Exact storage layout here is newly designed.</p></details>
+<details><summary>次卧</summary><p lang="en">Use case: photorealistic-natural. Create ONE portrait 3:4 architectural interior visualization of a plausible room in the same suburban Chinese lower-duplex concept. The reference photos show neighboring rooms and their material vocabulary. This room&#x27;s unfilmed surfaces are a design proposal: make a restrained, coherent extension of the photographed spaces, naturally proportioned and useful. Match the actual materials, thin dark frames and cabinetry of the photos; avoid luxury catalogue staging. One eye-level image, no people, writing, captions, inset panels, or logos. A compact second bedroom retained in this new family-house design, not copied from an unseen room of the film. Low small double bed against a side wall with simple ash-oak headboard, cream linen with one soft desaturated sage throw, one small writing desk by a regular sill-height window with plain sheers, clean matte-white full-height wardrobe near the doorway, pale blond plank floors matching the master suite. An everyday suburban family guest room, lit softly, enough clearance beside the bed, residential ceiling height. No enormous master-bed alcove, separate bath, balcony or ornate furniture.</p></details></details>
+</footer></main>
+<script type="application/json" id="catalog">[
+ {
+  "id": "p-lower",
+  "title": "地下客厅层俯视",
+  "file": "02-地下客厅层俯视.jpg",
+  "group": "overview",
+  "kind": "层级推定",
+  "caption": "剖切位置在夹层楼板下方，可看见客厅和储物间；屋主在原片中标注地下室层高为 5.4 米。",
+  "refs": [
+   {
+    "label": "布局示意",
+    "path": "布局示意/地下层.svg",
+    "alt": "地下层空间关系示意"
+   },
+   {
+    "label": "原片 00:34",
+    "path": "../原片参考/关键视图/00m34s-挑空客厅与夹层.jpg",
+    "time": 34,
+    "alt": "挑空客厅与夹层"
+   },
+   {
+    "label": "原片 00:40",
+    "path": "../原片参考/关键视图/00m40s-从高处俯看客厅.jpg",
+    "time": 40,
+    "alt": "从高处俯看客厅"
+   },
+   {
+    "label": "原片 00:52",
+    "path": "../原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+    "time": 52,
+    "alt": "楼梯如何接到夹层"
+   }
+  ],
+  "times": [
+   34,
+   40,
+   52
+  ]
+ },
+ {
+  "id": "p-mezz",
+  "title": "书房夹层俯视剖切",
+  "file": "03-书房夹层俯视剖切.jpg",
+  "group": "overview",
+  "kind": "层级推定",
+  "caption": "书房楼板只占一部分。玻璃栏板前是客厅挑空，右侧圆弧平台连接梯段。",
+  "refs": [
+   {
+    "label": "布局示意",
+    "path": "布局示意/书房夹层.svg",
+    "alt": "书房夹层空间关系示意"
+   },
+   {
+    "label": "原片 00:34",
+    "path": "../原片参考/关键视图/00m34s-挑空客厅与夹层.jpg",
+    "time": 34,
+    "alt": "挑空客厅与夹层"
+   },
+   {
+    "label": "原片 00:38",
+    "path": "../原片参考/关键视图/00m38s-仰看室内采光井.jpg",
+    "time": 38,
+    "alt": "仰看室内采光井"
+   },
+   {
+    "label": "原片 00:40",
+    "path": "../原片参考/关键视图/00m40s-从高处俯看客厅.jpg",
+    "time": 40,
+    "alt": "从高处俯看客厅"
+   },
+   {
+    "label": "原片 00:52",
+    "path": "../原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+    "time": 52,
+    "alt": "楼梯如何接到夹层"
+   }
+  ],
+  "times": [
+   34,
+   38,
+   40,
+   52
+  ]
+ },
+ {
+  "id": "p-ground",
+  "title": "一层俯视",
+  "file": "01-一层与后院俯视-修订.png",
+  "group": "overview",
+  "kind": "层级推定",
+  "caption": "图上方为后院。入户玄关在底部中央，健身房在右下角，电梯紧邻楼梯。各处边界为概念推定。",
+  "refs": [
+   {
+    "label": "布局示意",
+    "path": "布局示意/一层-修订.svg",
+    "alt": "一层空间关系示意"
+   },
+   {
+    "label": "原片 00:08",
+    "path": "../原片参考/关键视图/00m08s-岛台与餐桌.jpg",
+    "time": 8,
+    "alt": "岛台与餐桌"
+   },
+   {
+    "label": "原片 00:12",
+    "path": "../原片参考/关键视图/00m12s-餐桌、院门与楼梯.jpg",
+    "time": 12,
+    "alt": "餐桌、院门与楼梯"
+   },
+   {
+    "label": "原片 00:16",
+    "path": "../原片参考/关键视图/00m16s-院门与铺地分界.jpg",
+    "time": 16,
+    "alt": "院门与铺地分界"
+   },
+   {
+    "label": "原片 00:24",
+    "path": "../原片参考/关键视图/00m24s-洗手台与平台高差.jpg",
+    "time": 24,
+    "alt": "洗手台与平台高差"
+   }
+  ],
+  "times": [
+   8,
+   12,
+   16,
+   24
+  ]
+ },
+ {
+  "id": "p-upper",
+  "title": "二层套房俯视",
+  "file": "04-二层套房俯视.jpg",
+  "group": "overview",
+  "kind": "层级推定",
+  "caption": "浴室、衣帽间和主卧的开口按 01:46 的反向视线串联；家政间从衣帽区进入。次卧为方案补绘。",
+  "refs": [
+   {
+    "label": "布局示意",
+    "path": "布局示意/二层.svg",
+    "alt": "二层空间关系示意"
+   },
+   {
+    "label": "原片 01:27",
+    "path": "../原片参考/关键视图/01m27s-套房入口与衣帽间.jpg",
+    "time": 87,
+    "alt": "套房入口与衣帽间"
+   },
+   {
+    "label": "原片 01:29",
+    "path": "../原片参考/关键视图/01m29s-衣帽间旁的玻璃门.jpg",
+    "time": 89,
+    "alt": "衣帽间旁的玻璃门"
+   },
+   {
+    "label": "原片 01:33",
+    "path": "../原片参考/关键视图/01m33s-从门口看浴室.jpg",
+    "time": 93,
+    "alt": "从门口看浴室"
+   },
+   {
+    "label": "原片 01:37",
+    "path": "../原片参考/关键视图/01m37s-淋浴区与浴缸.jpg",
+    "time": 97,
+    "alt": "淋浴区与浴缸"
+   },
+   {
+    "label": "原片 01:46",
+    "path": "../原片参考/关键视图/01m46s-从浴室回望床区.jpg",
+    "time": 106,
+    "alt": "从浴室回望床区"
+   },
+   {
+    "label": "原片 01:58",
+    "path": "../原片参考/关键视图/01m58s-主卧床区.jpg",
+    "time": 118,
+    "alt": "主卧床区"
+   }
+  ],
+  "times": [
+   87,
+   89,
+   93,
+   97,
+   106,
+   118
+  ]
+ },
+ {
+  "id": "living",
+  "title": "地下挑空客厅",
+  "file": "07-地下挑空客厅.jpg",
+  "group": "lower",
+  "kind": "同机位对照",
+  "caption": "同一视角能对上几处高度关系，沙发后面的储物间、其上的书房，以及右侧梯段。",
+  "refs": [
+   {
+    "label": "原片 00:34",
+    "path": "../原片参考/关键视图/00m34s-挑空客厅与夹层.jpg",
+    "time": 34,
+    "alt": "挑空客厅与夹层"
+   },
+   {
+    "label": "原片 00:52",
+    "path": "../原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+    "time": 52,
+    "alt": "楼梯如何接到夹层"
+   },
+   {
+    "label": "原片 00:40",
+    "path": "../原片参考/关键视图/00m40s-从高处俯看客厅.jpg",
+    "time": 40,
+    "alt": "从高处俯看客厅"
+   },
+   {
+    "label": "布局示意",
+    "path": "布局示意/地下层.svg",
+    "alt": "地下层空间关系示意"
+   }
+  ],
+  "times": [
+   34,
+   52,
+   40
+  ]
+ },
+ {
+  "id": "study",
+  "title": "夹层书房",
+  "file": "13-夹层书房内视.jpg",
+  "group": "lower",
+  "kind": "多视角推定",
+  "caption": "原片拍到了深色长桌、玻璃栏板与采光井。这张把机位移到书房内，向低处的客厅看。",
+  "refs": [
+   {
+    "label": "原片 00:38",
+    "path": "../原片参考/关键视图/00m38s-仰看室内采光井.jpg",
+    "time": 38,
+    "alt": "仰看室内采光井"
+   },
+   {
+    "label": "原片 00:34",
+    "path": "../原片参考/关键视图/00m34s-挑空客厅与夹层.jpg",
+    "time": 34,
+    "alt": "挑空客厅与夹层"
+   },
+   {
+    "label": "原片 00:40",
+    "path": "../原片参考/关键视图/00m40s-从高处俯看客厅.jpg",
+    "time": 40,
+    "alt": "从高处俯看客厅"
+   },
+   {
+    "label": "布局示意",
+    "path": "布局示意/书房夹层.svg",
+    "alt": "书房夹层空间关系示意"
+   }
+  ],
+  "times": [
+   38,
+   34,
+   40
+  ]
+ },
+ {
+  "id": "well",
+  "title": "从客厅仰看采光井",
+  "file": "20-从客厅仰看采光井.jpg",
+  "group": "lower",
+  "kind": "同机位对照",
+  "caption": "从客厅向上看，白色十字分格的采光井在顶面，下方是夹层书桌与玻璃栏板。",
+  "refs": [
+   {
+    "label": "原片 00:38",
+    "path": "../原片参考/关键视图/00m38s-仰看室内采光井.jpg",
+    "time": 38,
+    "alt": "仰看室内采光井"
+   },
+   {
+    "label": "原片 00:34",
+    "path": "../原片参考/关键视图/00m34s-挑空客厅与夹层.jpg",
+    "time": 34,
+    "alt": "挑空客厅与夹层"
+   },
+   {
+    "label": "原片 00:52",
+    "path": "../原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+    "time": 52,
+    "alt": "楼梯如何接到夹层"
+   },
+   {
+    "label": "布局示意",
+    "path": "布局示意/书房夹层.svg",
+    "alt": "书房夹层空间关系示意"
+   }
+  ],
+  "times": [
+   38,
+   34,
+   52
+  ]
+ },
+ {
+  "id": "store",
+  "title": "夹层下储物间",
+  "file": "17-夹层下储物间.jpg",
+  "group": "lower",
+  "kind": "方案补绘",
+  "caption": "原片能看见书房楼板下的储物间开口；室内货架、储物盒和照明由本稿补绘。",
+  "refs": [
+   {
+    "label": "原片 00:34",
+    "path": "../原片参考/关键视图/00m34s-挑空客厅与夹层.jpg",
+    "time": 34,
+    "alt": "挑空客厅与夹层"
+   },
+   {
+    "label": "原片 00:52",
+    "path": "../原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+    "time": 52,
+    "alt": "楼梯如何接到夹层"
+   },
+   {
+    "label": "布局示意",
+    "path": "布局示意/地下层.svg",
+    "alt": "地下层空间关系示意"
+   }
+  ],
+  "times": [
+   34,
+   52
+  ]
+ },
+ {
+  "id": "entry",
+  "title": "玄关",
+  "file": "14-一层玄关.jpg",
+  "group": "ground",
+  "kind": "同机位对照",
+  "caption": "进门正对分缝很细的通顶浅色柜，柜侧留了一处黑色低台和开放壁龛。",
+  "refs": [
+   {
+    "label": "原片 00:01",
+    "path": "../原片参考/关键视图/00m01s-入户第一眼.jpg",
+    "time": 1,
+    "alt": "入户第一眼"
+   },
+   {
+    "label": "原片 00:04",
+    "path": "../原片参考/关键视图/00m04s-健身区与镜墙.jpg",
+    "time": 4,
+    "alt": "健身区与镜墙"
+   },
+   {
+    "label": "布局示意",
+    "path": "布局示意/一层-修订.svg",
+    "alt": "一层空间关系示意"
+   }
+  ],
+  "times": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "gym",
+  "title": "健身区",
+  "file": "15-一层健身区.jpg",
+  "group": "ground",
+  "kind": "同机位对照",
+  "caption": "画面左边是整面镜墙。窗前的一台跑步机和它的镜像可以同时看见。",
+  "refs": [
+   {
+    "label": "原片 00:04",
+    "path": "../原片参考/关键视图/00m04s-健身区与镜墙.jpg",
+    "time": 4,
+    "alt": "健身区与镜墙"
+   },
+   {
+    "label": "布局示意",
+    "path": "布局示意/一层-修订.svg",
+    "alt": "一层空间关系示意"
+   }
+  ],
+  "times": [
+   4
+  ]
+ },
+ {
+  "id": "kitchen",
+  "title": "厨房与一体餐岛",
+  "file": "05-厨房与一体餐岛.jpg",
+  "group": "ground",
+  "kind": "同机位对照",
+  "caption": "白岛台与木桌接合；对照白色弯龙头、黑色电器柜与细长吊灯。",
+  "refs": [
+   {
+    "label": "原片 00:08",
+    "path": "../原片参考/关键视图/00m08s-岛台与餐桌.jpg",
+    "time": 8,
+    "alt": "岛台与餐桌"
+   },
+   {
+    "label": "原片 02:17",
+    "path": "../原片参考/关键视图/02m17s-沿餐桌向内看.jpg",
+    "time": 137,
+    "alt": "沿餐桌向内看"
+   },
+   {
+    "label": "布局示意",
+    "path": "布局示意/一层-修订.svg",
+    "alt": "一层空间关系示意"
+   }
+  ],
+  "times": [
+   8,
+   137
+  ]
+ },
+ {
+  "id": "dining",
+  "title": "餐厅看后院与楼梯",
+  "file": "06-餐厅看后院与楼梯.jpg",
+  "group": "ground",
+  "kind": "同机位对照",
+  "caption": "从餐桌边看出去，玻璃门在中间偏左，右侧是黑柱、浅灰台阶和透亮的栏板。",
+  "refs": [
+   {
+    "label": "原片 00:12",
+    "path": "../原片参考/关键视图/00m12s-餐桌、院门与楼梯.jpg",
+    "time": 12,
+    "alt": "餐桌、院门与楼梯"
+   },
+   {
+    "label": "原片 02:09",
+    "path": "../原片参考/关键视图/02m09s-窗与玻璃门并排.jpg",
+    "time": 129,
+    "alt": "窗与玻璃门并排"
+   },
+   {
+    "label": "原片 00:08",
+    "path": "../原片参考/关键视图/00m08s-岛台与餐桌.jpg",
+    "time": 8,
+    "alt": "岛台与餐桌"
+   },
+   {
+    "label": "布局示意",
+    "path": "布局示意/一层-修订.svg",
+    "alt": "一层空间关系示意"
+   }
+  ],
+  "times": [
+   12,
+   129,
+   8
+  ]
+ },
+ {
+  "id": "patio",
+  "title": "后院休息区",
+  "file": "09-后院休息区.jpg",
+  "group": "ground",
+  "kind": "同机位对照",
+  "caption": "伞和圆桌落在浅色铺地里，较高的木平台在右手边接到黑色院门。",
+  "refs": [
+   {
+    "label": "原片 00:21",
+    "path": "../原片参考/关键视图/00m21s-遮阳伞下的座位.jpg",
+    "time": 21,
+    "alt": "遮阳伞下的座位"
+   },
+   {
+    "label": "原片 00:16",
+    "path": "../原片参考/关键视图/00m16s-院门与铺地分界.jpg",
+    "time": 16,
+    "alt": "院门与铺地分界"
+   },
+   {
+    "label": "原片 00:19",
+    "path": "../原片参考/关键视图/00m19s-木平台与长花池.jpg",
+    "time": 19,
+    "alt": "木平台与长花池"
+   },
+   {
+    "label": "布局示意",
+    "path": "布局示意/一层-修订.svg",
+    "alt": "一层空间关系示意"
+   }
+  ],
+  "times": [
+   21,
+   16,
+   19
+  ]
+ },
+ {
+  "id": "sink",
+  "title": "后院洗手台与木平台",
+  "file": "10-院内回看洗手台.jpg",
+  "group": "ground",
+  "kind": "同机位对照",
+  "caption": "反向核对花池末端的白台面、黑色百叶柜门，以及木平台与浅色铺地的一小级高差。",
+  "refs": [
+   {
+    "label": "原片 00:24",
+    "path": "../原片参考/关键视图/00m24s-洗手台与平台高差.jpg",
+    "time": 24,
+    "alt": "洗手台与平台高差"
+   },
+   {
+    "label": "原片 00:19",
+    "path": "../原片参考/关键视图/00m19s-木平台与长花池.jpg",
+    "time": 19,
+    "alt": "木平台与长花池"
+   },
+   {
+    "label": "原片 00:26",
+    "path": "../原片参考/关键视图/00m26s-回看外墙与窗.jpg",
+    "time": 26,
+    "alt": "回看外墙与窗"
+   },
+   {
+    "label": "布局示意",
+    "path": "布局示意/一层-修订.svg",
+    "alt": "一层空间关系示意"
+   }
+  ],
+  "times": [
+   24,
+   19,
+   26
+  ]
+ },
+ {
+  "id": "wc",
+  "title": "一层客卫",
+  "file": "19-一层客卫补绘.jpg",
+  "group": "ground",
+  "kind": "方案补绘",
+  "caption": "一层客卫是方案预留的功能，洗手盆、坐便器和墙地砖为补绘。",
+  "refs": [
+   {
+    "label": "布局示意",
+    "path": "布局示意/一层-修订.svg",
+    "alt": "一层空间关系示意"
+   }
+  ],
+  "times": []
+ },
+ {
+  "id": "master",
+  "title": "主卧床区",
+  "file": "11-主卧床区.jpg",
+  "group": "upper",
+  "kind": "同机位对照",
+  "caption": "床头一侧用深色横向灯带收边，旁边有一根细吊灯；窗帘在床侧的凹位。",
+  "refs": [
+   {
+    "label": "原片 01:58",
+    "path": "../原片参考/关键视图/01m58s-主卧床区.jpg",
+    "time": 118,
+    "alt": "主卧床区"
+   },
+   {
+    "label": "原片 01:46",
+    "path": "../原片参考/关键视图/01m46s-从浴室回望床区.jpg",
+    "time": 106,
+    "alt": "从浴室回望床区"
+   },
+   {
+    "label": "原片 01:27",
+    "path": "../原片参考/关键视图/01m27s-套房入口与衣帽间.jpg",
+    "time": 87,
+    "alt": "套房入口与衣帽间"
+   },
+   {
+    "label": "布局示意",
+    "path": "布局示意/二层.svg",
+    "alt": "二层空间关系示意"
+   }
+  ],
+  "times": [
+   118,
+   106,
+   87
+  ]
+ },
+ {
+  "id": "closet",
+  "title": "衣帽间",
+  "file": "12-衣帽间与浴室门.jpg",
+  "group": "upper",
+  "kind": "同机位对照",
+  "caption": "拱顶落地镜、矮坐凳与黑框长虹玻璃门在同一画面里，左侧走道通向家政间。",
+  "refs": [
+   {
+    "label": "原片 01:29",
+    "path": "../原片参考/关键视图/01m29s-衣帽间旁的玻璃门.jpg",
+    "time": 89,
+    "alt": "衣帽间旁的玻璃门"
+   },
+   {
+    "label": "原片 01:27",
+    "path": "../原片参考/关键视图/01m27s-套房入口与衣帽间.jpg",
+    "time": 87,
+    "alt": "套房入口与衣帽间"
+   },
+   {
+    "label": "原片 01:46",
+    "path": "../原片参考/关键视图/01m46s-从浴室回望床区.jpg",
+    "time": 106,
+    "alt": "从浴室回望床区"
+   },
+   {
+    "label": "布局示意",
+    "path": "布局示意/二层.svg",
+    "alt": "二层空间关系示意"
+   }
+  ],
+  "times": [
+   89,
+   87,
+   106
+  ]
+ },
+ {
+  "id": "bath",
+  "title": "主卧大浴室",
+  "file": "08-主卧大浴室.jpg",
+  "group": "upper",
+  "kind": "同机位对照",
+  "caption": "窗前白色椭圆浴缸在左，通透的固定玻璃居中，贴砖洗坐台沿右墙展开。",
+  "refs": [
+   {
+    "label": "原片 01:37",
+    "path": "../原片参考/关键视图/01m37s-淋浴区与浴缸.jpg",
+    "time": 97,
+    "alt": "淋浴区与浴缸"
+   },
+   {
+    "label": "原片 01:33",
+    "path": "../原片参考/关键视图/01m33s-从门口看浴室.jpg",
+    "time": 93,
+    "alt": "从门口看浴室"
+   },
+   {
+    "label": "原片 01:46",
+    "path": "../原片参考/关键视图/01m46s-从浴室回望床区.jpg",
+    "time": 106,
+    "alt": "从浴室回望床区"
+   },
+   {
+    "label": "布局示意",
+    "path": "布局示意/二层.svg",
+    "alt": "二层空间关系示意"
+   }
+  ],
+  "times": [
+   97,
+   93,
+   106
+  ]
+ },
+ {
+  "id": "laundry",
+  "title": "套房家政间",
+  "file": "16-套房家政间.jpg",
+  "group": "upper",
+  "kind": "方案补绘",
+  "caption": "原片交代了从衣帽间到家政间的入口。洗衣设备、台面和收纳柜的排布为本稿补绘。",
+  "refs": [
+   {
+    "label": "原片 01:27",
+    "path": "../原片参考/关键视图/01m27s-套房入口与衣帽间.jpg",
+    "time": 87,
+    "alt": "套房入口与衣帽间"
+   },
+   {
+    "label": "布局示意",
+    "path": "布局示意/二层.svg",
+    "alt": "二层空间关系示意"
+   }
+  ],
+  "times": [
+   87
+  ]
+ },
+ {
+  "id": "guest",
+  "title": "次卧",
+  "file": "18-二层次卧补绘.jpg",
+  "group": "upper",
+  "kind": "方案补绘",
+  "caption": "次卧沿用小别墅的使用需求。床、窗边书桌和衣柜采用主卧附近的木地板与浅色柜面。",
+  "refs": [
+   {
+    "label": "布局示意",
+    "path": "布局示意/二层.svg",
+    "alt": "二层空间关系示意"
+   }
+  ],
+  "times": []
+ }
+]</script>
+<script>
+const images=JSON.parse(document.getElementById('catalog').textContent);
+const byId=id=>document.getElementById(id);
+const groupNames={overview:'俯视与剖切',lower:'地下与夹层',ground:'一层与后院',upper:'二层套房'};
+function el(tag,cls='',value=''){const x=document.createElement(tag);x.className=cls;x.textContent=value;return x;}
+function tile(img){
+ const card=el('a','tile');card.href='#'+img.id;
+ const pic=el('div','picture'),im=el('img');im.src=img.file;im.loading='lazy';im.alt=img.title;pic.append(im);
+ card.append(pic,el('span','kind',img.kind),el('h3','',img.title),el('p','brief',img.caption));return card;
+}
+for(const [id,label] of Object.entries(groupNames)){const a=el('a','',label);a.href='#'+id;byId('groups').append(a);}
+function showGroup(id){
+ byId('overview').hidden=false;byId('detail').hidden=true;
+ for(const a of byId('groups').children){if(a.hash==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
+ byId('tiles').replaceChildren(...images.filter(i=>i.group===id).map(tile));
+ byId('levels').hidden=id!=='overview';
+}
+function showImage(img){
+ byId('overview').hidden=true;byId('detail').hidden=false;byId('back').href='#'+img.group;
+ byId('detail-title').textContent=img.title;byId('meta').textContent=groupNames[img.group]+' · '+img.kind;
+ byId('caption').textContent=img.caption;
+ byId('right-title').textContent=img.group==='overview'?'生成俯视 / 剖切图':'生成效果图';
+ byId('art-image').src=img.file;byId('art-image').alt=img.title;
+ byId('art-big').href=img.file;byId('open-art').href=img.file;byId('in-model').href='../../../../threejshousr/villa/index.html#'+img.id;
+ const peers=images.filter(i=>i.group===img.group),pos=peers.indexOf(img);
+ byId('prev').hidden=pos===0;byId('next').hidden=pos===peers.length-1;
+ byId('prev').href='#'+peers[Math.max(0,pos-1)].id;byId('next').href='#'+peers[Math.min(pos+1,peers.length-1)].id;
+ const nav=byId('evidence');nav.replaceChildren();
+ function ref(n){
+  const data=img.refs[n];byId('source-big').href=data.path;byId('source-image').src=data.path;byId('source-image').alt=data.alt;
+  byId('left-title').textContent=data.time!==undefined?(data.label+' · @ni尤珍'):'本稿布局示意 · 推定边界';
+  [...nav.children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)));
+ }
+ img.refs.forEach((r,n)=>{const b=el('button','',r.label);b.type='button';b.onclick=()=>ref(n);nav.append(b);});
+ ref(0);byId('detail-title').focus({preventScroll:true});
+}
+function render(){
+ const id=location.hash.slice(1);const img=images.find(i=>i.id===id);
+ if(img)showImage(img);else showGroup(Object.hasOwn(groupNames,id)?id:'overview');
+ window.scrollTo(0,0);
+}
+addEventListener('hashchange',render);
+addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&!byId('detail').hidden)location.hash=byId('back').hash;
+});
+render();
+</script></body></html>

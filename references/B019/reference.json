@@ -1,0 +1,72 @@
+{
+  "id": "B019",
+  "room": "地下客厅",
+  "name": "客厅白框侧窗",
+  "category": "建筑",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "黑边几、靠墙画背后有窗台，窗外可见树叶和栏杆。窗顶、外部地面标高及窗井形态未入镜。",
+  "material": "白色细窗框、透明玻璃、白色窗台",
+  "scale": "按窗台与边几的相对高度定位，窗宽仅有局部依据",
+  "method": "窗洞参数化分格，双面玻璃与外景遮挡分开",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 66,
+      "box": [
+        404,
+        0,
+        1000,
+        201
+      ],
+      "crop": "references/B019/01m06s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m06s.webp",
+      "sha256": "34523eec833bceff893b8775e45eb748db982a7ecc01670d5c27c7f278056f07",
+      "pixels": [
+        644,
+        386
+      ]
+    },
+    {
+      "t": 65,
+      "box": [
+        717,
+        0,
+        1000,
+        186
+      ],
+      "crop": "references/B019/01m05s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m05s.webp",
+      "sha256": "a27133fa970fb97bbb4a70427ccca538178b365a4041ffa4ef4244ffba99a540",
+      "pixels": [
+        306,
+        358
+      ]
+    },
+    {
+      "t": 40,
+      "box": [
+        877,
+        286,
+        1000,
+        466
+      ],
+      "crop": "references/B019/00m40s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m40s-从高处俯看客厅.jpg",
+      "sha256": "cefc460bd2a0f8ef0745f7d76810d6a3290dba9b8649f527316efb009c743562",
+      "pixels": [
+        133,
+        346
+      ]
+    },
+    {
+      "t": 39,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m39s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "白框侧窗决定靠墙画和方几的侧光。窗顶与外侧标高待核。"
+}

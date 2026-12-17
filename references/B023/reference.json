@@ -1,0 +1,68 @@
+{
+  "id": "B023",
+  "room": "影音区",
+  "name": "短杆吊装投影仪",
+  "category": "电器",
+  "quantity": "1 台",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "位于沙发上方的夹层板底，短杆和旁边一段外露电线分别入顶，镜头朝向对面幕布。",
+  "material": "深灰圆角机壳、深色镜头和金属吊杆",
+  "scale": "按安装点与相框的投影关系确定机身宽度，轴线对齐幕布",
+  "method": "硬表面分件，镜头玻璃与线缆单建",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 52,
+      "box": [
+        119,
+        393,
+        212,
+        448
+      ],
+      "crop": "references/B023/00m52s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+      "sha256": "991962f29c642d913350dc54ced18eea09f39efc55af2ad2cfcb67ea2509ab7f",
+      "pixels": [
+        101,
+        107
+      ]
+    },
+    {
+      "t": 34,
+      "box": [
+        322,
+        396,
+        400,
+        450
+      ],
+      "crop": "references/B023/00m34s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg",
+      "sha256": "aeae64fded0215ec9b24f7d25a710a48e8de1baf4e06639b5bab34672f724df5",
+      "pixels": [
+        85,
+        104
+      ]
+    },
+    {
+      "t": 33,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp"
+    },
+    {
+      "t": 51,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m51s.webp"
+    },
+    {
+      "t": 53,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m53s.webp"
+    },
+    {
+      "t": 54,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "以夹层板底的短吊杆定位投影仪，镜头朝向对面幕布。"
+}

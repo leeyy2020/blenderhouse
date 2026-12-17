@@ -1,0 +1,18 @@
+{
+  "id": "G022",
+  "paths": [
+    "references/G022/02m17s.png",
+    "references/G022/00m10s.png",
+    "references/G022/01m13s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Recreate one arrangement of white cut flowers in the tall clear vase visible on the dining table. Use image 1 for the entire bouquet and its colors including airy, rounded layered ivory ranunculus flowers of different openness, a few buds and delicate branching green leafy sprays. Use images 2 and 3 strictly for the shape of the SAME clear glass vase, ignoring their yellow flowers. In a near-frontal view from slightly above, make the footed glass vase tall and slim with a subtly flared open mouth and gently tapering body, a small clear ball node above a short circular flat glass foot. Thin green stems cross within the water. Vase height including the base just under half the full arrangement height. Sparse individual stems bow wide at left and up at right just like image 1. Fine natural details, realistic transparent glass highlights. Remove the table, other bottles and furnishings.",
+  "file": "references/G022/generated/G022-01.png",
+  "note": "采用第 137 秒的白色切花搭配，依据另外两帧补足透明花器底部球节和细脚。花头朝向、背面枝叶及水线为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "982d25c997a5740be87d5b597938d5674709323b7e466caa121d21bc9922f080",
+  "inputSHA256": [
+    "00a73dece056b7d23fd8a38d19070f45d15a9f1ab598c689cae910e7ba95d415",
+    "7e11aeca15d887d9988dd83a003d3ea91e684dc6a0c7192b61c771b530f12ef4",
+    "dcf0c56dd378a8e13d3b172eacb62062e5ddb7eb25979001558c6961a917e6f1"
+  ]
+}

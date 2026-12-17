@@ -1,0 +1,88 @@
+{
+  "id": "G034",
+  "room": "餐厨",
+  "name": "窗下镀铬龙头",
+  "category": "厨卫",
+  "quantity": "1 套",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "大槽后方立柱式龙头，短直出水嘴与侧拨杆，和岛台长弧白龙头分属两处",
+  "material": "镜面镀铬金属",
+  "scale": "比对槽口宽度和背板到窗框净距",
+  "method": "曲线与车削件组合，拨杆独立",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 76,
+      "box": [
+        185,
+        262,
+        447,
+        658
+      ],
+      "crop": "references/G034/01m16s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m16s.webp",
+      "sha256": "68bea4c68f04f19fb6db6aa98112a193edd66cb247a6bf00bb8c87ac89c047c7",
+      "pixels": [
+        284,
+        761
+      ]
+    },
+    {
+      "t": 74,
+      "box": [
+        421,
+        315,
+        681,
+        652
+      ],
+      "crop": "references/G034/01m14s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m14s.webp",
+      "sha256": "2b2cf945b51a9b39ee9444325124a73127e132ba906a8d5b85770a3304aa4833",
+      "pixels": [
+        282,
+        648
+      ]
+    },
+    {
+      "t": 122,
+      "box": [
+        375,
+        420,
+        692,
+        708
+      ],
+      "crop": "references/G034/02m02s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m02s.webp",
+      "sha256": "7d743919988e9a0a72a2a4415c998a8e585c69821a6ef0bbd19dbfdc444692a4",
+      "pixels": [
+        343,
+        554
+      ]
+    },
+    {
+      "t": 75,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m15s.webp"
+    },
+    {
+      "t": 119,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m59s.webp"
+    },
+    {
+      "t": 120,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m00s.webp"
+    },
+    {
+      "t": 121,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m01s.webp"
+    },
+    {
+      "t": 128,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "保留窗下金属龙头与岛台白龙头的区别"
+}

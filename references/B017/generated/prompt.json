@@ -1,0 +1,18 @@
+{
+  "id": "B017",
+  "paths": [
+    "references/B017/00m32s.png",
+    "references/B017/00m31s.png",
+    "references/B017/00m52s.png"
+  ],
+  "prompt": "Use case product-mockup. Make a standalone, photoreal single-object product photograph to guide later 3D modeling of a real residence. Use the attached crops of one object as reference images. Respect the visible proportions and details, infer only missing surfaces conservatively. Keep the entire object visible with an even 8–10% clear margin on all sides, centered in a square composition. Use a long-lens, low distortion studio perspective and broad neutral diffuse lighting with readable material and form. Return one isolated object on genuine transparent alpha, with no studio floor or cast shadow. No labels, added props, surroundings, text, watermarks, multiple views or contact sheet. Image 1 is the primary silhouette. Image 2 supports its shape. Image 3 shows the shade less overexposed. Reconstruct this exact small table lamp, front-facing, in the same orientation, camera just slightly above the lampshade rim. Wide, shallow, ivory micro-pleated fabric conical shade, a tiny flat opening and modest cap at its crown. The lamp is off for this catalogue reference so the pleats can be read, with natural warm off-white fabric and a narrow turned hem. The shade is about 2.25 times as wide as the base. Sculptural asymmetrical matte black carved base, like one solid organic block interrupted by ONE prominent jagged aperture of air through the front. The left wall of the base is wide and convex. The right wall is slender, crooked, with two angular bends, connected to the left at the neck and at a thin bottom bridge. The bottom is wide enough to stand flat. The black base makes up the lower three fifths of the height. Match image 1's aperture contour and compact proportions, keep the hole see-through. No round pedestal, tripod, vase, text, cord, console, background scene or wall decor.",
+  "file": "references/B017/generated/B017-01.png",
+  "note": "补出黑色雕塑底座的不规则镂空与褶罩。原片分辨率较低，孔形、褶数和背面轮廓待核。",
+  "method": "内置 ImageGen",
+  "sha256": "433d4112d0d5a1bf61774f19f5276945bfd29c5303c90ffe5705a02a682942a9",
+  "inputSHA256": [
+    "8ed542144a810ede21dad35ea3ef8be70579c1370a96ad59e8f2c04cc115ff9d",
+    "32a9e84e6de6bb4ffc17f272d1c9f001e2726639cf7fdf349472d4a2fb92e2d8",
+    "cd086f1e87032bd3135fb2da92aea922b8e984b93e79fb8b5b920fabce711be8"
+  ]
+}

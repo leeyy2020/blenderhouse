@@ -1,0 +1,16 @@
+{
+  "id": "U021",
+  "paths": [
+    "references/U021/01m31s.png",
+    "references/U021/01m30s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Recreate the single integrated dressing nook in dusty pinkish brown from these two images with no clutter. Image 1 is the authority for the whole near frontal composition, image 2 shows drawer grooves and lighting. Tall rectangular built-in furniture block, about twice as high as wide, with thin continuous side cheek panels from top to bottom. From top down: exactly two flush handleless wall cupboard doors with center vertical seam occupying the upper 28 percent. Below them, a full-width shallow empty open shelf. A concealed warm LED strip under that shelf washes onto a second taller blush display niche with back panel, containing a slim muted grey socket plate flush at back right. The niche terminates in a simple flat desk surface above four drawer fronts in a precise 2 column by 2 row grid, divided by a dark recessed pull. Open recessed knee-space below all drawers with matching back. Use a warm dusty terracotta-taupe satin lacquer, slight grain. View nearly straight-on from a little above desk height with slight left-side depth. No adjacent white wardrobes, flowers, teddy bear, cosmetics, electrical cables, adapters, floor, lettering or loose props.",
+  "file": "references/U021/generated/U021-01.png",
+  "note": "梳妆柜保留上柜、双层壁龛、四抽及底部空位。去除台面杂物，侧板厚度和灯槽尺寸为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "b3474baf5ca322475bdc272c6ff4d1c9d07501960ff6ce438645829742eef064",
+  "inputSHA256": [
+    "a5a836204a57477c624a043278d6d3bccc51c3f61e241e6079110e7f5efc175d",
+    "e6660037bc24f1816d56e6bf33a8dcd9e526d194deb81b9ac3234771c1de3657"
+  ]
+}

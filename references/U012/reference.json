@@ -1,0 +1,68 @@
+{
+  "id": "U012",
+  "room": "主卧",
+  "name": "深色反光门洞包边",
+  "category": "建筑",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "从衣帽间进入床区，紧挨粉色抽屉柜，可看到灯光倒影。与主卫门洞保持通视",
+  "material": "深灰黑高反射饰面",
+  "scale": "用同侧通顶柜高度、反向机位门洞与床尾相对位置校正",
+  "method": "参数化门洞与高光饰板",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 118,
+      "box": [
+        76,
+        0,
+        405,
+        775
+      ],
+      "crop": "references/U012/01m58s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m58s-主卧床区.jpg",
+      "sha256": "c465a108c31ae04ec57654a4942762c9352910679d865efd23b79d44ba11cca8",
+      "pixels": [
+        356,
+        1488
+      ]
+    },
+    {
+      "t": 91,
+      "box": [
+        780,
+        242,
+        914,
+        683
+      ],
+      "crop": "references/U012/01m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m31s.webp",
+      "sha256": "69a586c5dc988ef2655baa1623f4bee932be1592666a250ca90961f2c6740304",
+      "pixels": [
+        146,
+        848
+      ]
+    },
+    {
+      "t": 106,
+      "box": [
+        374,
+        306,
+        625,
+        609
+      ],
+      "crop": "references/U012/01m46s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m46s-从浴室回望床区.jpg",
+      "sha256": "15954aba1c2d39f0f10d9d6b42d819d2a2c644271754d40db6c8db96c27c3f2c",
+      "pixels": [
+        272,
+        583
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "反光包边随主卧门洞制作，校正主卫通往床区的视线。"
+}

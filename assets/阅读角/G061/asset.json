@@ -1,0 +1,31 @@
+{
+  "id": "G061",
+  "name": "边几向日葵与花瓶",
+  "room": "阅读角",
+  "parts": {},
+  "objects": 30,
+  "vertices": 46830,
+  "size": [
+    0.29025,
+    0.12787,
+    0.39172
+  ],
+  "minimum": [
+    -0.12916,
+    -0.067,
+    0.0
+  ],
+  "maximum": [
+    0.16108,
+    0.06087,
+    0.39172
+  ],
+  "azimuth": 29,
+  "elevation": 16,
+  "folder": "assets/阅读角/G061",
+  "model": "G061.glb",
+  "source": "G061.blend",
+  "notes": "浅色鼓腹陶瓶配向日葵，仰视可见花冠",
+  "ref": "references/G061/generated/G061-01.png",
+  "quantity": "1 组"
+}

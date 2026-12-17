@@ -1,0 +1,80 @@
+{
+  "id": "B046",
+  "room": "地下楼梯",
+  "name": "上下层金属门及侧面控制板",
+  "category": "设备",
+  "quantity": "2 处",
+  "priority": "A",
+  "evidence": "多视角推定",
+  "notes": "地下过道与夹层平台各见一樘深色金属门，右侧有窄显示板，推测为同一部家用电梯的两个入口。功能与井道边界待核。",
+  "material": "深色金属面、黑色门套和发光小屏",
+  "scale": "按同一视角两门上下对位关系和已知层高估算，门宽未实测",
+  "method": "共用门面模块，上下层分别定位，预留井道调整空间",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 52,
+      "box": [
+        339,
+        249,
+        479,
+        604
+      ],
+      "crop": "references/B046/00m52s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+      "sha256": "991962f29c642d913350dc54ced18eea09f39efc55af2ad2cfcb67ea2509ab7f",
+      "pixels": [
+        152,
+        682
+      ]
+    },
+    {
+      "t": 34,
+      "box": [
+        520,
+        232,
+        668,
+        591
+      ],
+      "crop": "references/B046/00m34s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg",
+      "sha256": "aeae64fded0215ec9b24f7d25a710a48e8de1baf4e06639b5bab34672f724df5",
+      "pixels": [
+        161,
+        690
+      ]
+    },
+    {
+      "t": 33,
+      "box": [
+        388,
+        233,
+        522,
+        591
+      ],
+      "crop": "references/B046/00m33s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp",
+      "sha256": "656fc9740356328e784deb65de59082091eaca47e78a325b1e5a4438e8aaafa2",
+      "pixels": [
+        145,
+        688
+      ]
+    },
+    {
+      "t": 51,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m51s.webp"
+    },
+    {
+      "t": 53,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m53s.webp"
+    },
+    {
+      "t": 54,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "记录上下对位的金属门和侧面控制板，电梯用途待核。"
+}

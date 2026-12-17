@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一层与后院 · A 宅模型库</title>
+<link rel="stylesheet" href="style.css">
+<style>
+header{background:#fff}.bar{min-height:68px}.bar nav{display:flex;gap:24px;color:#305444;font-size:14px}.brand{font-size:20px}
+.brand .cube svg{width:21px;color:#fff}.brand .cube{display:grid;place-items:center;color:#fafaf7;background:#235742;width:32px;height:32px;border-radius:7px}
+.title{display:flex;justify-content:space-between;align-items:center;padding:26px 0 20px;flex-wrap:wrap;gap:18px}
+.topGrid{display:grid;grid-template-columns:1.9fr 1fr;border:1px solid var(--line);background:#fff;border-radius:13px;overflow:hidden}
+#stage{min-height:380px;height:clamp(410px,53vh,635px);background:#e9e9e3;position:relative;overflow:hidden;display:grid;place-items:center}
+#stage>img{width:100%;height:100%;object-fit:contain;max-height:100%;position:absolute;inset:0}
+#stage.scene>img{background:#d6d7d1;object-fit:cover}
+#stage model-viewer{position:absolute;inset:0;width:100%;height:100%;--poster-color:#e9e9e3;--progress-bar-color:#3e6951;outline:none}
+#busy,.pill{border-radius:6px;color:#23362c;background:#fffffff0;font-size:13px;position:absolute;z-index:2;padding:6px 11px}
+#busy{bottom:14px;left:14px;pointer-events:none}
+.pill{top:14px;right:14px;display:flex;align-items:center;gap:9px;font-size:13px}.pill button{font-size:13px}
+#detail{padding:clamp(18px,2vw,32px);display:flex;flex-direction:column;gap:13px}
+#detail h2{font-size:clamp(22px,2.0vw,32px);line-height:1.24}
+#detail p{line-height:1.65;font-size:14px;color:var(--muted)}#detail dl{grid-template-columns:65px minmax(0,1fr);font-size:14px}
+.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;font-size:14px}
+.downloads{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#detail .export{font-size:14px;padding:7px 13px}
+#trail,.switches{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#trail{padding:13px 0 20px;justify-content:space-between;border-bottom:1px solid var(--line)}
+#trail button,.switches button{padding:6px 12px;background:#fff;border:1px solid var(--line);border-radius:6px;font-size:14px}
+#trail button:hover,.switches button:hover{border-color:var(--green)}
+#trail button.active,.switches button.active,.switches button[aria-pressed=true],#trail button[aria-pressed=true]{background:var(--green);color:#fff;border-color:var(--green)}
+#stock{display:grid;grid-template-columns:repeat(auto-fill,minmax(182px,1fr));gap:20px 16px;margin-bottom:36px}
+#stock>a{color:var(--ink);font-size:14px;display:block;min-width:0}
+#stock img{width:100%;aspect-ratio:1;object-fit:contain;background:#edede7;border-radius:7px;border:1px solid #deded9}
+#stock>a.active img{outline:3px solid var(--green);outline-offset:2px}#stock span{font-size:12px;color:var(--muted);display:block;margin-top:9px}
+#stock strong{font-weight:550}.toolbar{padding-bottom:16px}.toolbar .search{width:260px}
+#count{font-size:13px;color:var(--muted)}
+#emptyState{padding:40px 0;font-size:15px}
+#detail .caption{margin:0}.pill i{width:1px;height:14px;background:var(--line)}
+#stage a.enlarge{position:absolute;top:12px;right:12px;background:white;padding:5px 10px;border-radius:6px;z-index:2;font-size:13px}
+#stage #still.guide{padding:20px}
+#stage .viewNote{position:absolute;left:12px;bottom:14px;z-index:2;background:#fff9eddf;color:var(--warm);font-size:13px;border-radius:5px;padding:4px 8px}
+@media(max-width:980px){.topGrid{grid-template-columns:1.35fr 1fr}#detail{gap:11px}#stage{height:100%}.toolbar .search{width:100%}.bar nav{gap:12px}.intro{padding:16px 0}.brand .project{display:none}}
+@media(max-width:740px){.brand{height:50px}.bar{display:flex;gap:5px}.bar nav{gap:11px;font-size:12px}.title{padding:16px 0}.topGrid{display:flex;flex-direction:column}#stage{height:45vh;min-height:295px}#stage.scene{height:auto;min-height:0;aspect-ratio:1.5}#detail dl{gap:7px}#detail{gap:9px}#detail h2{font-size:21px}
+#trail{gap:10px}#trail button,.switches button{padding:6px 9px;font-size:13px}.title .switches{gap:6px}#stock{grid-template-columns:repeat(2,minmax(0,1fr));gap:17px 11px}
+.actions{gap:9px;font-size:13px}.brand .cube{width:26px;height:26px}h1{font-size:26px}}
+</style>
+<script defer src="viewer/model-viewer.local.js"></script>
+<script defer src="viewer/library.js"></script>
+<script defer src="viewer/view.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a href="index.html" class="brand"><span class="cube"><svg width="21" height="21" viewBox="0 0 22 22" stroke="currentColor" fill="none" stroke-width="1.35"><path d="m2 6 9-5 9 5v10l-9 5-9-5zM2 6l9 5 9-5M11 11v10M6 4l9 5"/></svg></span>A 宅<span class="project">一层与后院</span></a>
+<nav><a href="index.html">物品图册</a><a href="generated.html">补图对照</a><a href="../assets/一层模型清单.csv" download>模型清单 ↓</a></nav>
+</div></header>
+<main class="wrap">
+<section class="title"><div><h1>一层模型库</h1><div class="summary" id="summary"></div></div>
+<div class="downloads"><a href="../scenes/ground/一层陈设.blend" download>陈设工程 .blend ↓</a><a class="export" href="../scenes/ground/一层单品与陈设.zip" download>下载整层素材包 ↓</a></div></section>
+<section class="topGrid">
+<div id="stage"></div><div id="detail"></div>
+</section>
+<div id="trail">
+<div class="switches" id="angles"></div>
+<div class="switches" id="pager"><button data-step="-1">← 上一件</button><button data-step="1">下一件 →</button></div>
+</div>
+<section>
+<div class="toolbar"><div class="switches" id="filter"></div><div class="tools"><span id="count"></span><label class="search"><input id="query" type="search" placeholder="搜索物品、配件编号或空间" aria-label="查找模型"></label></div></div>
+<div id="stock"></div><div id="emptyState" hidden>此分区没有匹配的物品。<button id="reset" class="subtle">显示全部</button></div>
+</section>
+</main>
+<footer class="wrap"><span>布景按原片比例试排，组合用于检查家具关系。尺寸为带配件的模型包围盒，供制作参考。</span>
+<div><a href="../assets/README.md">制作说明 ↗</a><a href="viewer/LICENSE.txt">模型查看器许可</a></div></footer>
+</body></html>

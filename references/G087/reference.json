@@ -1,0 +1,64 @@
+{
+  "id": "G087",
+  "room": "后院",
+  "name": "檐下白色摄像头",
+  "category": "设备",
+  "quantity": "2 处",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "一处在炉上，另一处靠洗手台与推拉门上方，白色短臂下接黑色镜面",
+  "material": "白色圆壳、黑色球形镜窗",
+  "scale": "以旁边墙面接线板和安装杆对照",
+  "method": "小型硬表面罩壳与墙座",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 67,
+      "box": [
+        328,
+        47,
+        414,
+        113
+      ],
+      "crop": "references/G087/01m07s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m07s.webp",
+      "sha256": "92a26de7069a2e91dc844c7e55c2342d1093bfa3f49f81b524d16919ef6beeb2",
+      "pixels": [
+        94,
+        127
+      ]
+    },
+    {
+      "t": 22,
+      "box": [
+        736,
+        244,
+        793,
+        285
+      ],
+      "crop": "references/G087/00m22s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m22s.webp",
+      "sha256": "318b36be289c8932118a4dfd0b1219415f40339a31141a011f0b471a1cda52fb",
+      "pixels": [
+        63,
+        80
+      ]
+    },
+    {
+      "t": 23,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m23s.webp"
+    },
+    {
+      "t": 24,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m24s-洗手台与平台高差.jpg"
+    },
+    {
+      "t": 68,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m08s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "随外墙设备统一定位檐下安装点"
+}

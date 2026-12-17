@@ -1,0 +1,76 @@
+{
+  "id": "G055",
+  "room": "阅读角",
+  "name": "白色豆袋椅",
+  "category": "软装",
+  "quantity": "1 张",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "靠窗放在采光井玻璃上方的圆毯上，斜靠背有自然塌陷，部分被边几挡住",
+  "material": "白色布艺，边沿可见滚边",
+  "scale": "参照玻璃地板分格和后方矮书架",
+  "method": "布料模拟软包塌陷和边缝",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 140,
+      "box": [
+        648,
+        538,
+        920,
+        641
+      ],
+      "crop": "references/G055/02m20s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m20s.webp",
+      "sha256": "59271d885289ea3ac47bee2060a22b9f6b8154b13d353f4a3497550315e8434f",
+      "pixels": [
+        295,
+        199
+      ]
+    },
+    {
+      "t": 2,
+      "box": [
+        824,
+        511,
+        1000,
+        623
+      ],
+      "crop": "references/G055/00m02s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m02s.webp",
+      "sha256": "dfb89b5847e40447e32c79b9ae618188166a528b6cc224a8fedb11d021ddd2f8",
+      "pixels": [
+        191,
+        216
+      ]
+    },
+    {
+      "t": 1,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m01s-入户第一眼.jpg"
+    },
+    {
+      "t": 139,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m19s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "软座自然塌陷，斜靠背滚边局部被边几遮挡",
+  "parts": [
+    "G056"
+  ],
+  "generated": {
+    "file": "references/G055/generated/G055-01.png",
+    "note": "根据玻璃地面两侧机位还原白色豆袋椅和细滚边。被黑色边几遮住的前角、背面及座面下陷程度为推定。",
+    "pixels": [
+      1774,
+      887
+    ],
+    "inputs": [
+      "references/G055/02m20s.png",
+      "references/G055/00m02s.png"
+    ]
+  },
+  "model": "assets/阅读角/G055/asset.json"
+}

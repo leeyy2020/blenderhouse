@@ -1,0 +1,89 @@
+{
+  "id": "B035",
+  "room": "琴角",
+  "name": "黑色吉他落地架",
+  "category": "设备",
+  "quantity": "1 只",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "托住吉他下缘，两条横脚接触地面，可见软垫挂钩。",
+  "material": "黑色圆管、深色防滑端套",
+  "scale": "按吉他琴箱最大宽度设脚距",
+  "method": "曲线弯管加端套和琴托",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 43,
+      "box": [
+        313,
+        703,
+        478,
+        752
+      ],
+      "crop": "references/B035/00m43s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m43s.webp",
+      "sha256": "71fac8a6c084090df64a85fbec76a59edfa7c837e336b7fa6c1e705847f84809",
+      "pixels": [
+        179,
+        95
+      ]
+    },
+    {
+      "t": 61,
+      "box": [
+        119,
+        394,
+        353,
+        464
+      ],
+      "crop": "references/B035/01m01s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m01s.webp",
+      "sha256": "9ff43750c8431ef2373f0787a1c623f4cbd161195d8cdfe0cd4834fff9cfadd2",
+      "pixels": [
+        254,
+        135
+      ]
+    },
+    {
+      "t": 52,
+      "box": [
+        674,
+        594,
+        764,
+        656
+      ],
+      "crop": "references/B035/00m52s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+      "sha256": "991962f29c642d913350dc54ced18eea09f39efc55af2ad2cfcb67ea2509ab7f",
+      "pixels": [
+        99,
+        120
+      ]
+    },
+    {
+      "t": 42,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m42s.webp"
+    },
+    {
+      "t": 44,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m44s.webp"
+    },
+    {
+      "t": 45,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m45s.webp"
+    },
+    {
+      "t": 55,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m55s.webp"
+    },
+    {
+      "t": 60,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m00s.webp"
+    }
+  ],
+  "parent": "B034",
+  "role": "随件",
+  "brief": "琴托随吉他制作，按琴箱宽度调整落地架脚距与支撑角度。"
+}

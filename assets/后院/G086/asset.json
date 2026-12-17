@@ -1,0 +1,31 @@
+{
+  "id": "G086",
+  "name": "后墙竖长壁灯",
+  "room": "后院",
+  "parts": {},
+  "objects": 5,
+  "vertices": 3296,
+  "size": [
+    0.132,
+    0.122,
+    0.386
+  ],
+  "minimum": [
+    -0.066,
+    -0.122,
+    0.0
+  ],
+  "maximum": [
+    0.066,
+    0.0,
+    0.386
+  ],
+  "azimuth": 32,
+  "elevation": 14,
+  "folder": "assets/后院/G086",
+  "model": "G086.glb",
+  "source": "G086.blend",
+  "notes": "竖长纹理灯罩配上下黑色端盖，两侧同款",
+  "ref": "references/G086/generated/G086-01.png",
+  "quantity": "至少 2 盏"
+}

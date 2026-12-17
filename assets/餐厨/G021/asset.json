@@ -1,0 +1,31 @@
+{
+  "id": "G021",
+  "name": "双线长条餐吊灯",
+  "room": "餐厨",
+  "parts": {},
+  "objects": 30,
+  "vertices": 7432,
+  "size": [
+    1.08,
+    0.124,
+    1.1561
+  ],
+  "minimum": [
+    -0.54,
+    -0.062,
+    -1.1561
+  ],
+  "maximum": [
+    0.54,
+    0.062,
+    0.0
+  ],
+  "azimuth": 19,
+  "elevation": -9,
+  "folder": "assets/餐厨/G021",
+  "model": "G021.glb",
+  "source": "G021.blend",
+  "notes": "双细吊线、透明弧罩与横向暖光管",
+  "ref": "references/G021/generated/G021-01.png",
+  "quantity": "1 盏"
+}

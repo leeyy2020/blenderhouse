@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A 宅 · 原片参考</title>
+<style>
+:root { color-scheme:light; --paper:#f7f6f1; --surface:#fffefa; --ink:#202f28; --dim:#55635b; --edge:#ced4c9; --active:#354e3f; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.58 "Source Sans 3","PingFang SC","Microsoft YaHei",sans-serif; -webkit-font-smoothing:antialiased; }
+main { max-width:1470px; margin:auto; padding:clamp(16px,3.2vw,46px); }
+h1,h2,h3,p { margin:0; }
+h1 { font-weight:650; font-size:clamp(31px,4.2vw,55px); letter-spacing:-.05em; line-height:1.12; }
+h2 { font-size:21px; font-weight:620; letter-spacing:-.03em; }
+h3 { font-size:16px; font-weight:610; }
+a { color:var(--active); text-underline-offset:.22em; }
+button,select,input { color:inherit; font:inherit; }
+button { cursor:pointer; }
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible { outline:2px solid #397649; outline-offset:3px; }
+header { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:16px; padding-bottom:20px; border-bottom:1px solid var(--edge); }
+.source,.facts,.head-links,.caption,.moment,.explanation { color:var(--dim); font-size:13px; }
+.source { margin-top:9px; }
+.head-links { display:flex; align-items:center; flex-wrap:wrap; gap:12px; }
+.controls { display:flex; margin:18px 0; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+nav { display:flex; flex-wrap:wrap; gap:4px; }
+nav button,.step,.close,select { border:1px solid var(--edge); border-radius:5px; padding:6px 10px; background:var(--surface); font-size:14px; }
+nav button[aria-pressed=true] { background:var(--active); border-color:var(--active); color:white; }
+nav button:hover,.step:hover,.close:hover { box-shadow:inset 0 0 0 1px var(--active); }
+.step:disabled { opacity:.38; cursor:default; box-shadow:none; }
+.group { margin:28px 0 36px; }
+.group-head { display:flex; flex-wrap:wrap; gap:4px 15px; align-items:baseline; margin-bottom:11px; }
+.group-head p { color:var(--dim); font-size:14px; }
+.grid { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:14px; }
+.all-grid { display:grid; grid-template-columns:repeat(10,minmax(0,1fr)); gap:10px; }
+.frame-button { font:inherit; border:0; margin:0; padding:0; width:100%; min-width:0; background:transparent; color:inherit; text-align:left; display:block; }
+.frame-button:hover .frame-pic { outline:2px solid var(--active); outline-offset:2px; }
+.frame-pic { width:100%; aspect-ratio:9/16; display:block; border-radius:5px; background-color:#eae9df; background-size:600% 500%; background-repeat:no-repeat; }
+.moment { display:block; margin-top:6px; font-variant-numeric:tabular-nums; }
+.frame-name { display:block; font-weight:600; line-height:1.45; font-size:15px; }
+.moment b { color:var(--active); font-size:11px; font-weight:540; }
+#time-head { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin-bottom:12px; font-size:14px; }
+.explanation { max-width:78ch; }
+footer { border-top:1px solid var(--edge); margin-top:24px; padding:14px 0; }
+dialog { background:var(--surface); color:var(--ink); border:1px solid var(--edge); border-radius:10px; padding:0; width:min(910px,95vw); max-height:93dvh; overflow:auto; }
+dialog::backdrop { background:rgba(18,25,22,.77); }
+.dialog-inner { display:grid; grid-template-columns:minmax(0,1fr) minmax(200px,.64fr); }
+.stage { background:#e6e8e0; display:grid; place-items:center; }
+.stage img { max-width:100%; max-height:88dvh; width:auto; height:auto; display:block; }
+.dialog-side { padding:20px; display:flex; flex-direction:column; align-items:flex-start; gap:12px; }
+.dialog-side h2 { font-size:22px; }
+.dialog-side .close { align-self:flex-end; }
+.dialog-side .describe { font-size:15px; }
+.seek { width:100%; margin-top:auto; padding-top:15px; }
+.seek label,.seek output { font-size:13px; color:var(--dim); }
+.seek input { width:100%; accent-color:var(--active); }
+.step-controls { display:flex; flex-wrap:wrap; gap:6px; }
+[hidden] { display:none!important; }
+@media(max-width:900px) {
+ .grid {grid-template-columns:repeat(4,minmax(0,1fr));}
+ .all-grid {grid-template-columns:repeat(7,minmax(0,1fr));}
+}
+@media(max-width:620px) {
+ .grid {grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px;}
+ .all-grid {grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px;}
+ .controls {margin:12px 0;} nav button {font-size:13px;}
+ .group {margin:19px 0 25px;} .group-head p {font-size:13px;}
+ dialog {width:95vw;} .dialog-inner {grid-template-columns:1fr;}
+ .stage img {max-height:50dvh;} .dialog-side {padding:12px; gap:6px; position:relative;} .dialog-side .close {position:absolute;right:10px;top:8px;}
+ .dialog-side h2 {font-size:19px;} .seek {padding-top:0;}
+}
+</style>
+</head>
+<body>
+<main>
+<header><div><h1>A 宅 · 原片参考</h1><p class="source">@ni尤珍　《270平叠墅｜今天用roomtour看我家》　<a href="https://www.xiaohongshu.com/discovery/item/6a58a0fe000000000301f3d9?source=webshare&amp;xsec_token=ABdmRxRk86SLcIi0-jbfpK7oZXy_S1WGU8t4ifVyh2K_s%3D&amp;xsec_source=pc_share" target="_blank" rel="noopener noreferrer">打开原视频 ↗</a></p></div>
+<div class="head-links"><a href="22张关键视图总览.jpg" target="_blank" rel="noopener">整张看 22 个视角 ↗</a><a href="../index.html">回到方案 A</a></div></header>
+<div class="controls">
+<nav aria-label="浏览方式"><button id="key-mode" type="button" aria-pressed="true">关键视图 · 22</button><button id="all-mode" type="button" aria-pressed="false">逐秒浏览 · 145</button></nav>
+<p class="facts">00:00–02:24 · 每秒一帧 · 1080 × 1920</p></div>
+<section id="picked" aria-label="按空间筛选的关键视图"><nav id="filters" aria-label="按空间筛选"></nav><div id="groups"></div></section>
+<section id="all" hidden aria-label="全部逐秒截帧"><div id="time-head"><label for="interval">时间段</label><select id="interval"></select><span class="caption">点开任一帧可逐秒前后查看。</span></div><div id="timeline" class="all-grid"></div></section>
+<footer><p class="explanation">原片是一套约 270 ㎡ 的叠拼下跃，屋主在 00:16 将餐厨外的院子标为“30 平后院”。方案 A 把这处院子改作入户前院，并将客厅放到地上一层。图集记录原宅，方案尺寸见平面草图。</p></footer>
+</main>
+<dialog id="detail" aria-labelledby="frame-title"><div class="dialog-inner">
+<div class="stage"><img id="full-frame" alt=""></div>
+<div class="dialog-side"><button class="close" type="button" id="close-frame">关闭</button>
+<p class="moment" id="frame-meta"></p><h2 id="frame-title"></h2><p class="describe" id="frame-caption"></p>
+<a id="full-link" target="_blank" rel="noopener">打开原尺寸图片 ↗</a>
+<div class="seek"><label for="seeker" id="seek-label">浏览画面</label>　<output id="position" for="seeker"></output><input type="range" id="seeker" min="0" step="1" value="0"></div>
+<div class="step-controls"><button class="step" id="prev" type="button">← 上一张</button><button class="step" id="next" type="button">下一张 →</button></div>
+</div></div></dialog>
+<script type="application/json" id="catalog">{
+ "title": "270平叠墅｜今天用roomtour看我家",
+ "author": "ni尤珍",
+ "link": "https://www.xiaohongshu.com/discovery/item/6a58a0fe000000000301f3d9?source=webshare&xsec_token=ABdmRxRk86SLcIi0-jbfpK7oZXy_S1WGU8t4ifVyh2K_s%3D&xsec_source=pc_share",
+ "count": 145,
+ "groups": [
+  {
+   "id": "entry",
+   "name": "一层 · 入户与餐厨",
+   "note": "顺着视线从入户柜看到餐桌、楼梯和院门。",
+   "frames": [
+    {
+     "t": 1,
+     "title": "入户第一眼",
+     "caption": "进门先见高柜，右侧开口透出院子的自然光。可参考玄关如何遮住一部分室内视线。",
+     "path": "关键视图/00m01s-入户第一眼.jpg"
+    },
+    {
+     "t": 4,
+     "title": "健身区与镜墙",
+     "caption": "跑步机朝向窗，左墙的镜像重复了器械。估算空间时，镜像只算一次。",
+     "path": "关键视图/00m04s-健身区与镜墙.jpg"
+    },
+    {
+     "t": 8,
+     "title": "岛台与餐桌",
+     "caption": "白色岛台接木色餐桌，后面是整排厨房柜体。能看清备餐台与就餐区的前后关系。",
+     "path": "关键视图/00m08s-岛台与餐桌.jpg"
+    },
+    {
+     "t": 12,
+     "title": "餐桌、院门与楼梯",
+     "caption": "餐桌在左，正前方的玻璃门通院子，起步台阶贴着门洞右侧。三者的位置在这一帧里都能对上。",
+     "path": "关键视图/00m12s-餐桌、院门与楼梯.jpg"
+    },
+    {
+     "t": 129,
+     "title": "窗与玻璃门并排",
+     "caption": "从室内较远处回看，左边是窗下台面，右边是院门方向的玻璃门，中间有一段实墙。",
+     "path": "关键视图/02m09s-窗与玻璃门并排.jpg"
+    },
+    {
+     "t": 137,
+     "title": "沿餐桌向内看",
+     "caption": "换到餐桌另一端，长桌、座椅、壁龛和后方开口同框，可以补上朝院子看时背后的空间。",
+     "path": "关键视图/02m17s-沿餐桌向内看.jpg"
+    }
+   ]
+  },
+  {
+   "id": "yard",
+   "name": "一层 · 30 ㎡ 后院",
+   "note": "用正看院门、横看花池和从院中回望房子的角度拼出院落。",
+   "frames": [
+    {
+     "t": 16,
+     "title": "院门与铺地分界",
+     "caption": "正看黑色院门，木平台接向门口，浅色铺地在左。院墙上方可以看见相邻住宅。",
+     "path": "关键视图/00m16s-院门与铺地分界.jpg"
+    },
+    {
+     "t": 19,
+     "title": "木平台与长花池",
+     "caption": "镜头转向院墙，能看到木平台的宽度变化、靠墙花池和上方的木色挡板。",
+     "path": "关键视图/00m19s-木平台与长花池.jpg"
+    },
+    {
+     "t": 21,
+     "title": "遮阳伞下的座位",
+     "caption": "斜看整个休息区，伞、圆桌和折叠椅靠在浅色铺地一侧，木平台沿边通行。",
+     "path": "关键视图/00m21s-遮阳伞下的座位.jpg"
+    },
+    {
+     "t": 24,
+     "title": "洗手台与平台高差",
+     "caption": "从院内回看，洗手台接在花池末端，旁边是黑框玻璃门。近处的木平台边缘比浅色铺地略高。",
+     "path": "关键视图/00m24s-洗手台与平台高差.jpg"
+    },
+    {
+     "t": 26,
+     "title": "回看外墙与窗",
+     "caption": "从伞下回望外墙，能看到深色窗框、墙下的木平台，以及一侧绿植和室外设备的位置。",
+     "path": "关键视图/00m26s-回看外墙与窗.jpg"
+    }
+   ]
+  },
+  {
+   "id": "lower",
+   "name": "地下 · 客厅与夹层",
+   "note": "下楼、仰看采光井、再从高处俯看客厅。",
+   "frames": [
+    {
+     "t": 30,
+     "title": "向下看的楼梯",
+     "caption": "石质踏步转向下层，玻璃栏板沿楼梯边缘延伸。可参考下楼时看到的高差。",
+     "path": "关键视图/00m30s-向下看的楼梯.jpg"
+    },
+    {
+     "t": 34,
+     "title": "挑空客厅与夹层",
+     "caption": "沙发背后是低处的储物间，上方是书房和栏板。画面中“5.4 m”来自屋主对地下室层高的标注。",
+     "path": "关键视图/00m34s-挑空客厅与夹层.jpg"
+    },
+    {
+     "t": 38,
+     "title": "仰看室内采光井",
+     "caption": "站在下层向上看，顶部的透光开口与夹层书房上下同框，能读出自然光从哪里进来。",
+     "path": "关键视图/00m38s-仰看室内采光井.jpg"
+    },
+    {
+     "t": 40,
+     "title": "从高处俯看客厅",
+     "caption": "从上方能同时看到沙发、地毯、花形软垫和影音墙。这一帧适合拿来核对平面里的家具朝向。",
+     "path": "关键视图/00m40s-从高处俯看客厅.jpg"
+    },
+    {
+     "t": 52,
+     "title": "楼梯如何接到夹层",
+     "caption": "从客厅平视，长梯段沿右侧斜上，接到书房一层的平台。与 00:40 对看能分清平面位置和高度。",
+     "path": "关键视图/00m52s-楼梯如何接到夹层.jpg"
+    }
+   ]
+  },
+  {
+   "id": "suite",
+   "name": "二层 · 主卧套房",
+   "note": "从衣帽间进浴室，再反看卧室。",
+   "frames": [
+    {
+     "t": 87,
+     "title": "套房入口与衣帽间",
+     "caption": "进门后先见通长柜体和衣帽间走道，木地板把入口引向内侧。",
+     "path": "关键视图/01m27s-套房入口与衣帽间.jpg"
+    },
+    {
+     "t": 89,
+     "title": "衣帽间旁的玻璃门",
+     "caption": "换个角度能同时看到试衣镜、坐凳与黑框玻璃移门，补足套房入口看不到的一侧。",
+     "path": "关键视图/01m29s-衣帽间旁的玻璃门.jpg"
+    },
+    {
+     "t": 93,
+     "title": "从门口看浴室",
+     "caption": "透过移门可以看到左侧台面、座椅和窗前浴缸，用作浴室进深和视线的参考。",
+     "path": "关键视图/01m33s-从门口看浴室.jpg"
+    },
+    {
+     "t": 97,
+     "title": "淋浴区与浴缸",
+     "caption": "侧看玻璃隔断，右侧是带坐台的淋浴区，左侧可见浴缸。",
+     "path": "关键视图/01m37s-淋浴区与浴缸.jpg"
+    },
+    {
+     "t": 106,
+     "title": "从浴室回望床区",
+     "caption": "反向看穿黑框门，前景是梳妆台和座椅，远处露出床角。与 01:33 是一对相反的视角。",
+     "path": "关键视图/01m46s-从浴室回望床区.jpg"
+    },
+    {
+     "t": 118,
+     "title": "主卧床区",
+     "caption": "从套房门边看进床区，床、床头柜、落地窗帘和床侧通道同框。",
+     "path": "关键视图/01m58s-主卧床区.jpg"
+    }
+   ]
+  }
+ ]
+}</script>
+<script>
+  const catalog = JSON.parse(document.getElementById('catalog').textContent);
+  const byId = id => document.getElementById(id);
+  const clock = t => String(Math.floor(t / 60)).padStart(2, '0') + ':' + String(t % 60).padStart(2, '0');
+  const keyFrames = new Map();
+  for (const group of catalog.groups) for (const frame of group.frames) keyFrames.set(frame.t, {...frame, group:group.name});
+  const allSeconds = Array.from({length:catalog.count}, (_,t)=>t);
+  const paths = t => keyFrames.get(t)?.path || '逐秒补充/' + clock(t).replace(':','m') + 's.webp';
+  const dialog = byId('detail');
+  let filter = 'any';
+  let sequence = [];
+  let current = 0;
+  let lastFocus;
+  function make(tag, text='', css='') {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    if (css) node.className = css;
+    return node;
+  }
+  function card(t, inGrid, list) {
+    const entry = keyFrames.get(t);
+    const b = make('button','','frame-button');
+    b.type = 'button';
+    b.setAttribute('aria-label', clock(t) + ' ' + (entry?.title || '逐秒画面'));
+    const thumb = make('span','','frame-pic');
+    const lo = Math.floor(t / 30)*30, idx = t % 30;
+    thumb.style.backgroundImage = 'url("预览/' + String(lo).padStart(3,'0') + '.webp")';
+    thumb.style.backgroundPosition = (idx%6)*20+'% '+Math.floor(idx/6)*25+'%';
+    const time = make('span',clock(t),'moment');
+    if (inGrid && entry) time.append(make('b','  精选'));
+    b.append(thumb,time);
+    if (!inGrid) b.append(make('span',entry.title,'frame-name'));
+    b.onclick = () => {
+      lastFocus = b; sequence = list; current = list.indexOf(t);
+      showFrame(); dialog.showModal(); byId('close-frame').focus({preventScroll:true});
+    };
+    return b;
+  }
+  function renderPicks() {
+    const target=byId('groups'); target.replaceChildren();
+    const groups = catalog.groups.filter(g=>filter==='any'||g.id===filter);
+    const list=groups.flatMap(g=>g.frames.map(f=>f.t));
+    for (const g of groups) {
+      const section=make('section','','group'), head=make('div','','group-head'), grid=make('div','','grid');
+      head.append(make('h2',g.name),make('p',g.note));
+      for(const f of g.frames) grid.append(card(f.t,false,list));
+      section.append(head,grid);target.append(section);
+    }
+  }
+  function renderTimeline() {
+    const start = Number(byId('interval').value);
+    byId('timeline').replaceChildren(...allSeconds.slice(start,start+30).map(t=>card(t,true,allSeconds)));
+  }
+  function setMode(all) {
+    byId('key-mode').setAttribute('aria-pressed',String(!all));
+    byId('all-mode').setAttribute('aria-pressed',String(all));
+    byId('picked').hidden=all;
+    byId('all').hidden=!all;
+    if (all) renderTimeline();
+  }
+  function showFrame() {
+    const t=sequence[current], entry=keyFrames.get(t), path=paths(t), all=!byId('all').hidden;
+    byId('full-frame').src=path;
+    byId('full-frame').alt=clock(t)+' '+(entry?.title || '原视频画面');
+    byId('frame-meta').textContent=clock(t)+'  ·  '+(entry?.group || '原片逐秒截帧');
+    byId('frame-title').textContent=entry?.title || '逐秒画面';
+    byId('frame-caption').textContent=entry?.caption || '';
+    byId('full-link').href=path;
+    byId('seek-label').textContent=all?'逐秒定位':'本组关键视图';
+    byId('seeker').max=sequence.length-1;byId('seeker').value=current;
+    byId('position').textContent=(current+1)+' / '+sequence.length;
+    byId('prev').disabled=current===0;byId('next').disabled=current===sequence.length-1;
+  }
+  function move(step) {
+    current=Math.max(0,Math.min(sequence.length-1,current+step));showFrame();
+  }
+  const filters = byId('filters');
+  for (const [id,title] of [['any','全部空间'],...catalog.groups.map(g=>[g.id,g.name.split(' · ')[1]])]) {
+    const b=make('button',title);b.type='button';b.setAttribute('aria-pressed',String(id===filter));
+    b.onclick=()=>{filter=id;for(const child of filters.children)child.setAttribute('aria-pressed',String(child===b));renderPicks();};
+    filters.append(b);
+  }
+  for(let i=0;i<catalog.count;i+=30){
+    const o=make('option',clock(i)+' – '+clock(Math.min(i+29,catalog.count-1)));o.value=i;byId('interval').append(o);
+  }
+  byId('key-mode').onclick=()=>setMode(false);byId('all-mode').onclick=()=>setMode(true);
+  byId('interval').onchange=renderTimeline;
+  byId('prev').onclick=()=>move(-1);byId('next').onclick=()=>move(1);
+  byId('seeker').oninput=e=>{current=Number(e.target.value);showFrame();};
+  byId('close-frame').onclick=()=>dialog.close();
+  dialog.addEventListener('close',()=>lastFocus?.focus({preventScroll:true}));
+  dialog.addEventListener('keydown',e=>{
+    if(e.target===byId('seeker'))return;
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();move(e.key==='ArrowLeft'?-1:1);}
+  });
+  renderPicks();
+</script></body></html>

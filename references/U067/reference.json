@@ -1,0 +1,36 @@
+{
+  "id": "U067",
+  "room": "次卧",
+  "name": "门边通顶衣柜",
+  "category": "家具",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "方案补绘",
+  "notes": "补绘图左前方通顶白柜，腰部横向深色缝贯穿，柜后接床区",
+  "material": "米白平板、黑色凹槽",
+  "scale": "以补绘室内净高与床侧进深估算",
+  "method": "复用平板柜模组，调整水平分缝",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": "J18",
+      "box": [
+        0,
+        0,
+        212,
+        993
+      ],
+      "crop": "references/U067/design-J18.png",
+      "file": "villa-concept/方案A/原片层级校准稿/18-二层次卧补绘.jpg",
+      "sha256": "1ddb42c2dcffbfd59a33a5f77df89df6f205ed13bc46fa73f11e18879b723941",
+      "pixels": [
+        231,
+        1438
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "门边衣柜仅见于补绘，侧墙位置与进深待确认。"
+}

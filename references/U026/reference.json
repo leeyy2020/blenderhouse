@@ -1,0 +1,60 @@
+{
+  "id": "U026",
+  "room": "衣帽间",
+  "name": "黑色嵌入轨道灯",
+  "category": "灯具",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "轨道横跨镜前天花，细长圆柱灯朝下，轨道端另有短条发光段",
+  "material": "哑黑轨道与灯筒",
+  "scale": "按主卫门框宽度和轨道两端距墙位置估算",
+  "method": "曲线轨道与可转向灯筒",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 112,
+      "box": [
+        0,
+        172,
+        916,
+        293
+      ],
+      "crop": "references/U026/01m52s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m52s.webp",
+      "sha256": "b842997736b9e21e87574ede2ce4edc762715f6a967fc1b0220b16d481769dd3",
+      "pixels": [
+        990,
+        233
+      ]
+    },
+    {
+      "t": 89,
+      "box": [
+        351,
+        85,
+        492,
+        160
+      ],
+      "crop": "references/U026/01m29s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m29s-衣帽间旁的玻璃门.jpg",
+      "sha256": "60fcf57238b04ef2e02bac71c7b40780ad2299ba0a81b89c01cff1f2d1e82def",
+      "pixels": [
+        153,
+        145
+      ]
+    },
+    {
+      "t": 88,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m28s.webp"
+    },
+    {
+      "t": 113,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m53s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "黑色顶轨与下照灯随天花安装，作为镜前照明参考。"
+}

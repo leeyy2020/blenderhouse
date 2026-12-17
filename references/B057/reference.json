@@ -1,0 +1,88 @@
+{
+  "id": "B057",
+  "room": "储物间",
+  "name": "夹层下过道与储物间开口",
+  "category": "建筑",
+  "quantity": "1 处",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "开口在照片墙右侧与金属门左侧之间，左边竖向木色收口，通道后方为柜壁。原片未交代储物间内部全貌。",
+  "material": "浅木色侧板、白墙及浅灰地面",
+  "scale": "对照金属门、边柜高度和上方平台，内部进深待核",
+  "method": "按可见边界开洞，通道与补绘储物间独立调整",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 31,
+      "box": [
+        451,
+        283,
+        936,
+        701
+      ],
+      "crop": "references/B057/00m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m31s.webp",
+      "sha256": "ecc13bd10a09512c79a5030d30565ed4ce7cfa5e23e3dd09266152baaf72579b",
+      "pixels": [
+        524,
+        803
+      ]
+    },
+    {
+      "t": 32,
+      "box": [
+        331,
+        448,
+        761,
+        858
+      ],
+      "crop": "references/B057/00m32s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m32s.webp",
+      "sha256": "bef5b80331f979cf62d61cb3d9dfe609e7efb68ee59d6614cb987fb00b143b70",
+      "pixels": [
+        465,
+        788
+      ]
+    },
+    {
+      "t": 34,
+      "box": [
+        386,
+        420,
+        547,
+        575
+      ],
+      "crop": "references/B057/00m34s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg",
+      "sha256": "aeae64fded0215ec9b24f7d25a710a48e8de1baf4e06639b5bab34672f724df5",
+      "pixels": [
+        175,
+        298
+      ]
+    },
+    {
+      "t": 33,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp"
+    },
+    {
+      "t": 51,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m51s.webp"
+    },
+    {
+      "t": 52,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg"
+    },
+    {
+      "t": 53,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m53s.webp"
+    },
+    {
+      "t": 54,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "保留夹层下过道与储物间开口，内部进深待核。"
+}

@@ -1,0 +1,94 @@
+{
+  "id": "G025",
+  "room": "餐厨",
+  "name": "岛台插花",
+  "category": "装饰",
+  "quantity": "1 组，最多 2 瓶",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "白台面靠窗端，蓝白绣球与粉色花束出现不同搭配，区别于木桌切花",
+  "material": "透明直筒玻璃、蓝白及粉色小花",
+  "scale": "对照岛台龙头高度及后墙开关",
+  "method": "玻璃瓶分件，花簇实例化",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已随主件制作",
+  "refs": [
+    {
+      "t": 10,
+      "box": [
+        9,
+        474,
+        170,
+        566
+      ],
+      "crop": "references/G025/00m10s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp",
+      "sha256": "cc66acec2b86fcd9e82ef7d7a87111d4892c0aef90a03185a027b39b73deaa38",
+      "pixels": [
+        175,
+        177
+      ]
+    },
+    {
+      "t": 128,
+      "box": [
+        426,
+        437,
+        540,
+        539
+      ],
+      "crop": "references/G025/02m08s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp",
+      "sha256": "e9afc623734fe558e3318d781f20f0cfba601a3b143ac67ed24008e399bb90cd",
+      "pixels": [
+        124,
+        196
+      ]
+    },
+    {
+      "t": 80,
+      "box": [
+        0,
+        78,
+        132,
+        226
+      ],
+      "crop": "references/G025/01m20s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m20s.webp",
+      "sha256": "04cd6ce89dd06c0f803e0eae568eda3ce7a22d6a8ebfc8f59314c0dbd08e8ee4",
+      "pixels": [
+        143,
+        285
+      ]
+    },
+    {
+      "t": 8,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m08s-岛台与餐桌.jpg"
+    },
+    {
+      "t": 9,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m09s.webp"
+    },
+    {
+      "t": 13,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m13s.webp"
+    },
+    {
+      "t": 14,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m14s.webp"
+    },
+    {
+      "t": 129,
+      "file": "villa-concept/方案A/原片参考/关键视图/02m09s-窗与玻璃门并排.jpg"
+    },
+    {
+      "t": 141,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m21s.webp"
+    }
+  ],
+  "parent": "G016",
+  "role": "随件",
+  "brief": "靠窗端放一组玻璃插花，花色择一版",
+  "model": "assets/餐厨/G016/asset.json"
+}

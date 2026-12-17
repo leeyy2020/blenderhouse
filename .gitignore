@@ -1,0 +1,48 @@
+# 面试讲稿原文、Word 稿和内嵌讲稿的离线演示
+/showcase/talk.txt
+/面试材料/
+
+# showcase/build.py 生成的演示数据也包含完整讲稿
+/showcase/data.js
+
+# 本地渲染工作区、独立站点仓库与缓存
+/work/
+/sites/blenderhouse/
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+node_modules/
+*.log
+*.tmp
+*.blend[0-9]*
+*.blend@
+
+# 大型导出包和装配工程，保留 assets 下的单品源文件
+/catalog/generated.zip
+/scenes/ground/一层单品与陈设.zip
+/scenes/ground/一层陈设.blend
+/renders/ground-walk*/*.blend
+/renders/*/frames/
+/renders/ground-walk*/Colab-GPU试算.ipynb
+
+# 旧版分镜的试渲图、对照图和音轨。后期脚本仍会读取 shots.json
+/renders/ground-tour/*
+!/renders/ground-tour/shots.json
+
+# 已停用的四步造型实验，仅保留许可和实测汇总
+/research/four-step/*
+!/research/four-step/LICENSE_MODEL
+!/research/four-step/timing.csv
+
+# GLB 的浏览器缓存、离线打包副本和未使用的试拍图
+/catalog/viewer/mesh/
+/showcase/media/meshes/*.glb.gz
+/showcase/media/gallery/*.webp
+!/showcase/media/gallery/*-thumb.webp
+/showcase/media/spin/
+/showcase/media/chair-draft.png
+/showcase/media/route/*.jpg
+!/showcase/media/route/18.jpg

@@ -1,0 +1,18 @@
+{
+  "id": "G063",
+  "paths": [
+    "references/G063/00m21s.png",
+    "references/G063/00m15s.png",
+    "references/G063/00m24s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. Reconstruct one free-standing open offset cantilever garden parasol including its support and weighted base. Image 1 supplies the warm sand taupe canopy profile and underside struts. Image 2 supplies the structure from base to top. Image 3 shows fabric and rib detail. A broad shallow square tan fabric canopy with a small raised vent cap, pale grey aluminum ribs radiating from one flush central hub, dark hinge joints. Exactly one aluminum mast stands offset to the far left in a low thick square graphite-grey weighted base with subtle molded panels. A thin support stay and elbowed main arm angle out from the mast to hold the canopy over the completely empty area to the right. Clear view from just below canopy level at a slight angle to see the underside, full base and pivot. Keep all canopy corners within the image. Total span somewhat greater than mast height. No central pole below the canopy, no second support. Remove chairs, table, planting, walls, house and awnings.",
+  "file": "references/G063/generated/G063-01.png",
+  "note": "以第 21 秒确定伞帽与伞骨，第 15 秒确定侧柱及配重。伞面远端角、背部铰链和被遮挡的底座轮廓为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "0f1fdeadf4144ce8f61000b5f8271d6e3ecad1fa8d87c294d32a64e93f0af29b",
+  "inputSHA256": [
+    "8bc8e0dc24fe1a75d93c2e2721b62968cfbcc85a1d9402e012677c3b08c86c77",
+    "47d82f8ef56d4fb17314e1e231f6b167bfdd4890f6a46b9a5fc53a70a102bfcb",
+    "2a5e1328d330b0d9bf24e2636232e85b5beab20a3126e945f81150773d4b1900"
+  ]
+}

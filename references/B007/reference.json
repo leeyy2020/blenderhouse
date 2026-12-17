@@ -1,0 +1,108 @@
+{
+  "id": "B007",
+  "room": "地下客厅",
+  "name": "直筒透明花瓶",
+  "category": "装饰",
+  "quantity": "1 只",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "置于黑色边几。瓶底较厚，可见水线、叶片和枝干折射。",
+  "material": "清玻璃、透明水体",
+  "scale": "以方几台面宽度和瓶身高径比为准",
+  "method": "剖面旋转出双层壁厚，分建水面与瓶底",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 83,
+      "box": [
+        0,
+        0,
+        263,
+        273
+      ],
+      "crop": "references/B007/01m23s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m23s.webp",
+      "sha256": "58dd9916d2d04ade3bab1f26f0d50dc039030ed580592fcd108d4bafeb65ea1e",
+      "pixels": [
+        285,
+        525
+      ]
+    },
+    {
+      "t": 66,
+      "box": [
+        647,
+        129,
+        761,
+        212
+      ],
+      "crop": "references/B007/01m06s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m06s.webp",
+      "sha256": "34523eec833bceff893b8775e45eb748db982a7ecc01670d5c27c7f278056f07",
+      "pixels": [
+        124,
+        161
+      ]
+    },
+    {
+      "t": 55,
+      "box": [
+        565,
+        723,
+        661,
+        841
+      ],
+      "crop": "references/B007/00m55s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m55s.webp",
+      "sha256": "91a5fbc89e71b46e810991ddb54d41887acd24d017a73c1eb0fb0aa2846b97fd",
+      "pixels": [
+        104,
+        227
+      ]
+    },
+    {
+      "t": 34,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg"
+    },
+    {
+      "t": 40,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m40s-从高处俯看客厅.jpg"
+    },
+    {
+      "t": 52,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg"
+    },
+    {
+      "t": 54,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp"
+    },
+    {
+      "t": 60,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m00s.webp"
+    },
+    {
+      "t": 84,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m24s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "保留透明直筒瓶的厚底、水线和枝条折射，可与绿枝一起移动。",
+  "parts": [
+    "B008"
+  ],
+  "generated": {
+    "file": "references/B007/generated/B007-01.png",
+    "note": "依据瓶底折射、水线和侧视比例补出直筒清玻璃瓶。瓶口被枝叶遮住，厚度为推定，绿枝随件另配。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/B007/01m23s.png",
+      "references/B007/01m06s.png",
+      "references/B007/00m55s.png"
+    ]
+  }
+}

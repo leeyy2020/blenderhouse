@@ -1,0 +1,16 @@
+{
+  "id": "U004",
+  "paths": [
+    "references/U004/01m31s.png",
+    "references/U004/01m55s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the front of the suspended bedside drawer and the slight overhang of the thin dark top, image 2 shows another angle of the matching bedside cabinet. Reconstruct a single clean, shallow, wall-hung floating nightstand on its own, horizontal charcoal rectangular slab with one wide handleless flat front drawer, a fine dark horizontal reveal below the thin top, square corners with tiny softened bevels, matte dark graphite finish with subtle broad reflections. Approximate proportions width 55, depth 40, height 22. Camera slightly elevated from front right, revealing top surface, full front panel and one side. The back mounting plane is concealed. Nothing is placed on top. No free-standing legs, no visible bracket, no lower shelf, cables, plugs, flowers, vase, bed or walls.",
+  "file": "references/U004/generated/U004-01.png",
+  "note": "据床两侧柜体露出的台面与悬空下沿还原单只床头柜。柜深、抽屉数量和背部安装方式待核。",
+  "method": "内置 ImageGen",
+  "sha256": "c76bed622141738f1c7699ab997284e7324670e0c6cc7b32ed1bea0da98cd7df",
+  "inputSHA256": [
+    "69b23685600df2d5f836754b1bfce9369a8b7a0ed07a22c2703fe37d72060b5c",
+    "3ec807c7c43e3925a2a99817a6ba454f011454c0646efd0fcffd8efca8526f74"
+  ]
+}

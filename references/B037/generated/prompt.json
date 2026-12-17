@@ -1,0 +1,16 @@
+{
+  "id": "B037",
+  "paths": [
+    "references/B037/00m55s.png",
+    "references/B037/00m33s.png"
+  ],
+  "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Reproduce one tall slim ivory sculptural floor column, the geometric white tower in the two references. Image 1 is the primary source of its angular outline and facet sequence. Image 2 confirms its slim proportions and foot. Very precise folded polygonal ivory white diffuser or decorative object, height around five times widest width. Preserve the EXACT rhythm of four vertically stacked solid diamond-shaped swollen sections, the uppermost and lowermost ends finishing in shorter half sections with a flat wide rim at the top and a similarly wide flat square foot at the bottom. Each full section is two truncated square pyramidal forms joined at their broadest waist, pinching to a slender connection above and below. Large unbroken matte white planes and crisp diagonal folded creases with subtle tonal shading. Single continuous solid object with zigzag silhouette, no holes or detached parts. Render upright, nearly frontal showing just enough side facet to read the folded geometry. No emitted glow, no lampshade, cord, table, flowers or surrounding wall lights.",
+  "file": "references/B037/generated/B037-01.png",
+  "note": "原片左侧被墙面遮住，按右侧四段菱形轮廓补全折面与底部。截面、背面及是否自发光未确认，按无自发光展示。",
+  "method": "内置 ImageGen",
+  "sha256": "a7d1ded4b8b99c040636a456ff77dabf882cf7adc1de52f1edd5ce41512bacd0",
+  "inputSHA256": [
+    "6b3efa139c2afebf3792dffd065eb00117fc2fd43ed12d8c40024b57042e6511",
+    "76c99268e99a54d9c950003aa7107c9dc5b131ab5a952fc360ebcc6d6ddc2644"
+  ]
+}

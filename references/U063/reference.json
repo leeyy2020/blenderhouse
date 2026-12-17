@@ -1,0 +1,52 @@
+{
+  "id": "U063",
+  "room": "次卧",
+  "name": "浅木背板小床",
+  "category": "家具",
+  "quantity": "1 张",
+  "priority": "A",
+  "evidence": "方案补绘",
+  "notes": "补绘中床靠衣柜旁的墙面，木背板沿左侧墙延伸。平面图与内景朝向需统一",
+  "material": "浅木背板、米白床围、黑色短脚",
+  "scale": "用补绘窗宽与书桌宽度比对床体占地",
+  "method": "参数化床架与圆角软包",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": "J18",
+      "box": [
+        200,
+        507,
+        670,
+        865
+      ],
+      "crop": "references/U063/design-J18.png",
+      "file": "villa-concept/方案A/原片层级校准稿/18-二层次卧补绘.jpg",
+      "sha256": "1ddb42c2dcffbfd59a33a5f77df89df6f205ed13bc46fa73f11e18879b723941",
+      "pixels": [
+        511,
+        519
+      ]
+    },
+    {
+      "t": "J04",
+      "box": [
+        707,
+        669,
+        894,
+        787
+      ],
+      "crop": "references/U063/design-J04.png",
+      "file": "villa-concept/方案A/原片层级校准稿/04-二层套房俯视.jpg",
+      "sha256": "59df9ee783bd3761c97b6667311d765c48b72217fe0f0786fffd74168f0c7a37",
+      "pixels": [
+        213,
+        165
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "小床仅见于补绘，平面与内景朝向有差异，保留占位待确认。"
+}

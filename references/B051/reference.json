@@ -1,0 +1,76 @@
+{
+  "id": "B051",
+  "room": "书房夹层",
+  "name": "放射条背书椅",
+  "category": "家具",
+  "quantity": "1 把",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "仰视书桌左下方，半圆扇形条背，座面和椅腿部分被白色下沿遮挡。",
+  "material": "深棕至黑色条栅、深色坐面",
+  "scale": "参照桌底到窗台上沿的可见净空和座位间距",
+  "method": "曲线阵列扇形背杆，隐藏部分保留可调",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 38,
+      "box": [
+        124,
+        805,
+        322,
+        877
+      ],
+      "crop": "references/B051/00m38s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m38s-仰看室内采光井.jpg",
+      "sha256": "786d44d10b75838a804ad9be81277f2e59c19cb3ec80c7348f52e1670d988951",
+      "pixels": [
+        215,
+        139
+      ]
+    },
+    {
+      "t": 35,
+      "box": [
+        134,
+        831,
+        336,
+        898
+      ],
+      "crop": "references/B051/00m35s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m35s.webp",
+      "sha256": "dfde2fff4a5b7929a2bf64c0fd42a5e95a3660fd3d421fea57929cdffe4c706d",
+      "pixels": [
+        219,
+        130
+      ]
+    },
+    {
+      "t": 34,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg"
+    },
+    {
+      "t": 36,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m36s.webp"
+    },
+    {
+      "t": 37,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m37s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "还原左侧书椅半圆扇形条背。椅腿被窗台遮住，隐藏部分按推定处理。",
+  "generated": {
+    "file": "references/B051/generated/B051-01.png",
+    "note": "原片仅能辨认扇形细条椅背和深色坐面边缘。上沿弧度、坐面深度与被窗台完全遮住的四腿结构均为推定。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/B051/00m38s.png",
+      "references/B051/00m35s.png"
+    ]
+  }
+}

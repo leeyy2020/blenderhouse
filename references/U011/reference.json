@@ -1,0 +1,57 @@
+{
+  "id": "U011",
+  "room": "主卧",
+  "name": "窗下浅色短毯",
+  "category": "软装",
+  "quantity": "1 块可见",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "床侧与窗边长凳之间，露出点状深色纹样，床遮住完整边界",
+  "material": "浅米底、散点图案",
+  "scale": "按长凳长度和床尾至窗边空隙估算",
+  "method": "薄面加织物法线，图案独立映射",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 107,
+      "box": [
+        520,
+        532,
+        627,
+        554
+      ],
+      "crop": "references/U011/01m47s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m47s.webp",
+      "sha256": "21eaa03f3009dc78dc0883aee27d9764b9dee3a23c4ee4fb3942747e460e2207",
+      "pixels": [
+        117,
+        43
+      ]
+    },
+    {
+      "t": 115,
+      "box": [
+        946,
+        561,
+        1000,
+        597
+      ],
+      "crop": "references/U011/01m55s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m55s.webp",
+      "sha256": "3b81c908d3a86e0687373ef1c8240e51f72f9a40da4ed2aaaad5df242a995649",
+      "pixels": [
+        59,
+        70
+      ]
+    },
+    {
+      "t": 106,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m46s-从浴室回望床区.jpg"
+    }
+  ],
+  "parent": "U010",
+  "role": "随件",
+  "brief": "随窗凳铺设浅色散点短毯，床侧遮挡处暂留可调边界。"
+}

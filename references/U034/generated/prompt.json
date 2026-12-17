@@ -1,0 +1,16 @@
+{
+  "id": "U034",
+  "paths": [
+    "references/U034/01m41s.png",
+    "references/U034/01m35s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the slats and center split of the privacy shades behind a bathtub, image 2 reveals the overall proportions. Reconstruct one complete set of closed white VERTICAL window blinds in isolation. Face the slats straight on. Almost square overall silhouette, slightly wider than it is tall. Approximately 28 slim equal-width, evenly spaced, rigid fabric vanes hanging vertically from a very minimal slim straight white headrail. Slightly rotated slats overlap enough to give privacy, with the same repeating soft shading, narrow central separation and perfectly level lower ends. Soft matte milky white translucent finish. Leave all light environmental, no blue or orange color cast. Keep each louver separately defined. No regular curtains or folds, no tiebacks or exposed chains, no window frame, bathroom wall, faucets, bathtub or plant. Center the complete outer rectangle with clear transparent margin on every side.",
+  "file": "references/U034/generated/U034-01.png",
+  "note": "按实拍竖向百叶的细密节距和中央窄缝还原整组帘。原片未露完整轨道和下缘，叶片数量与开合角度为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "21b2eff47f49fd422be4007baa85c298de38c3a7fc17c0aa4c0a712afa21a35c",
+  "inputSHA256": [
+    "5510454f31730432751aa9a7abcbd70ee860863674fc850250884d22a99d8482",
+    "3c58af086e008f501ce31f0b8653f9ed8c698ebd3f58f0b4a7a07e1d179c3cb4"
+  ]
+}

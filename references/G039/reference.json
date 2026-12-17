@@ -1,0 +1,104 @@
+{
+  "id": "G039",
+  "room": "餐厨",
+  "name": "门边水培龟背竹",
+  "category": "植物",
+  "quantity": "1 瓶",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "白岛台与后院门之间落地摆放，割裂大叶下垂，透明容器中见根系",
+  "material": "透明圆腹玻璃瓶，亮绿阔叶",
+  "scale": "对照岛台高度及其距门框的墙宽",
+  "method": "叶片镂空和曲线叶柄，加玻璃水培瓶",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 80,
+      "box": [
+        196,
+        307,
+        483,
+        456
+      ],
+      "crop": "references/G039/01m20s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m20s.webp",
+      "sha256": "04cd6ce89dd06c0f803e0eae568eda3ce7a22d6a8ebfc8f59314c0dbd08e8ee4",
+      "pixels": [
+        311,
+        287
+      ]
+    },
+    {
+      "t": 129,
+      "box": [
+        449,
+        593,
+        666,
+        713
+      ],
+      "crop": "references/G039/02m09s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/02m09s-窗与玻璃门并排.jpg",
+      "sha256": "003af3580e8eb8bb27e3740a7991fcf58c790378a92194ca17ff6de96922b187",
+      "pixels": [
+        236,
+        231
+      ]
+    },
+    {
+      "t": 13,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m13s.webp"
+    },
+    {
+      "t": 14,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m14s.webp"
+    },
+    {
+      "t": 81,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m21s.webp"
+    },
+    {
+      "t": 82,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m22s.webp"
+    },
+    {
+      "t": 128,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp"
+    },
+    {
+      "t": 141,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m21s.webp"
+    },
+    {
+      "t": 142,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m22s.webp"
+    },
+    {
+      "t": 143,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m23s.webp"
+    },
+    {
+      "t": 144,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m24s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "透明圆腹瓶内露根，龟背竹大叶向门侧下垂",
+  "parts": [
+    "G053"
+  ],
+  "generated": {
+    "file": "references/G039/generated/G039-01.png",
+    "note": "按两处原片保留水培瓶底细根、中央深绿裂叶及右侧下垂浅叶。花器背侧、水线与被叶片遮住的茎秆为推定。",
+    "pixels": [
+      1402,
+      1122
+    ],
+    "inputs": [
+      "references/G039/01m20s.png",
+      "references/G039/02m09s.png"
+    ]
+  },
+  "model": "assets/餐厨/G039/asset.json"
+}

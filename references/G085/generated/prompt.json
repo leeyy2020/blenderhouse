@@ -1,0 +1,18 @@
+{
+  "id": "G085",
+  "paths": [
+    "references/G085/00m28s.png",
+    "references/G085/01m14s.png",
+    "references/G085/01m07s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One entire compact clump of the giant-leaved tropical planting outside the kitchen window, fully framed from the stem bases at soil level to the tallest leaf tip, no planter or soil required. Image 1 shows the group and lower leaves. Image 2 shows the broad paddle-shaped leaves and strong middle veins. Use image 3 to reproduce their rolling curvature and papery natural edge splits. Many elegant, elongated upright pale green petioles emerging together at the base, bearing broad strelitzia-like banana leaves spreading into a fan at staggered heights. Include olive green and brighter light green leaf surfaces with closely spaced parallel veins, one leaf curving out low to the left and a few mild dry edges. Lower foliage tapers naturally into narrower overlapping leaves. Preserve a believable sparse silhouette with individual leaf gaps and each tip entirely inside the frame. Near-frontal view from just below mid-height. No flowers, additional tree, massive trunk, root ball, pot, planter, pipes, white equipment, window, house, plastic box or wall.",
+  "file": "references/G085/generated/G085-01.png",
+  "note": "比对后院与厨房窗内机位补全一丛大叶植物，保留挺直叶柄、平行叶脉与卷曲裂口。完整冠幅、基部遮挡和叶片数量为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "5b800819b927f449030267f68980f35b2841f7e1c8c516ab57125e72f0b5caf3",
+  "inputSHA256": [
+    "6650012b6346cd0f9e0226be60c8ef5ad116ff050e2d4238def6fed3e700bbfe",
+    "e4e434f6a827c8fcf7a3b09e2a5dff7f2591836d7e5f55a3881b40b40a1f25f8",
+    "d52e548e6defdb1910389b6f9457bd97ecd13f23602314a5434388c1f9c9db7c"
+  ]
+}

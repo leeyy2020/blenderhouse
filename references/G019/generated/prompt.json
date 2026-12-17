@@ -1,0 +1,20 @@
+{
+  "id": "G019",
+  "paths": [
+    "references/G019/00m08s.png",
+    "references/G019/02m08s.png",
+    "references/G019/02m17s.png",
+    "references/G019/00m10s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Isolate ONLY the honey-colored wooden dining table component without the adjoining white kitchen island. Image 1 identifies which slab continues into the island, image 2 shows the solid single panel support, image 3 the grain and slender edge, image 4 shows the supported end nearly straight on. Render a whole cantilevered table insert viewed at three quarters from slightly above, rotated so the supported end is at the left. A long warm honey blond matte hardwood rectangular slab, a subtle near-uniform fine straight grain, slightly eased corners, about 2.25 times as long as wide. Flat slab approx 5 cm thick. ONE broad vertical flat rectangular solid wood support panel only near the LEFT short end, centered across the width and slightly narrower than the top, set back from both side edges. The right end has no support, it is a suspended insert that will slot into a separately modeled island. Simple upside-down L shape in elevation. No second panel, individual legs, railings, base plate or underside cross-bracing. Empty tabletop. Completely remove kitchen, white island, sink, chairs, flower vases, place settings and text.",
+  "file": "references/G019/generated/G019-01.png",
+  "note": "按整板支腿和桌沿厚度推定木餐桌外形，右端应与 G016 岛台接合，嵌入长度有待校准。",
+  "method": "内置 ImageGen",
+  "sha256": "6979e960e10bfc933f9428c7aa866a2a0a2a79edddc560061185c3cee584eb5f",
+  "inputSHA256": [
+    "8689d0d026a2c5cc0be5e2c7cb64adb6daf293dad50f8006ec11c88e98bb815d",
+    "c9bca8f9c0ddd7767a40a8cacf1fd39bd473b09205733321e7931e195a24daa1",
+    "9e45d4c013e3b2b03f3e1eec165079b04d554db4e27ce9a7ec1b7276dcbf318b",
+    "8abd281a25aa6868a3172a8560e7df5892bbe989bf190465403387aa011052ea"
+  ]
+}

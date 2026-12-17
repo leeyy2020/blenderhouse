@@ -1,0 +1,128 @@
+{
+  "id": "B024",
+  "room": "影音区",
+  "name": "薄黑边投影幕",
+  "category": "设备",
+  "quantity": "1 块",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "沙发正对的白墙上，近梯段一侧和靠窗一侧分别入镜，薄黑框包住灰色幕面。保留关机状态。",
+  "material": "深灰哑光幕面、窄黑框",
+  "scale": "用梯口石台与墙面底座交点拼合左右机位，依音响长度复核",
+  "method": "平面和窄边框分建，可切换投影材质",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 43,
+      "box": [
+        578,
+        361,
+        1000,
+        592
+      ],
+      "crop": "references/B024/00m43s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m43s.webp",
+      "sha256": "71fac8a6c084090df64a85fbec76a59edfa7c837e336b7fa6c1e705847f84809",
+      "pixels": [
+        456,
+        444
+      ]
+    },
+    {
+      "t": 40,
+      "box": [
+        0,
+        22,
+        373,
+        320
+      ],
+      "crop": "references/B024/00m40s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m40s-从高处俯看客厅.jpg",
+      "sha256": "cefc460bd2a0f8ef0745f7d76810d6a3290dba9b8649f527316efb009c743562",
+      "pixels": [
+        403,
+        573
+      ]
+    },
+    {
+      "t": 30,
+      "box": [
+        649,
+        0,
+        1000,
+        476
+      ],
+      "crop": "references/B024/00m30s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m30s-向下看的楼梯.jpg",
+      "sha256": "67a75ec8b7315a26ec0aca5f5ec72a36e19548378425b5d0bd26181abab80327",
+      "pixels": [
+        380,
+        914
+      ]
+    },
+    {
+      "t": 63,
+      "box": [
+        0,
+        0,
+        928,
+        193
+      ],
+      "crop": "references/B024/01m03s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m03s.webp",
+      "sha256": "529b6a85049b67ca7befe139d02406968f953f48a362f363ab602a6f2aeff588",
+      "pixels": [
+        1003,
+        371
+      ]
+    },
+    {
+      "t": 29,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m29s.webp"
+    },
+    {
+      "t": 39,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m39s.webp"
+    },
+    {
+      "t": 41,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m41s.webp"
+    },
+    {
+      "t": 42,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m42s.webp"
+    },
+    {
+      "t": 44,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m44s.webp"
+    },
+    {
+      "t": 45,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m45s.webp"
+    },
+    {
+      "t": 46,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m46s.webp"
+    },
+    {
+      "t": 47,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m47s.webp"
+    },
+    {
+      "t": 61,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m01s.webp"
+    },
+    {
+      "t": 62,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m02s.webp"
+    },
+    {
+      "t": 64,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m04s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "保留薄黑框和灰色幕面，供校准沙发朝向及投影视线。"
+}

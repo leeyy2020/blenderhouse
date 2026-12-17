@@ -1,0 +1,68 @@
+{
+  "id": "U036",
+  "room": "主卫",
+  "name": "推车玻璃瓶绿枝",
+  "category": "植物",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "双层推车顶面，小型透明花器内插多分枝绿叶，瓶中可见茎",
+  "material": "透明玻璃、深绿叶片",
+  "scale": "比照推车台面深度和旁侧龙头高度",
+  "method": "旋转成型花器，复用带叶枝条",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 101,
+      "box": [
+        33,
+        559,
+        245,
+        760
+      ],
+      "crop": "references/U036/01m41s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m41s.webp",
+      "sha256": "0f2b442740eb27c5fed92ba708cd09102310a3e620c0ee9adc2d23bb4220c95c",
+      "pixels": [
+        230,
+        387
+      ]
+    },
+    {
+      "t": 93,
+      "box": [
+        473,
+        469,
+        586,
+        561
+      ],
+      "crop": "references/U036/01m33s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m33s-从门口看浴室.jpg",
+      "sha256": "d1bffb50e8c970bf4e5d6981e1d53ad273078b3836c7b2471bb481920df46f14",
+      "pixels": [
+        123,
+        178
+      ]
+    },
+    {
+      "t": 95,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m35s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "还原推车上的透明花器和深绿分枝，保留瓶中可见的细茎。",
+  "generated": {
+    "file": "references/U036/generated/U036-01.png",
+    "note": "以推车花器近景和稍远视角还原细长透明瓶及深绿色分枝。瓶底被围栏遮挡，瓶身棱线、枝叶数量与水位为推定。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/U036/01m41s.png",
+      "references/U036/01m33s.png"
+    ]
+  }
+}

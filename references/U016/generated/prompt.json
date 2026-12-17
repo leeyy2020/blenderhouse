@@ -1,0 +1,16 @@
+{
+  "id": "U016",
+  "paths": [
+    "references/U016/01m28s.png",
+    "references/U016/01m27s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Image 1 shows two opposing cabinet runs along a corridor. Isolate the LEFT built-in cabinet run as ONE complete representative wardrobe module. Image 2 shows this module in more detail. Present in nearly straight-on front elevation with a little left side depth. An almost square, slightly taller than wide fitted white closet unit, smooth warm-white satin flat panels with thin near invisible vertical seams. Reproduce the distinctive STAGGERED black pull-reveal slots. A pair of tall panels at left has a continuous narrow black horizontal incision at 60 percent height measured from top, stopping near center. A pair on the right has the black horizontal incision about 42 percent down from top, starting at the center. The two slender inlaid slots are separate, offset vertically, with no slanted segments or handles. Fine hairline at plinth. No corridor, no glass door, reflections, lights, trim, floor, opposing wardrobe, walls or accessories.",
+  "file": "references/U016/generated/U016-01.png",
+  "note": "以通道左侧柜为样式，透视校正后推定两段错位黑槽和柜门分割。对侧柜只做外观参照，长度应随白模调整。",
+  "method": "内置 ImageGen",
+  "sha256": "82adab79aa2b64153176ee98e2e89095090d5cb920e7194c97b44d1dfa2e5f60",
+  "inputSHA256": [
+    "c52cfedf81ba27352000721e08933862862d84b9f6e65a8431a3ac1bfb4bbfe2",
+    "a36e01d66ca3880e7c5e02e9636a1a05bc6e01db8c7a17c34f44920f305f1a93"
+  ]
+}

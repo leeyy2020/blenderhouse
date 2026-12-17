@@ -1,0 +1,16 @@
+{
+  "id": "U020",
+  "paths": [
+    "references/U020/01m31s.png",
+    "references/U020/01m30s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Reference images 1 and 2 show two angles of the same warm white two-door wardrobe occupying the center. Reconstruct ONLY that cabinet, a tall plain wardrobe tower about twice as high as the width and half as deep as the width. Keep the slim neutral-white panel edges, a single very fine vertical seam slightly to the right of center dividing two doors, tall full-length flat satin off-white fronts, very minimal recessed plinth just above floor level. No top division, hardware, pulls, feet or decoration. Very shallow three quarter view, show a narrow right side, strong straight parallel edges. Exclude the darker pink open unit to the right, door trim at left, ceiling and floor.",
+  "file": "references/U020/generated/U020-01.png",
+  "note": "白色高柜仅补全遮挡端部，保留两扇通高门和细中缝。两扇门的实际宽度与右侧板深度待量取。",
+  "method": "内置 ImageGen",
+  "sha256": "bd04aa8b7b6904cecac2fb9c0bdc71c5f21ac2f847e650a17a58c8236f848a9e",
+  "inputSHA256": [
+    "25ec85c2f8f257f59342d2b5b908bb1e18d3166cce1d848306737deb2b08f481",
+    "bd0c929126b3d2da0fcbd7821a88eacf48890617d2f19e62ecf9cf972e5a151d"
+  ]
+}

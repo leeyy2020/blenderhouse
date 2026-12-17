@@ -1,0 +1,112 @@
+{
+  "id": "G016",
+  "room": "餐厨",
+  "name": "白色水吧岛台",
+  "category": "厨卫",
+  "quantity": "1 组",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "白色厚台面高于木桌，侧边下柜平整分扇，木色桌沿嵌入台面下方。靠窗另设水槽",
+  "material": "亮白人造石质感台面、白色柜门",
+  "scale": "用柜门分缝、桌面高差及两处水槽相对位置定点",
+  "method": "Blender 分板建模，按餐桌交接位置开槽",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 8,
+      "box": [
+        456,
+        478,
+        1000,
+        812
+      ],
+      "crop": "references/G016/00m08s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m08s-岛台与餐桌.jpg",
+      "sha256": "086d54378dc21c4ee4d7210e2b5d08546038cf8a2c83542a742cf3a7736fb919",
+      "pixels": [
+        588,
+        643
+      ]
+    },
+    {
+      "t": 128,
+      "box": [
+        166,
+        523,
+        677,
+        749
+      ],
+      "crop": "references/G016/02m08s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp",
+      "sha256": "e9afc623734fe558e3318d781f20f0cfba601a3b143ac67ed24008e399bb90cd",
+      "pixels": [
+        553,
+        435
+      ]
+    },
+    {
+      "t": 10,
+      "box": [
+        0,
+        525,
+        366,
+        597
+      ],
+      "crop": "references/G016/00m10s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp",
+      "sha256": "cc66acec2b86fcd9e82ef7d7a87111d4892c0aef90a03185a027b39b73deaa38",
+      "pixels": [
+        396,
+        139
+      ]
+    },
+    {
+      "t": 135,
+      "box": [
+        0,
+        679,
+        813,
+        1000
+      ],
+      "crop": "references/G016/02m15s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m15s.webp",
+      "sha256": "dbd1ccb9fa26f0a98f7ef4eaddf91cb8cddf793ba2026f83be55c6493df7fbac",
+      "pixels": [
+        879,
+        617
+      ]
+    },
+    {
+      "t": 9,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m09s.webp"
+    },
+    {
+      "t": 129,
+      "file": "villa-concept/方案A/原片参考/关键视图/02m09s-窗与玻璃门并排.jpg"
+    }
+  ],
+  "role": "主件",
+  "brief": "白色厚台面与木桌咬合，侧柜下部受遮挡",
+  "parts": [
+    "G017",
+    "G018",
+    "G025"
+  ],
+  "generated": {
+    "file": "references/G016/generated/G016-01.png",
+    "note": "依据台面厚边、白色弯龙头和餐桌接口补全岛台。柜体背面、槽深及插座排列需实拍复核。",
+    "pixels": [
+      1536,
+      1024
+    ],
+    "inputs": [
+      "references/G016/00m08s.png",
+      "references/G016/02m08s.png",
+      "references/G016/00m10s.png",
+      "references/G016/02m15s.png"
+    ]
+  },
+  "model": "assets/餐厨/G016/asset.json"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "U016",
+  "room": "衣帽间",
+  "name": "过道双侧通顶柜",
+  "category": "家具",
+  "quantity": "2 列",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "通向家政间的两侧柜面有错位细黑横缝，右排仅能看到近门端，深度待核",
+  "material": "浅色平板、黑色横缝",
+  "scale": "参考尽头六格门净宽及过道透视，分开估算两列深度",
+  "method": "参数化模组沿走道排布",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 88,
+      "box": [
+        230,
+        244,
+        668,
+        634
+      ],
+      "crop": "references/U016/01m28s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m28s.webp",
+      "sha256": "a0271ced9ac07fbcfda436a320fe895f69f5f08d7aa1708d776ac1b43a159db9",
+      "pixels": [
+        474,
+        750
+      ]
+    },
+    {
+      "t": 87,
+      "box": [
+        440,
+        247,
+        611,
+        611
+      ],
+      "crop": "references/U016/01m27s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m27s-套房入口与衣帽间.jpg",
+      "sha256": "1d5b18175bf518d484b27cbe2afbd07248b138a4374f812143faaa20f340749a",
+      "pixels": [
+        185,
+        700
+      ]
+    },
+    {
+      "t": 86,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m26s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "还原过道双侧通顶门板与错位黑横缝，右排进深待核。",
+  "generated": {
+    "file": "references/U016/generated/U016-01.png",
+    "note": "以通道左侧柜为样式，透视校正后推定两段错位黑槽和柜门分割。对侧柜只做外观参照，长度应随白模调整。",
+    "pixels": [
+      1278,
+      1230
+    ],
+    "inputs": [
+      "references/U016/01m28s.png",
+      "references/U016/01m27s.png"
+    ]
+  }
+}

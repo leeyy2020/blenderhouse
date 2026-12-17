@@ -1,0 +1,18 @@
+{
+  "id": "B032",
+  "paths": [
+    "references/B032/00m52s.png",
+    "references/B032/00m33s.png",
+    "references/B032/00m55s.png"
+  ],
+  "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Reconstruct the single compact black console digital piano tucked along the wall in all three references. Reference 1 shows the full size and proportions, 2 another view of the stand and 3 the surface details. Show only the freestanding piano from slightly above, frontal three-quarter angle with its left end closer, both sides and feet fully visible. Long low straight satin black console, shallow top ledge, broad solid dark closed keyboard cover as in image 3, narrow flat front fascia, two thin slab side supports with short feet extending front to back, a dark modesty panel across the lower back only, open gap beneath the keyboard, three small metal pedals centered near the floor. One black low rectangular music rest rising at a slight angle from the center of the top. Preserve domestic lightweight digital proportions, about twice as wide as keyboard height. No upright sound box, exposed keys, bench, sheet music, guitar, plant, cables, lamp, logo, surroundings or lettering.",
+  "file": "references/B032/generated/B032-01.png",
+  "note": "依据琴盖闭合状态、谱板和侧支撑补齐黑色电钢琴。琴凳、绿枝挡住的底板、脚踏和接线部分按常见结构推定，琴凳另列。",
+  "method": "内置 ImageGen",
+  "sha256": "58f4066c11aa51ecbfc9743d57d3a30e58dcb2a331d402a9a544f0c3ed00199a",
+  "inputSHA256": [
+    "97e3e8663401971e391dc242250b2d39a65f80406e3a61cb723042e4dfabbf30",
+    "b6a0412422045dea17f1a6ce6bef84fe6f141fa46e8bf8f16e1475c438bf5548",
+    "83583860ea6fc1ba89c549fb6bd6a4a860e9d9cdc525ab4e1cb73fcad9bf927c"
+  ]
+}

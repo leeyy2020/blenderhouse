@@ -1,0 +1,16 @@
+{
+  "id": "G061",
+  "paths": [
+    "references/G061/02m20s.png",
+    "references/G061/00m38s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One petite sunflower arrangement in a sculptural creamy ivory ceramic vase. Use image 1 as primary frontal silhouette and image 2 as help for the flower crowns. The matte vase occupies a little less than half the arrangement height. Its precise profile from top to bottom is a plain narrow vertical cylindrical neck, one rounded bulging donut-like belt at midheight, and a similarly narrow very slightly flared lower foot with flat bottom. A few long green stems branching left and right carry about five small yellow-orange sunflowers with dark ochre centers in a wide loose V, one seen from behind and another drooping to the side as in the original. Sparse medium green leaves. Near-front product view just above the vase rim, show full bottom. Remove the dark table and the room including all other furniture.",
+  "file": "references/G061/generated/G061-01.png",
+  "note": "对照第 140 秒正面和第 38 秒仰视补出米白陶瓶的鼓形腰部及黄色花头。花头数量、背面绿叶和瓶底直径为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "4a350fc23ce586d811ccc97d43f080dfc3059248ffc35e7ffec9ede4a9477a9e",
+  "inputSHA256": [
+    "598e60dcc59b336930ca2edee84b63ba5edb8b14464236e510a48bb3935aa107",
+    "af5e901700d7580a304debaa19d72ea692dab70b020f2cb20108e8faa5432c5d"
+  ]
+}

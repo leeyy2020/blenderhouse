@@ -1,0 +1,54 @@
+{
+  "id": "G066",
+  "room": "后院",
+  "name": "椅背流苏搭毯",
+  "category": "软装",
+  "quantity": "1 条",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "搭在从屋内朝外看的左手椅背，部分镜头未出现，保留可见性开关",
+  "material": "米色布、砖红图形、灰蓝边和短流苏",
+  "scale": "按椅背宽度及坠地距离确定布幅",
+  "method": "布料垂挂模拟，流苏曲线阵列",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已随主件制作",
+  "refs": [
+    {
+      "t": 21,
+      "box": [
+        207,
+        606,
+        317,
+        701
+      ],
+      "crop": "references/G066/00m21s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m21s-遮阳伞下的座位.jpg",
+      "sha256": "b70da0f1ac4befa1ec70a6227e3cbd7811eacb0e974e55c2670b6414ef8a8073",
+      "pixels": [
+        120,
+        183
+      ]
+    },
+    {
+      "t": 20,
+      "box": [
+        166,
+        606,
+        273,
+        700
+      ],
+      "crop": "references/G066/00m20s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m20s.webp",
+      "sha256": "7c630a885bf43ca675c15b4dbeda577778d2792bd386956ba3b39517c2c9e339",
+      "pixels": [
+        116,
+        181
+      ]
+    }
+  ],
+  "parent": "G065",
+  "role": "随件",
+  "brief": "仅左侧折叠椅搭流苏毯，可单独隐藏",
+  "model": "assets/后院/G065/asset.json"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "B020",
+  "paths": [
+    "references/B020/01m06s.png",
+    "references/B020/00m40s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Isolate the BLACK FRONT canvas only, the narrow portrait-format abstract art leaning in both photos. Image 1 is decisive for contour; image 2 confirms the neutral beige color under daylight. Correct the perspective for a straight-on reproduction of the entire upright rectangular stretched canvas, width about 0.60 of height with a slim pale edge. Featureless soft black painted ground, two flat freehand pale sand-beige rounded pebbles STACKED, separated by a tiny diagonal band of black rising toward the right. The top shape is a smaller wide slanted oval, the lower one is larger like a smooth rounded trapezoid. Match the contours, tilt, negative space and off-white fill of the supplied images. Matte canvas, no border, frame, signature, gradients inside shapes, other paintings, window or plant.",
+  "file": "references/B020/generated/B020-01.png",
+  "note": "按近正面和俯拍两张原片校正画板透视，窄侧边、底色及笔触为估计。",
+  "method": "内置 ImageGen",
+  "sha256": "01b553326e87b2ba56d667657f413468ecae621d42c7ee8a8727f52e05dc2f29",
+  "inputSHA256": [
+    "9b97fe7fba205542ea89b7c28dcd8f8b80dae04c26f435180158d5cb0d36093e",
+    "df7b6facd550623a017d8b7d6ad8bce4ccb26542a917cec4147424dbf3b21f6e"
+  ]
+}

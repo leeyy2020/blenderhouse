@@ -1,0 +1,51 @@
+{
+  "id": "U007",
+  "room": "主卧",
+  "name": "床头扁腹花瓶与花枝",
+  "category": "装饰",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "窗侧床头柜上，瓶腹呈半圆轮廓，浅色枝叶向左散开",
+  "material": "暖白哑光花器、浅色叶片",
+  "scale": "以床头柜台面宽度和背板高度估算",
+  "method": "花器剖面塑形，曲线花枝配薄片",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 118,
+      "box": [
+        406,
+        432,
+        501,
+        491
+      ],
+      "crop": "references/U007/01m58s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m58s-主卧床区.jpg",
+      "sha256": "c465a108c31ae04ec57654a4942762c9352910679d865efd23b79d44ba11cca8",
+      "pixels": [
+        104,
+        114
+      ]
+    },
+    {
+      "t": 115,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m55s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "复原半圆扁腹花瓶与偏向一侧的浅色花枝，背面轮廓待核。",
+  "generated": {
+    "file": "references/U007/generated/U007-01.png",
+    "note": "依照床头柜上的半圆瓶腹和向左散开的浅色花枝补全。花数、花瓣轮廓、瓶颈和侧面厚度根据小幅原片推定。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/U007/01m58s.png"
+    ]
+  }
+}

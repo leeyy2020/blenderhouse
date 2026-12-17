@@ -1,0 +1,54 @@
+{
+  "id": "G058",
+  "room": "阅读角",
+  "name": "书架上的黑白画",
+  "category": "装饰",
+  "quantity": "1 幅",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "装框黑白图靠墙斜放，在书架顶面花器与白色小设备之间",
+  "material": "木色窄框、白卡纸、深色画芯",
+  "scale": "以书架单格宽度和画面宽高比估算",
+  "method": "薄框、卡纸与画芯分层",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已随主件制作",
+  "refs": [
+    {
+      "t": 140,
+      "box": [
+        685,
+        445,
+        790,
+        521
+      ],
+      "crop": "references/G058/02m20s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m20s.webp",
+      "sha256": "59271d885289ea3ac47bee2060a22b9f6b8154b13d353f4a3497550315e8434f",
+      "pixels": [
+        115,
+        147
+      ]
+    },
+    {
+      "t": 139,
+      "box": [
+        839,
+        446,
+        944,
+        521
+      ],
+      "crop": "references/G058/02m19s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m19s.webp",
+      "sha256": "d9ab1fc3e774628e755433a2e9b8ac2eae2925658e0695bfc03bb1bac9153d46",
+      "pixels": [
+        114,
+        145
+      ]
+    }
+  ],
+  "parent": "G057",
+  "role": "随件",
+  "brief": "小幅木框黑白画靠墙斜放在书架顶板",
+  "model": "assets/阅读角/G057/asset.json"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "G020",
+  "paths": [
+    "references/G020/00m08s.png",
+    "references/G020/02m18s.png",
+    "references/G020/02m09s.png"
+  ],
+  "prompt": "Use case product-mockup. Make a standalone, photoreal single-object product photograph to guide later 3D modeling of a real residence. Use the attached crops of one object as reference images. Respect the visible proportions and details, infer only missing surfaces conservatively. Keep the entire object visible with an even 8–10% clear margin on all sides, centered in a square composition. Use a long-lens, low distortion studio perspective and broad neutral diffuse lighting with readable material and form. Return one isolated object on genuine transparent alpha, with no studio floor or cast shadow. No labels, added props, surroundings, text, watermarks, multiple views or contact sheet. Image 1 is the target chair as seen from its back, image 2 reveals the fabric weave and the wrap of the back, image 3 clarifies the chair legs and under-seat frame. Reconstruct ONE entire dining chair as though it has been pulled out from under the table, viewed from the left front three-quarter angle, slightly elevated so the seat and crescent of the inside of the back are legible. Compact armless dining chair. Keep the shallow cream oatmeal woven padded seat with gently upswept and rounded forward corners. Separate broad curved upholstered back with subtly rounded corners, oval rectangular footprint bending around the back like a crescent. Leave a narrow open horizontal band of air between backrest and seat. Thin taupe painted cylindrical metal frame and four fine slightly splayed legs, tiny black ferrules at floor. The two rear legs continue visibly partway up the OUTSIDE of the back, as in image 1. Fine grey and ivory small-check woven upholstery with a horizontal rib, no tufting. Keep the understated domestic proportions. Omit the surrounding chairs, room, table, accessories and writing. No arms, wood grain on legs, braces or wheels.",
+  "file": "references/G020/generated/G020-01.png",
+  "note": "由椅背与侧面推定餐桌遮挡的座面和前腿。优先核对椅背外侧支杆，织纹密度与管径以原片为准。",
+  "method": "内置 ImageGen",
+  "sha256": "3b08603f266fed0e493abadd92ba0542b5d03a12776ccc4370aaec3a35e4f663",
+  "inputSHA256": [
+    "71e095c9cb85e9b306b10aba8f829e4dcba4b1659a645aa08d26efef3138b67d",
+    "9c72d061bec822e1ef879e12ed4717215bf8d65079df7515003f7c388e017db9",
+    "49ba2bcb77d1ead67c2bc689cca968b3d48f049f9f9f6cb4bcf7ec317754ba04"
+  ]
+}

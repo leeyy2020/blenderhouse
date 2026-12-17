@@ -1,0 +1,52 @@
+{
+  "id": "U064",
+  "room": "次卧",
+  "name": "白色床品与绿色流苏盖毯",
+  "category": "软装",
+  "quantity": "1 套",
+  "priority": "A",
+  "evidence": "方案补绘",
+  "notes": "两只浅色枕头靠窗侧并排，灰绿色毯子横铺床尾，流苏向书桌侧垂下",
+  "material": "浅色棉布、低饱和绿织物",
+  "scale": "按补绘床宽和垂边到地面的距离估算",
+  "method": "布料模拟，边缘用曲线排流苏",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": "J18",
+      "box": [
+        202,
+        546,
+        670,
+        863
+      ],
+      "crop": "references/U064/design-J18.png",
+      "file": "villa-concept/方案A/原片层级校准稿/18-二层次卧补绘.jpg",
+      "sha256": "1ddb42c2dcffbfd59a33a5f77df89df6f205ed13bc46fa73f11e18879b723941",
+      "pixels": [
+        509,
+        460
+      ]
+    },
+    {
+      "t": "J04",
+      "box": [
+        709,
+        671,
+        888,
+        783
+      ],
+      "crop": "references/U064/design-J04.png",
+      "file": "villa-concept/方案A/原片层级校准稿/04-二层套房俯视.jpg",
+      "sha256": "59df9ee783bd3761c97b6667311d765c48b72217fe0f0786fffd74168f0c7a37",
+      "pixels": [
+        204,
+        156
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "次卧床品与盖毯只作补绘配色参考，等待床位确认。"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "G038",
+  "name": "门窗间小幅植物画",
+  "room": "餐厨",
+  "parts": {},
+  "objects": 9,
+  "vertices": 824,
+  "size": [
+    0.316,
+    0.027,
+    0.399
+  ],
+  "minimum": [
+    -0.158,
+    -0.027,
+    0.0
+  ],
+  "maximum": [
+    0.158,
+    0.0,
+    0.399
+  ],
+  "azimuth": 8,
+  "elevation": 5,
+  "folder": "assets/餐厨/G038",
+  "model": "G038.glb",
+  "source": "G038.blend",
+  "notes": "细深木框、宽白衬与浅色植物画芯",
+  "ref": "references/G038/generated/G038-01.png",
+  "quantity": "1 幅"
+}

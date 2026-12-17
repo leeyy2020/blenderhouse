@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A 宅 · 单品补图与实拍对照</title>
+<style>
+*{box-sizing:border-box}body{background:#f8f8f5;color:#23362e;font:15px/1.58 "PingFang SC",system-ui,sans-serif;margin:auto;width:min(1570px,92%)}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3vw,42px);line-height:1.3;letter-spacing:-.04em}
+header{padding:38px 0 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+header p{margin-top:10px;color:#516059;max-width:74ch}
+code{font:13px Menlo,Consolas,monospace}a{color:#245540;text-underline-offset:4px;text-decoration:none}
+a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #2a7860;outline-offset:2px}
+nav{display:flex;gap:12px 24px;background:#f8f8f5ee;backdrop-filter:blur(8px);position:sticky;top:0;z-index:1;padding:14px 0;border-block:1px solid #dadfd8;flex-wrap:wrap}
+nav a{font-weight:600;white-space:nowrap}nav code{margin-left:3px}nav a:last-child{margin-left:auto}
+section,article{scroll-margin-top:72px}section{margin:25px 0 50px}
+h2{font-size:23px;letter-spacing:-.025em;margin-bottom:16px}h2 small{font-size:14px;color:#657065;font-weight:400;margin-left:9px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(275px,1fr));gap:27px 20px}
+article{display:flex;flex-direction:column;min-width:0}
+.object{display:grid;place-items:center;background:#edeee9;overflow:hidden;border-radius:10px;aspect-ratio:1.2;transition:background .18s}
+.object:hover{background:#dfe4de}.object img{width:100%;height:100%;object-fit:contain;padding:12px;min-height:0;max-width:100%}
+h3{font-size:16px;font-weight:600;margin:11px 0 4px}h3 code{color:#376550;padding-right:5px}
+.meta,.links,footer{font-size:13px;color:#677269}
+article p{font-size:14px;color:#47534c;margin:8px 0 14px;flex:1}
+.thumbs,.links{display:flex;gap:6px}
+.thumbs a{display:flex;flex-direction:column;gap:3px;text-align:center}
+.thumbs img{width:57px;height:48px;object-fit:contain;background:#e9e9e3;border-radius:4px}
+.thumbs span{font:11px Menlo,monospace;color:#607066}
+.links{justify-content:space-between;margin-top:12px;padding:10px 0;border-block-start:1px solid #d7ded7}
+footer{margin:0 0 40px;padding-top:16px;border-block-start:1px solid #d7ded7}
+@media(max-width:760px){header{padding:22px 0 16px}nav{font-size:13px;gap:7px 12px}nav code{font-size:11px}nav a:last-child{display:none}section{scroll-margin-top:90px}.grid{gap:18px}.object{aspect-ratio:1.4}}
+@media print{nav,.links{display:none}.grid{grid-template-columns:repeat(3,1fr)}article{break-inside:avoid}body{width:100%}.thumbs img{width:40px;height:34px}article p{font-size:11px}}
+</style></head>
+<body>
+<header id="start"><div><h1>家具与装饰 · 单品补图</h1>
+<p>[[count]] 项主件。大图为 ImageGen 生成的造型参考，小图为原片局部。点击图片查看原尺寸。遮挡部分和比例含推测，建模时请以实拍为准。</p></div>
+<a href="generated.csv" download>下载补图清单 CSV ↓</a></header>
+<nav>[[nav]]<a href="#start">返回顶部 ↑</a></nav>
+<main>[[sections]]</main>
+<footer>实拍来源为 @ni尤珍《270平叠墅｜今天用roomtour看我家》　·　<a href="source/prompts.json">查看全部提示词与输入图记录 ↗</a></footer>
+</body></html>

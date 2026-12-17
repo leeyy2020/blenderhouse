@@ -1,0 +1,97 @@
+{
+  "id": "B010",
+  "room": "地下客厅",
+  "name": "弯折金属套几",
+  "category": "家具",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "靠钢琴的沙发扶手旁，外层跨过较矮的内层，金属板在落地处弯回。",
+  "material": "浅银金属板，圆角处呈暖色反光",
+  "scale": "按扶手高度与两层净空比确定层高，检查书本能否放入",
+  "method": "折弯板材建模，加厚、倒圆角并调拉丝反射",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 31,
+      "box": [
+        167,
+        718,
+        431,
+        893
+      ],
+      "crop": "references/B010/00m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m31s.webp",
+      "sha256": "ecc13bd10a09512c79a5030d30565ed4ce7cfa5e23e3dd09266152baaf72579b",
+      "pixels": [
+        286,
+        337
+      ]
+    },
+    {
+      "t": 42,
+      "box": [
+        685,
+        694,
+        975,
+        876
+      ],
+      "crop": "references/B010/00m42s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m42s.webp",
+      "sha256": "6e4a9b37630c32a63aa342b669adc3c74a183073a45e07dd2aea057a340e3d34",
+      "pixels": [
+        314,
+        350
+      ]
+    },
+    {
+      "t": 44,
+      "box": [
+        679,
+        737,
+        1000,
+        946
+      ],
+      "crop": "references/B010/00m44s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m44s.webp",
+      "sha256": "8af8d8de0e94e8a7982404d56f9bf955aa49ee87783f97de7e493dafd97e0a52",
+      "pixels": [
+        347,
+        402
+      ]
+    },
+    {
+      "t": 32,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m32s.webp"
+    },
+    {
+      "t": 43,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m43s.webp"
+    },
+    {
+      "t": 61,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m01s.webp"
+    },
+    {
+      "t": 66,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m06s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "还原两层弯折板的嵌套关系，重点检查落地回弯、板厚和金属反射。",
+  "generated": {
+    "file": "references/B010/generated/B010-01.png",
+    "note": "依据两个方向的弯折边和桌下空隙补齐套几。靠沙发一端与下层板的连接、背部弯折按外露轮廓推定。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/B010/00m31s.png",
+      "references/B010/00m42s.png",
+      "references/B010/00m44s.png"
+    ]
+  }
+}

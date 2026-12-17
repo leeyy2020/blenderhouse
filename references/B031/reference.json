@@ -1,0 +1,64 @@
+{
+  "id": "B031",
+  "room": "影音区",
+  "name": "幕侧黑边竖向饰面",
+  "category": "建筑",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "幕布右侧两条细黑竖边围着白色长面板，底部黑色反光凹位，内部用途待核。",
+  "material": "白色平面、黑亮边框、下缘有暖色反光",
+  "scale": "与幕布上缘和设备台台面比对",
+  "method": "嵌板、暗槽和黑色压边分件",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 40,
+      "box": [
+        339,
+        39,
+        577,
+        325
+      ],
+      "crop": "references/B031/00m40s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m40s-从高处俯看客厅.jpg",
+      "sha256": "cefc460bd2a0f8ef0745f7d76810d6a3290dba9b8649f527316efb009c743562",
+      "pixels": [
+        258,
+        550
+      ]
+    },
+    {
+      "t": 64,
+      "box": [
+        489,
+        0,
+        648,
+        214
+      ],
+      "crop": "references/B031/01m04s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m04s.webp",
+      "sha256": "b8bdea800cf7958f94109b68a0caf44da1491157b22884770f542850334e4c02",
+      "pixels": [
+        172,
+        411
+      ]
+    },
+    {
+      "t": 39,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m39s.webp"
+    },
+    {
+      "t": 41,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m41s.webp"
+    },
+    {
+      "t": 65,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m05s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "记录投影幕右侧黑色竖边、白色嵌板和下缘凹位。"
+}

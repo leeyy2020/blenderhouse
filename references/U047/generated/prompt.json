@@ -1,0 +1,16 @@
+{
+  "id": "U047",
+  "paths": [
+    "references/U047/01m45s.png",
+    "references/U047/01m33s.png"
+  ],
+  "prompt": "Use case product-mockup. Make a standalone, photoreal single-object product photograph to guide later 3D modeling of a real residence. Use the attached crops of one object as reference images. Respect the visible proportions and details, infer only missing surfaces conservatively. Keep the entire object visible with an even 8–10% clear margin on all sides, centered in a square composition. Use a long-lens, low distortion studio perspective and broad neutral diffuse lighting with readable material and form. Return one isolated object on genuine transparent alpha, with no studio floor or cast shadow. No labels, added props, surroundings, text, watermarks, multiple views or contact sheet. Images 1 and 2 show opposite sides of the SAME black vanity chair, with its nose partially under the counter. Reconstruct that single uninterrupted black S-shaped cantilever chair pulled clear of the counter. Show it at a shallow three-quarter angle, near profile, with its rounded back rising on the LEFT of the image, the seat facing RIGHT as in image 1. Nothing overlaps the chair. The low rolled top curves backward slightly. From there the single satin black molded shell sweeps into the gently concave seat, curls down over the front edge at right as a wide curved support, then sweeps BACK to the left into one wide flared floor foot, with a large open space under the seat as in image 2. Smooth one-piece construction and continuous outer edges. Preserve mild specular highlights on the softly rounded edges, true deep charcoal black matte plastic and domestic proportions. Show the complete floor-contact edge. No separate legs, struts, holes in the shell, metal, padding, logos, bathroom, counter, writing or second chair.",
+  "file": "references/U047/generated/U047-01.png",
+  "note": "参考左右侧影补全被台盆柜遮挡的前弯和底脚。曲面厚度与弯折半径待核。",
+  "method": "内置 ImageGen",
+  "sha256": "1f0f8cb7fa0fc0222bb9f97754dad4624661f11e1bc83484267d30bb58a6b8b7",
+  "inputSHA256": [
+    "3020d7b55cc4f542c15e21b94bd2724c02f9e9b37e5712901ff477388079f5ba",
+    "7f0f190193fa1bc763069119387c021a987cd30b402a8b04f7af41a3d945c432"
+  ]
+}

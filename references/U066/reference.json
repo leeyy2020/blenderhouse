@@ -1,0 +1,36 @@
+{
+  "id": "U066",
+  "room": "次卧",
+  "name": "米色布面书椅",
+  "category": "家具",
+  "quantity": "1 把",
+  "priority": "A",
+  "evidence": "方案补绘",
+  "notes": "对窗摆在书桌前，圆角矩形软包椅背，四根黑色细脚",
+  "material": "米灰布面、哑黑金属脚",
+  "scale": "以桌下净空和抽屉宽度控制座高与椅宽",
+  "method": "细分软包与管状椅腿",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": "J18",
+      "box": [
+        735,
+        570,
+        906,
+        764
+      ],
+      "crop": "references/U066/design-J18.png",
+      "file": "villa-concept/方案A/原片层级校准稿/18-二层次卧补绘.jpg",
+      "sha256": "1ddb42c2dcffbfd59a33a5f77df89df6f205ed13bc46fa73f11e18879b723941",
+      "pixels": [
+        186,
+        282
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "书椅仅见于补绘，与书桌一同保留坐姿空间待确认。"
+}

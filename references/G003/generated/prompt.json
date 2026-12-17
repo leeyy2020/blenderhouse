@@ -1,0 +1,18 @@
+{
+  "id": "G003",
+  "paths": [
+    "references/G003/00m01s.png",
+    "references/G003/00m02s.png",
+    "references/G003/02m17s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Images 1 and 2 show the front shape through the overlaid title, image 3 supplies a narrow side face. Reconstruct ONLY the warm off-white hallway tower cabinet without the adjacent black unit. Tall slim full-height freestanding representation of this built-in, about 2.65 times as tall as wide and half as deep as wide. Two full-height columns split by a fine vertical seam, and one full-width horizontal shadow slot crossing both columns approx 62 percent from the top. Exactly four flat doors total, taller two above the slot, shorter two below, all matte ivory, handleless, otherwise completely plain. Thin matching side and tiny recessed toe shadow only. Mostly frontal perspective with very little right side visible, camera level, straight upright edges. No writing whatsoever, absolutely remove original overlay, no lighting fixtures, trees, wall or planks.",
+  "file": "references/G003/generated/G003-01.png",
+  "note": "玄关柜门的横缝和中缝按两帧正面图定位。侧板进深和踢脚细节取近似值，左侧黑矮柜单独记录。",
+  "method": "内置 ImageGen",
+  "sha256": "fff65838cadde1e546a69ff47cb9f05c80d0564d8285226e9f4fabc6e20a0094",
+  "inputSHA256": [
+    "c7e81150393c99e4977a7ab57a2b6dc11625941d6982c1f2baef12e31b6fe977",
+    "f40a21973e4f4a4cac395e78699902de05c3c45cd6abaaef251bffeae2ebca0d",
+    "bd7dc8e5cc2a36ebb7871c23a6fc046e0212de91c0c84b3fada816477c6888b5"
+  ]
+}

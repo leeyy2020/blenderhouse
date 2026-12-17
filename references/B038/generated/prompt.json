@@ -1,0 +1,16 @@
+{
+  "id": "B038",
+  "paths": [
+    "references/B038/00m43s.png",
+    "references/B038/01m01s.png"
+  ],
+  "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. The subject is the small mushroom-shaped table lamp behind the guitar. Image 1 establishes the complete proportions, image 2 the shade and cap. Complete it where the guitar neck overlaps the right side. Show a single upright lamp in a gently elevated front view allowing the tiny top cap to show. A dark near-black satin shallow domed metal canopy with rounded profile and open lower rim. On top is a small centered stepped circular brass-toned button cap. Below the shade is ONE slender honey-yellow translucent column, a tapered truncated cone, narrower near the canopy and widening slightly towards the plain flat circular bottom. Shade diameter about three times the lower column diameter, overall lamp height around 1.3 times shade diameter. Show subtle warm translucence in the amber base without bloom or external glow, edges crisp for 3D reference. Omit guitar, music stand, cables, room and any extra base plate.",
+  "file": "references/B038/generated/B038-01.png",
+  "note": "半球黑罩、顶部圆钮与琥珀色锥形灯柱以实拍为准。琴颈挡住的灯罩边缘按旋转对称补全，灯柱透光度为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "13a3a459eaad94da2232f09380e3393f78f387725906205f51d8af875e4b47ab",
+  "inputSHA256": [
+    "906d2bfa2eaf3d8213f56af8177ee2aff130dab2c6e8a176ab015f396e1dcd6a",
+    "98bcd31f7acd0d67c1f34cee2eef7f7571d5588309692b92ac42db690b4aa8d2"
+  ]
+}

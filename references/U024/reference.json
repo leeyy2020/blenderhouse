@@ -1,0 +1,37 @@
+{
+  "id": "U024",
+  "room": "衣帽间",
+  "name": "开放格内玩偶与小瓶",
+  "category": "装饰",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "上层开放格右端，小型棕色玩偶旁有深色方瓶",
+  "material": "棕色短绒、棕黑色玻璃",
+  "scale": "以开放格层高比较坐姿高度",
+  "method": "Pixal3D 辅助玩偶，单独建小瓶",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 91,
+      "box": [
+        642,
+        353,
+        770,
+        417
+      ],
+      "crop": "references/U024/01m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m31s.webp",
+      "sha256": "69a586c5dc988ef2655baa1623f4bee932be1592666a250ca90961f2c6740304",
+      "pixels": [
+        139,
+        124
+      ]
+    }
+  ],
+  "parent": "U021",
+  "role": "随件",
+  "brief": "保留上格靠右的棕色坐姿玩偶作为点缀，省去小瓶。"
+}

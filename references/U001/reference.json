@@ -1,0 +1,88 @@
+{
+  "id": "U001",
+  "room": "主卧",
+  "name": "奶油色软包双人床",
+  "category": "家具",
+  "quantity": "1 张",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "床头贴深色背板，圆角软包上有浅凹点，床尾能看见拼缝与成对黑色短脚。从主卫门口能望到床尾",
+  "material": "象牙白软包、黑色短脚",
+  "scale": "用床头柜台面与床垫的高度关系校正，结合反向视角核对床尾宽度",
+  "method": "Pixal3D 辅助造型，Blender 分建床头与双拼床架",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 115,
+      "box": [
+        268,
+        415,
+        955,
+        726
+      ],
+      "crop": "references/U001/01m55s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m55s.webp",
+      "sha256": "3b81c908d3a86e0687373ef1c8240e51f72f9a40da4ed2aaaad5df242a995649",
+      "pixels": [
+        743,
+        598
+      ]
+    },
+    {
+      "t": 106,
+      "box": [
+        385,
+        496,
+        545,
+        585
+      ],
+      "crop": "references/U001/01m46s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m46s-从浴室回望床区.jpg",
+      "sha256": "15954aba1c2d39f0f10d9d6b42d819d2a2c644271754d40db6c8db96c27c3f2c",
+      "pixels": [
+        174,
+        172
+      ]
+    },
+    {
+      "t": 118,
+      "box": [
+        272,
+        417,
+        945,
+        729
+      ],
+      "crop": "references/U001/01m58s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m58s-主卧床区.jpg",
+      "sha256": "c465a108c31ae04ec57654a4942762c9352910679d865efd23b79d44ba11cca8",
+      "pixels": [
+        728,
+        600
+      ]
+    },
+    {
+      "t": 117,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m57s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "还原圆角软包床头、双拼床围与黑色短脚，门框遮挡处用主卫反向视角核对。",
+  "parts": [
+    "U002"
+  ],
+  "generated": {
+    "file": "references/U001/generated/U001-01.png",
+    "note": "据床尾、局部圆角床头与细色滚边补全双人床和床品。被门框挡住的床头宽度、两枕布置、床脚间距属推定。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/U001/01m55s.png",
+      "references/U001/01m46s.png",
+      "references/U001/01m58s.png"
+    ]
+  }
+}

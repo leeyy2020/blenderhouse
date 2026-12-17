@@ -1,0 +1,68 @@
+{
+  "id": "U005",
+  "room": "主卧",
+  "name": "细杆床头吊灯",
+  "category": "灯具",
+  "quantity": "2 盏",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "床头两侧可见单根细吊线和竖直灯筒，窗侧顶部有圆形吸顶座",
+  "material": "细黑线、哑黑圆柱灯体",
+  "scale": "以背板上缘与天花的间距定位灯底",
+  "method": "曲线吊线与圆柱灯筒，复用灯体",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 115,
+      "box": [
+        389,
+        139,
+        544,
+        416
+      ],
+      "crop": "references/U005/01m55s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m55s.webp",
+      "sha256": "3b81c908d3a86e0687373ef1c8240e51f72f9a40da4ed2aaaad5df242a995649",
+      "pixels": [
+        168,
+        533
+      ]
+    },
+    {
+      "t": 91,
+      "box": [
+        944,
+        229,
+        992,
+        466
+      ],
+      "crop": "references/U005/01m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m31s.webp",
+      "sha256": "69a586c5dc988ef2655baa1623f4bee932be1592666a250ca90961f2c6740304",
+      "pixels": [
+        53,
+        456
+      ]
+    },
+    {
+      "t": 117,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m57s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "突出极细黑吊线与细长圆柱灯筒，床头两侧共用灯体。",
+  "generated": {
+    "file": "references/U005/generated/U005-01.png",
+    "note": "根据两侧吊线、窗侧圆形吸顶座和细黑灯筒还原一盏床头灯。吊线长度比例取自可见侧，灯筒底部结构推定。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/U005/01m55s.png",
+      "references/U005/01m31s.png"
+    ]
+  }
+}

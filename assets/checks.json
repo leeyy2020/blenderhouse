@@ -1,0 +1,246 @@
+{
+  "assets": [
+    {
+      "id": "G063",
+      "meshes": 39,
+      "packedImages": 2,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G064",
+      "meshes": 12,
+      "packedImages": 0,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G065",
+      "meshes": 22,
+      "packedImages": 6,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G071",
+      "meshes": 9,
+      "packedImages": 0,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G074",
+      "meshes": 20,
+      "packedImages": 0,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G076",
+      "meshes": 19,
+      "packedImages": 0,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G085",
+      "meshes": 26,
+      "packedImages": 0,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G086",
+      "meshes": 5,
+      "packedImages": 0,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G003",
+      "meshes": 23,
+      "packedImages": 0,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G005",
+      "meshes": 8,
+      "packedImages": 1,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G006",
+      "meshes": 12,
+      "packedImages": 0,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G008",
+      "meshes": 1,
+      "packedImages": 2,
+      "localMinZ": 0.0,
+      "feet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "G054",
+      "meshes": 6,
+      "packedImages": 0,
+      "localMinZ": -1.523,
+      "feet": []
+    },
+    {
+      "id": "G055",
+      "meshes": 5,
+      "packedImages": 2,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G057",
+      "meshes": 76,
+      "packedImages": 2,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G060",
+      "meshes": 2,
+      "packedImages": 0,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G061",
+      "meshes": 30,
+      "packedImages": 0,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G062",
+      "meshes": 45,
+      "packedImages": 0,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G016",
+      "meshes": 63,
+      "packedImages": 0,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G019",
+      "meshes": 10,
+      "packedImages": 1,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G020",
+      "meshes": 13,
+      "packedImages": 2,
+      "localMinZ": 0.0,
+      "feet": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "G021",
+      "meshes": 30,
+      "packedImages": 0,
+      "localMinZ": -1.1561,
+      "feet": []
+    },
+    {
+      "id": "G022",
+      "meshes": 29,
+      "packedImages": 0,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G026",
+      "meshes": 117,
+      "packedImages": 1,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G038",
+      "meshes": 9,
+      "packedImages": 1,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G039",
+      "meshes": 24,
+      "packedImages": 0,
+      "localMinZ": 0.0,
+      "feet": []
+    },
+    {
+      "id": "G040",
+      "meshes": 22,
+      "packedImages": 0,
+      "localMinZ": 0.0,
+      "feet": []
+    }
+  ],
+  "sets": {
+    "01 · 餐岛与餐桌": [
+      "G016",
+      "G019",
+      "G020",
+      "G020",
+      "G020",
+      "G020",
+      "G021",
+      "G022",
+      "G026",
+      "G040",
+      "G038",
+      "G039"
+    ],
+    "02 · 入户陈设": [
+      "G003",
+      "G005",
+      "G006",
+      "G008"
+    ],
+    "03 · 阅读角与玻璃地面": [
+      "G057",
+      "G055",
+      "G060",
+      "G061",
+      "G062",
+      "G054"
+    ],
+    "04 · 后院休息区": [
+      "G063",
+      "G064",
+      "G065",
+      "G065",
+      "G065",
+      "G071",
+      "G074",
+      "G076",
+      "G085",
+      "G086",
+      "G086"
+    ]
+  }
+}

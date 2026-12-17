@@ -1,0 +1,16 @@
+{
+  "id": "B051",
+  "paths": [
+    "references/B051/00m38s.png",
+    "references/B051/00m35s.png"
+  ],
+  "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Reconstruct only the single left-hand study chair partially visible beneath the desk in both reference crops. Use the two images as close detail references of the same fan shape. Show this as one complete upright chair, pulled out into clear view, slightly elevated front three-quarter product photo. Most important is its broad shallow semicircular wraparound back, with numerous very slim evenly spaced dark espresso spindles fanning out from the rear middle of the seat into a smooth continuous curved dark top arc. Open air between the thin rods. Small rounded dark brown seat with a modestly padded surface and slightly raised curved front lip. Infer four simple slim dark gently splayed legs with the minimum structure needed to support the seat. Understated contemporary domestic scale, curved fan back distinctly visible over the seat. Preserve transparency through the gaps. No desk, second chair, cane weave, pegboard, extra cushions, elaborate stretchers or extra fixtures.",
+  "file": "references/B051/generated/B051-01.png",
+  "note": "原片仅能辨认扇形细条椅背和深色坐面边缘。上沿弧度、坐面深度与被窗台完全遮住的四腿结构均为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "964326123cb4a655226d616f88135f6fc232071c8de4050dbd283fb3ca123c4a",
+  "inputSHA256": [
+    "52c1482a89d7dd35d98b92d359a9946fac3b978cb71b7ebb298459b54be86447",
+    "28faf90e2a82f27673a6820344f9e4e7d8a78eb4669389c1cd43a2a6abbbbd49"
+  ]
+}

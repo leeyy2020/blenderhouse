@@ -1,0 +1,69 @@
+{
+  "id": "U021",
+  "room": "衣帽间",
+  "name": "粉棕色嵌入式梳妆柜",
+  "category": "家具",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "白色高柜与床区门洞之间，上方双门吊柜加开放层板，下方双列双层抽屉，底部留空",
+  "material": "粉棕色细哑光柜面、深色抽屉缝",
+  "scale": "以相邻高柜和四个抽面分格复核宽高",
+  "method": "Blender 参数化分件建模",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 91,
+      "box": [
+        377,
+        219,
+        800,
+        663
+      ],
+      "crop": "references/U021/01m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m31s.webp",
+      "sha256": "69a586c5dc988ef2655baa1623f4bee932be1592666a250ca90961f2c6740304",
+      "pixels": [
+        457,
+        853
+      ]
+    },
+    {
+      "t": 90,
+      "box": [
+        681,
+        185,
+        1000,
+        641
+      ],
+      "crop": "references/U021/01m30s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m30s.webp",
+      "sha256": "0ef9607b9647db0290078ca2e523bd75cf705df883853b685879b4bc6c94ebf6",
+      "pixels": [
+        345,
+        876
+      ]
+    }
+  ],
+  "role": "主件",
+  "brief": "还原粉棕色吊柜、开放格、双列抽屉和下方留空。",
+  "parts": [
+    "U022",
+    "U023",
+    "U024"
+  ],
+  "generated": {
+    "file": "references/U021/generated/U021-01.png",
+    "note": "梳妆柜保留上柜、双层壁龛、四抽及底部空位。去除台面杂物，侧板厚度和灯槽尺寸为推定。",
+    "pixels": [
+      918,
+      1713
+    ],
+    "inputs": [
+      "references/U021/01m31s.png",
+      "references/U021/01m30s.png"
+    ]
+  }
+}

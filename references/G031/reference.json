@@ -1,0 +1,52 @@
+{
+  "id": "G031",
+  "room": "餐厨",
+  "name": "双眼灶与操作台",
+  "category": "厨卫",
+  "quantity": "1 套",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "后方靠墙台面设两只黑色锅架，背墙为浅色细纹饰面。白色岛台龙头在前景",
+  "material": "浅色台面、浅灰细纹背板、黑色金属灶架",
+  "scale": "由烟机中心线和两个炉头间距定位",
+  "method": "参数化开孔，实例化灶圈与锅架",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 8,
+      "box": [
+        677,
+        476,
+        933,
+        510
+      ],
+      "crop": "references/G031/00m08s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m08s-岛台与餐桌.jpg",
+      "sha256": "086d54378dc21c4ee4d7210e2b5d08546038cf8a2c83542a742cf3a7736fb919",
+      "pixels": [
+        277,
+        67
+      ]
+    },
+    {
+      "t": 9,
+      "box": [
+        594,
+        421,
+        984,
+        518
+      ],
+      "crop": "references/G031/00m09s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m09s.webp",
+      "sha256": "da3e64e463e246bfd72c29a0e286618001074cccc5e295238b83317a48dc6494",
+      "pixels": [
+        422,
+        187
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "记录灶台、背板与吊柜的相对位置"
+}

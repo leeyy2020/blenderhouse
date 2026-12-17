@@ -1,0 +1,64 @@
+{
+  "id": "B059",
+  "room": "储物间",
+  "name": "藤篮高枝盆栽",
+  "category": "植物",
+  "quantity": "1 盆",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "端景柜左侧，单根弯曲高茎，上下各有深色叶片，盆外有编织套。",
+  "material": "棕黄编织盆、深红褐至暗绿色叶片",
+  "scale": "参照旁边柜门分缝与开放格底边确定株高",
+  "method": "弯曲枝干布叶，旋转盆体配编织材质",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 32,
+      "box": [
+        387,
+        551,
+        523,
+        775
+      ],
+      "crop": "references/B059/00m32s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m32s.webp",
+      "sha256": "bef5b80331f979cf62d61cb3d9dfe609e7efb68ee59d6614cb987fb00b143b70",
+      "pixels": [
+        148,
+        431
+      ]
+    },
+    {
+      "t": 31,
+      "box": [
+        523,
+        408,
+        672,
+        627
+      ],
+      "crop": "references/B059/00m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m31s.webp",
+      "sha256": "ecc13bd10a09512c79a5030d30565ed4ce7cfa5e23e3dd09266152baaf72579b",
+      "pixels": [
+        162,
+        421
+      ]
+    }
+  ],
+  "role": "主件",
+  "brief": "保留藤篮状盆套和弯曲细干，按柜门分缝定位上下两组深色叶片。",
+  "generated": {
+    "file": "references/B059/generated/B059-01.png",
+    "note": "参考过道正侧机位，保留弯曲高茎、上下两簇深叶及双色编织篮。叶片数量、具体植物品种和篮后提环为推定。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/B059/00m32s.png",
+      "references/B059/00m31s.png"
+    ]
+  }
+}

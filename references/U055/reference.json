@@ -1,0 +1,76 @@
+{
+  "id": "U055",
+  "room": "主卫",
+  "name": "浅灰墙地大砖与地面窄槽",
+  "category": "建筑",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "墙地细缝错向，浴缸前有一条通长深色窄槽，排水功能待核。淋浴玻璃脚线单独定位",
+  "material": "浅灰米色云纹哑面砖、深色嵌条",
+  "scale": "以推拉门净宽、坐台拼缝和窗前槽长复核砖缝",
+  "method": "参数化排砖，窄槽独立建模",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 95,
+      "box": [
+        563,
+        692,
+        903,
+        907
+      ],
+      "crop": "references/U055/01m35s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m35s.webp",
+      "sha256": "cd610bc963736e2e15f12c54257aea39080ce43bc2c3aa9de67fb932cdb9a170",
+      "pixels": [
+        368,
+        414
+      ]
+    },
+    {
+      "t": 100,
+      "box": [
+        130,
+        147,
+        964,
+        378
+      ],
+      "crop": "references/U055/01m40s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m40s.webp",
+      "sha256": "e4d042c1ab647e26a0b5a9bf9a383706310afba0177ba29515b5ea086bd7a159",
+      "pixels": [
+        902,
+        444
+      ]
+    },
+    {
+      "t": 103,
+      "box": [
+        204,
+        860,
+        858,
+        999
+      ],
+      "crop": "references/U055/01m43s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m43s.webp",
+      "sha256": "3e77f08305f2b1855f9e1900a38e86ac8e7c42542873e00ca71027ec584fb0f4",
+      "pixels": [
+        707,
+        268
+      ]
+    },
+    {
+      "t": 93,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m33s-从门口看浴室.jpg"
+    },
+    {
+      "t": 97,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m37s-淋浴区与浴缸.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "墙地大砖和浴缸前窄槽归入饰面与地面分缝。"
+}

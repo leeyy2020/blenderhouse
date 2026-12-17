@@ -1,0 +1,80 @@
+{
+  "id": "G046",
+  "room": "餐厨",
+  "name": "吊顶长条风口",
+  "category": "设备",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "沿降板侧边设连续黑缝风口，梁底可见更细的格栅",
+  "material": "白边与黑色深槽",
+  "scale": "按玻璃门顶、黑柱上端和吊顶高差比较",
+  "method": "沿吊顶截面铺设格栅阵列",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 135,
+      "box": [
+        0,
+        95,
+        642,
+        257
+      ],
+      "crop": "references/G046/02m15s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m15s.webp",
+      "sha256": "dbd1ccb9fa26f0a98f7ef4eaddf91cb8cddf793ba2026f83be55c6493df7fbac",
+      "pixels": [
+        694,
+        312
+      ]
+    },
+    {
+      "t": 12,
+      "box": [
+        462,
+        66,
+        1000,
+        297
+      ],
+      "crop": "references/G046/00m12s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m12s-餐桌、院门与楼梯.jpg",
+      "sha256": "ddeef240d93d51137a545bf486039397a4251fbd02d9fc12c7707590c0a59d7b",
+      "pixels": [
+        582,
+        445
+      ]
+    },
+    {
+      "t": 6,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m06s.webp"
+    },
+    {
+      "t": 10,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp"
+    },
+    {
+      "t": 11,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m11s.webp"
+    },
+    {
+      "t": 13,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m13s.webp"
+    },
+    {
+      "t": 14,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m14s.webp"
+    },
+    {
+      "t": 136,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m16s.webp"
+    },
+    {
+      "t": 137,
+      "file": "villa-concept/方案A/原片参考/关键视图/02m17s-沿餐桌向内看.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "风口随降板和梁底统一定位"
+}

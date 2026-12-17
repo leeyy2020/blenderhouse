@@ -1,0 +1,18 @@
+{
+  "id": "U018",
+  "paths": [
+    "references/U018/01m29s.png",
+    "references/U018/01m53s.png",
+    "references/U018/01m28s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the low square ivory dressing-room ottoman, image 2 shows its recessed tufts and crossing seams, image 3 confirms the softly rounded lower corners and thin dark bottom plinth. Produce this one complete ottoman in a high front three-quarter view so the square top and two side faces can be compared. Its width and depth are equal, each about 2.1 times the low height. One thick, gently squared, very slightly convex block upholstered continuously in pale warm ivory short velour. Two longitudinal and two transverse very shallow seams; their four intersections have tiny soft pulled-in dimples in a 2 by 2 pattern. No visible buttons. Corners have a generous soft radius and the sides roll downward smoothly into a narrow recessed espresso brown toe plinth. Maintain a simple minimal outline, no legs, no dramatic quilting, no separate pillow, no heavy pleats. Erase subtitles from the reference completely. No mirror, wooden floor or rug.",
+  "file": "references/U018/generated/U018-01.png",
+  "note": "依照软凳的低矮方体和细暗底边补全下沿。坐面的浅收口和分缝可见，拉扣数量与底座后侧结构待核。",
+  "method": "内置 ImageGen",
+  "sha256": "94a786f0b48407ead1ea807af0baa02a0311adce64c4329305b1b7511867a62f",
+  "inputSHA256": [
+    "b936e3efccb3321f2debfd45116b4662e0e53a7642ac0c78492f29ef15bffee2",
+    "dcba0673ccc16a03d450e2015d6b79761d961a76c14393764c9f7e5d9cffbf2c",
+    "7c4206516160273e6278b748bccaf65d97463057e907ccd746e6c5c251bc2510"
+  ]
+}

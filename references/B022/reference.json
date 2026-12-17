@@ -1,0 +1,92 @@
+{
+  "id": "B022",
+  "room": "地下客厅",
+  "name": "浅灰地面与踢脚线",
+  "category": "建筑",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "从沙发周边延伸至琴角与夹层下过道，可见细接缝和贴墙窄踢脚线。屋主提到全屋地暖，管线未知。",
+  "material": "浅灰色大板，低反射、细缝",
+  "scale": "对照套几宽度、梯口两级石台和地面拼缝，板材规格待核",
+  "method": "参数化分缝地面，墙根沿路径扫踢脚线",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 61,
+      "box": [
+        175,
+        219,
+        934,
+        681
+      ],
+      "crop": "references/B022/01m01s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m01s.webp",
+      "sha256": "9ff43750c8431ef2373f0787a1c623f4cbd161195d8cdfe0cd4834fff9cfadd2",
+      "pixels": [
+        820,
+        888
+      ]
+    },
+    {
+      "t": 31,
+      "box": [
+        402,
+        577,
+        880,
+        774
+      ],
+      "crop": "references/B022/00m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m31s.webp",
+      "sha256": "ecc13bd10a09512c79a5030d30565ed4ce7cfa5e23e3dd09266152baaf72579b",
+      "pixels": [
+        517,
+        380
+      ]
+    },
+    {
+      "t": 40,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m40s-从高处俯看客厅.jpg"
+    },
+    {
+      "t": 43,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m43s.webp"
+    },
+    {
+      "t": 48,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m48s.webp"
+    },
+    {
+      "t": 49,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m49s.webp"
+    },
+    {
+      "t": 50,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m50s.webp"
+    },
+    {
+      "t": 62,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m02s.webp"
+    },
+    {
+      "t": 63,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m03s.webp"
+    },
+    {
+      "t": 64,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m04s.webp"
+    },
+    {
+      "t": 65,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m05s.webp"
+    },
+    {
+      "t": 66,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m06s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "地面细缝与窄踢脚线用于核对沙发、地毯和琴角的落位。"
+}

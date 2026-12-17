@@ -1,0 +1,52 @@
+{
+  "id": "U065",
+  "room": "次卧",
+  "name": "窗下木书桌",
+  "category": "家具",
+  "quantity": "1 张",
+  "priority": "A",
+  "evidence": "方案补绘",
+  "notes": "补绘内景把书桌放在床侧与门墙之间，抽屉藏于浅木桌板下",
+  "material": "浅木纹直板、细抽缝",
+  "scale": "对照窗台下沿、床侧余宽和椅子占地",
+  "method": "Blender 参数化桌板、侧板和抽屉",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": "J18",
+      "box": [
+        652,
+        547,
+        968,
+        747
+      ],
+      "crop": "references/U065/design-J18.png",
+      "file": "villa-concept/方案A/原片层级校准稿/18-二层次卧补绘.jpg",
+      "sha256": "1ddb42c2dcffbfd59a33a5f77df89df6f205ed13bc46fa73f11e18879b723941",
+      "pixels": [
+        344,
+        290
+      ]
+    },
+    {
+      "t": "J04",
+      "box": [
+        552,
+        804,
+        675,
+        852
+      ],
+      "crop": "references/U065/design-J04.png",
+      "file": "villa-concept/方案A/原片层级校准稿/04-二层套房俯视.jpg",
+      "sha256": "59df9ee783bd3761c97b6667311d765c48b72217fe0f0786fffd74168f0c7a37",
+      "pixels": [
+        141,
+        68
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "窗下书桌仅见于补绘，保留床侧工作区占位待确认。"
+}

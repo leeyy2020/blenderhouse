@@ -1,0 +1,64 @@
+{
+  "id": "G007",
+  "room": "玄关",
+  "name": "地暖控制器与开关面板",
+  "category": "设备",
+  "quantity": "1 排",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "天鹅画下横排分布，左端为触控屏，中段多联按键，右端另有两块显示面板",
+  "material": "白色塑料边框、深灰显示屏",
+  "scale": "按同排方形面板的重复间距及下方矮柜台面标高",
+  "method": "Blender 建标准面板并复用",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 79,
+      "box": [
+        748,
+        593,
+        998,
+        697
+      ],
+      "crop": "references/G007/01m19s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m19s.webp",
+      "sha256": "6c13b1178af162e1481949b1e7c9b3ba91e645ef10ef92b4c2388999a0af9b65",
+      "pixels": [
+        271,
+        201
+      ]
+    },
+    {
+      "t": 77,
+      "box": [
+        742,
+        595,
+        999,
+        703
+      ],
+      "crop": "references/G007/01m17s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m17s.webp",
+      "sha256": "11cefdba143cc0bccd0e164268fd001556305b3296d21e8123fae3e7d931bff3",
+      "pixels": [
+        278,
+        208
+      ]
+    },
+    {
+      "t": 1,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m01s-入户第一眼.jpg"
+    },
+    {
+      "t": 2,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m02s.webp"
+    },
+    {
+      "t": 78,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m18s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "墙面控制器用于标定柜台高度"
+}

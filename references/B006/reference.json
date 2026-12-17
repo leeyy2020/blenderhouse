@@ -1,0 +1,125 @@
+{
+  "id": "B006",
+  "room": "地下客厅",
+  "name": "黑色独柱方边几",
+  "category": "家具",
+  "quantity": "1 张",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "常见于窗边，部分镜头移到琴角一端。厚方桌面下是带竖槽的内收方柱，按同一款可移动边几记录。",
+  "material": "黑色哑光饰面，桌面局部反光",
+  "scale": "用花瓶直径与桌面比例校正边长，按沙发扶手定高度",
+  "method": "分体硬表面建模，布尔切槽、边缘倒角",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 66,
+      "box": [
+        569,
+        172,
+        839,
+        334
+      ],
+      "crop": "references/B006/01m06s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m06s.webp",
+      "sha256": "34523eec833bceff893b8775e45eb748db982a7ecc01670d5c27c7f278056f07",
+      "pixels": [
+        293,
+        312
+      ]
+    },
+    {
+      "t": 55,
+      "box": [
+        486,
+        796,
+        791,
+        997
+      ],
+      "crop": "references/B006/00m55s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m55s.webp",
+      "sha256": "91a5fbc89e71b46e810991ddb54d41887acd24d017a73c1eb0fb0aa2846b97fd",
+      "pixels": [
+        331,
+        387
+      ]
+    },
+    {
+      "t": 83,
+      "box": [
+        0,
+        65,
+        564,
+        526
+      ],
+      "crop": "references/B006/01m23s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m23s.webp",
+      "sha256": "58dd9916d2d04ade3bab1f26f0d50dc039030ed580592fcd108d4bafeb65ea1e",
+      "pixels": [
+        610,
+        886
+      ]
+    },
+    {
+      "t": 40,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m40s-从高处俯看客厅.jpg"
+    },
+    {
+      "t": 51,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m51s.webp"
+    },
+    {
+      "t": 52,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg"
+    },
+    {
+      "t": 53,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m53s.webp"
+    },
+    {
+      "t": 54,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp"
+    },
+    {
+      "t": 56,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m56s.webp"
+    },
+    {
+      "t": 57,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m57s.webp"
+    },
+    {
+      "t": 58,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m58s.webp"
+    },
+    {
+      "t": 59,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m59s.webp"
+    },
+    {
+      "t": 60,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m00s.webp"
+    },
+    {
+      "t": 84,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m24s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "还原厚方桌面和内收方柱的竖槽。不同镜头按一张可移动边几处理。",
+  "generated": {
+    "file": "references/B006/generated/B006-01.png",
+    "note": "依据台面与方柱的宽度比例补出空桌面，保留柱侧窄槽，背面的拼板结构与细部为推定。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/B006/01m06s.png",
+      "references/B006/00m55s.png",
+      "references/B006/01m23s.png"
+    ]
+  }
+}

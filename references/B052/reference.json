@@ -1,0 +1,76 @@
+{
+  "id": "B052",
+  "room": "书房夹层",
+  "name": "浅编织靠背书椅",
+  "category": "家具",
+  "quantity": "1 把",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "另一张座椅在桌下偏右，背部为浅色网孔，深框与深色座面，椅脚只露上端。",
+  "material": "浅色藤编感内芯、黑色边框",
+  "scale": "按同桌左椅宽度及桌脚间距交叉校对",
+  "method": "框架弯管，靠背使用编织透明贴图",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 38,
+      "box": [
+        322,
+        813,
+        546,
+        882
+      ],
+      "crop": "references/B052/00m38s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m38s-仰看室内采光井.jpg",
+      "sha256": "786d44d10b75838a804ad9be81277f2e59c19cb3ec80c7348f52e1670d988951",
+      "pixels": [
+        243,
+        134
+      ]
+    },
+    {
+      "t": 37,
+      "box": [
+        301,
+        824,
+        530,
+        898
+      ],
+      "crop": "references/B052/00m37s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m37s.webp",
+      "sha256": "f0b867b39a467510c9a6313e9c339db80fe5888108efbcd38b68993560340c3e",
+      "pixels": [
+        248,
+        143
+      ]
+    },
+    {
+      "t": 34,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg"
+    },
+    {
+      "t": 35,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m35s.webp"
+    },
+    {
+      "t": 36,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m36s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "右侧书椅保留浅色网孔靠背与深色框架，椅脚遮挡部分待核。",
+  "generated": {
+    "file": "references/B052/generated/B052-01.png",
+    "note": "实拍可见浅色网孔靠背、深色框和坐垫，座下露出少量亮色弯管。靠背上部、悬臂支架及落地形态为推定，需进一步核对。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/B052/00m38s.png",
+      "references/B052/00m37s.png"
+    ]
+  }
+}

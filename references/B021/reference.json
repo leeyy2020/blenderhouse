@@ -1,0 +1,76 @@
+{
+  "id": "B021",
+  "room": "地下客厅",
+  "name": "白色波纹肌理画",
+  "category": "装饰",
+  "quantity": "1 幅",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "位于黑底画后，俯视能看到沿斜向起伏的凸纹，正面受光近白。",
+  "material": "白色厚涂浮雕感表面",
+  "scale": "依据与黑底画重叠的边界推算长宽",
+  "method": "画板加位移纹理，保留侧边厚度",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 40,
+      "box": [
+        662,
+        195,
+        966,
+        421
+      ],
+      "crop": "references/B021/00m40s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m40s-从高处俯看客厅.jpg",
+      "sha256": "cefc460bd2a0f8ef0745f7d76810d6a3290dba9b8649f527316efb009c743562",
+      "pixels": [
+        330,
+        435
+      ]
+    },
+    {
+      "t": 66,
+      "box": [
+        150,
+        0,
+        407,
+        263
+      ],
+      "crop": "references/B021/01m06s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m06s.webp",
+      "sha256": "34523eec833bceff893b8775e45eb748db982a7ecc01670d5c27c7f278056f07",
+      "pixels": [
+        278,
+        505
+      ]
+    },
+    {
+      "t": 39,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m39s.webp"
+    },
+    {
+      "t": 41,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m41s.webp"
+    },
+    {
+      "t": 65,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m05s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "与前方黑色画板错位摆放，以斜光显出白色浮雕波纹。",
+  "generated": {
+    "file": "references/B021/generated/B021-01.png",
+    "note": "根据前画后露出的斜向起伏延续白色浮雕纹，遮挡区域的纹路与画板厚度为推测。",
+    "pixels": [
+      1024,
+      1536
+    ],
+    "inputs": [
+      "references/B021/00m40s.png",
+      "references/B021/01m06s.png"
+    ]
+  }
+}

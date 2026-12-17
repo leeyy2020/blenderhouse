@@ -1,0 +1,31 @@
+{
+  "id": "G054",
+  "name": "双层波形小吊灯",
+  "room": "阅读角",
+  "parts": {},
+  "objects": 6,
+  "vertices": 13412,
+  "size": [
+    0.25011,
+    0.25011,
+    1.523
+  ],
+  "minimum": [
+    -0.12506,
+    -0.12506,
+    -1.523
+  ],
+  "maximum": [
+    0.12506,
+    0.12506,
+    0.0
+  ],
+  "azimuth": 24,
+  "elevation": 9,
+  "folder": "assets/阅读角/G054",
+  "model": "G054.glb",
+  "source": "G054.blend",
+  "notes": "单细线悬下双层乳白波形灯罩，底端留短杆",
+  "ref": "references/G054/generated/G054-01.png",
+  "quantity": "1 盏"
+}

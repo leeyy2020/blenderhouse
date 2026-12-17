@@ -1,0 +1,16 @@
+{
+  "id": "G076",
+  "paths": [
+    "references/G076/00m19s.png",
+    "references/G076/00m18s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One isolated pair of neighboring landscaping trees, as a single planting group from the long planter. Use both reference views for the arrangement and plants. Show only the two taller tree forms, whole and uncropped from ground-level stem bases to highest leaf tips. At left is a taller yucca-like multi-cane woody plant with closely grouped fibrous brown stems of different heights carrying two spiky rosettes of green sword-shaped pointed leaves with lighter margins. At right, separated by a natural narrow gap, a thin tan forked stem with just two round, closely trimmed, fine green foliage tufts on bare branches, large high ball on right and smaller lower ball on left like the photos. Keep their tops at different heights, the tallest yucca blade a little higher than the right clipped ball, bases ending at the same level. Front view from near level. Complete the hidden lower trunks plainly. No separate pots or planted trough, roots, wall, earth slab, fence, low ferns, orange-leaf foreground potted plant, or other vegetation.",
+  "file": "references/G076/generated/G076-01.png",
+  "note": "仅保留长花池中高位剑形叶丛和双球造型树，低矮盆植独立在随件中。两株基部、被盆栽挡住的主干、背面叶序和具体树种为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "2e1414068f53495da01b84a825a27805fa2cde7c41989743d69ebc92bc473ec4",
+  "inputSHA256": [
+    "0a50a5a36de4dc2025b64149778f2da607bafb6ebe53a15311cb788e09a85810",
+    "bbbf87b77f058c2d987023445ea21fb5be2708c40c1e8dff1d158586e2adaa6e"
+  ]
+}

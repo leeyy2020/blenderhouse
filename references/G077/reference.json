@@ -1,0 +1,70 @@
+{
+  "id": "G077",
+  "room": "后院",
+  "name": "池沿盆植与蕨类",
+  "category": "植物",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "长花池沿放带横条盆植，池内两端有丛生蕨类，保留向外探出的叶片",
+  "material": "青绿陶盆、红褐新叶和深绿丛叶",
+  "scale": "比照池沿宽度与池身高度",
+  "method": "实例化小型植物及旋转盆",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已随主件制作",
+  "refs": [
+    {
+      "t": 24,
+      "box": [
+        0,
+        512,
+        394,
+        645
+      ],
+      "crop": "references/G077/00m24s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m24s-洗手台与平台高差.jpg",
+      "sha256": "e7761e7246698675461cf8e78df049dd500b7f498d3d5a22a265c17ac78a7952",
+      "pixels": [
+        426,
+        256
+      ]
+    },
+    {
+      "t": 19,
+      "box": [
+        485,
+        548,
+        789,
+        694
+      ],
+      "crop": "references/G077/00m19s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m19s-木平台与长花池.jpg",
+      "sha256": "1b55f23949b939e53f20bbd4f7d93a2dfa0dafb4304d109594bba7520215de89",
+      "pixels": [
+        330,
+        281
+      ]
+    },
+    {
+      "t": 17,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m17s.webp"
+    },
+    {
+      "t": 18,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m18s.webp"
+    },
+    {
+      "t": 22,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m22s.webp"
+    },
+    {
+      "t": 23,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m23s.webp"
+    }
+  ],
+  "parent": "G076",
+  "role": "随件",
+  "brief": "沿池口补低矮蕨叶与盆栽，保留叶尖外探",
+  "model": "assets/后院/G076/asset.json"
+}

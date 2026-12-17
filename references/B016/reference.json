@@ -1,0 +1,76 @@
+{
+  "id": "B016",
+  "room": "地下客厅",
+  "name": "黑色矮花器与疏枝",
+  "category": "装饰",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "摆在长柜中段，扁腹小口花器中有几支斜伸细枝，枝梢有小花苞。",
+  "material": "哑黑花器、深棕枝干、浅色小苞",
+  "scale": "按上方相框边长及边柜深度估算",
+  "method": "旋转花器截面，曲线抽枝并散布花苞",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 31,
+      "box": [
+        6,
+        448,
+        224,
+        572
+      ],
+      "crop": "references/B016/00m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m31s.webp",
+      "sha256": "ecc13bd10a09512c79a5030d30565ed4ce7cfa5e23e3dd09266152baaf72579b",
+      "pixels": [
+        236,
+        239
+      ]
+    },
+    {
+      "t": 33,
+      "box": [
+        32,
+        486,
+        206,
+        564
+      ],
+      "crop": "references/B016/00m33s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp",
+      "sha256": "656fc9740356328e784deb65de59082091eaca47e78a325b1e5a4438e8aaafa2",
+      "pixels": [
+        189,
+        150
+      ]
+    },
+    {
+      "t": 34,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg"
+    },
+    {
+      "t": 52,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg"
+    },
+    {
+      "t": 54,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "在长柜中段还原扁腹黑色花器，按照片墙前的轮廓摆放稀疏斜枝。",
+  "generated": {
+    "file": "references/B016/generated/B016-01.png",
+    "note": "保留矮扁黑色花器、小口与左右不等高疏枝。原片枝梢与照片墙重叠，分枝位置和苞点密度按相邻帧推定。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/B016/00m31s.png",
+      "references/B016/00m33s.png"
+    ]
+  }
+}

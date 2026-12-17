@@ -1,0 +1,53 @@
+{
+  "id": "U022",
+  "room": "衣帽间",
+  "name": "梳妆柜层板灯",
+  "category": "灯具",
+  "quantity": "1 条",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "装在开放层板底面，右端可见引线，暖光照亮后板",
+  "material": "窄条漫射灯罩、暖白光",
+  "scale": "以层板净宽确定发光段和两端余量",
+  "method": "嵌入线灯与遮光边",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 91,
+      "box": [
+        397,
+        405,
+        715,
+        442
+      ],
+      "crop": "references/U022/01m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m31s.webp",
+      "sha256": "69a586c5dc988ef2655baa1623f4bee932be1592666a250ca90961f2c6740304",
+      "pixels": [
+        345,
+        72
+      ]
+    },
+    {
+      "t": 90,
+      "box": [
+        693,
+        393,
+        1000,
+        416
+      ],
+      "crop": "references/U022/01m30s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m30s.webp",
+      "sha256": "0ef9607b9647db0290078ca2e523bd75cf705df883853b685879b4bc6c94ebf6",
+      "pixels": [
+        332,
+        45
+      ]
+    }
+  ],
+  "parent": "U021",
+  "role": "随件",
+  "brief": "将窄条灯嵌入开放层板下沿，表现后板的暖光渐变。"
+}

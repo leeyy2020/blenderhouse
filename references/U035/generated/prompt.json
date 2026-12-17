@@ -1,0 +1,18 @@
+{
+  "id": "U035",
+  "paths": [
+    "references/U035/01m35s.png",
+    "references/U035/01m33s.png",
+    "references/U035/01m41s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the main shape of the slender metal bathroom trolley in perspective, image 2 confirms the narrow side, and image 3 gives a close-up of ribbed shelf surfaces and caster attachment. Reconstruct one small, minimal, bare TWO-tier rectangular chrome cart in a slightly elevated three-quarter view showing its front and right side. Two horizontal, transparent, subtly fluted glass trays of identical width and depth with rounded corners and a bright thin chrome rim each. Delicately thin straight polished silver uprights, a graceful low arched guard rail over the top edge at each end, a high straight thin polished tubular push handle rising at one side as seen in image 1, and four small black caster wheels in chrome forks in contact with a common plane. Retain air between tiers and around every rail. The only subject is the empty lightweight wheeled trolley, with both shelf edges entirely visible. Omit the vase of green branches, all loose items, bathtub, curtain, dark chair, white vanity and subtitles. Avoid chunky tubing, wood, third shelf, opaque metal trays, heavy carts or separate objects.",
+  "file": "references/U035/generated/U035-01.png",
+  "note": "按完整侧影及近景补全双层压纹透明托盘、银色管架和小滚轮。远侧轮组和推把连接方式依据对称性推定，顶层花瓶另列。",
+  "method": "内置 ImageGen",
+  "sha256": "14ef593d4995e677fde1cc69c6aac690eade4bbfc32ecb277b8215968c2fc993",
+  "inputSHA256": [
+    "de4fa2a25ea762faea3ad98f7a256c8c5a48e3770fef61365f0a6522fcc34d84",
+    "6a7b4aba37983da940ff07f1a18cc2c58114bc3c538a7ccf99213a8bedc3f4e1",
+    "69857abda0b7ddff8958463184ecb5007ffb8033b8aea7409b20840dcb91d4a8"
+  ]
+}

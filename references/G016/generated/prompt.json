@@ -1,0 +1,20 @@
+{
+  "id": "G016",
+  "paths": [
+    "references/G016/00m08s.png",
+    "references/G016/02m08s.png",
+    "references/G016/00m10s.png",
+    "references/G016/02m15s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. The sole subject is the minimal matte-white water bar island, without the removable dining table. Image 1 shows flush divided door panels and the edge reveal. Image 2 shows its narrow end and the missing wood table mounting slot, image 3 the power rail, image 4 the small circular sink. Render as a rectangular block about 1.8 times as long as wide and as tall as wide, seen slightly above from the short end at three-quarters, with the near end at left. A thick straight glossy white solid surface slab with a tiny chamfer, panelled warm white handleless base with extremely fine vertical seams. One inset small round white basin near the closer end, with a single curved tall white gooseneck faucet and tiny lever. The short end apron houses an inset horizontal white power strip with four round outlets. Leave a narrow horizontal open table-height recess just below the end of the slab, empty to receive the matching wooden tabletop. Only the island. Omit the connected honey-colored tabletop entirely, chairs, glasses, flowers and all other objects.",
+  "file": "references/G016/generated/G016-01.png",
+  "note": "依据台面厚边、白色弯龙头和餐桌接口补全岛台。柜体背面、槽深及插座排列需实拍复核。",
+  "method": "内置 ImageGen",
+  "sha256": "1a761816287c354861633d3f3dabd0c21e48e4e88cb0dc2b2efce4c486850bb8",
+  "inputSHA256": [
+    "70d50422e1641c9b7f3c33b760164fe91b18961e9048edf1396f1a4ec55e22cf",
+    "411e1a63dc0452f4941170d4bbf39867baa94c1d255f6b019422f1d506924d11",
+    "ff683870d7463458f92b5da42a376c66dee0e770bb01f9ad912baa8b25d1c3bd",
+    "7e2c850563d0cf24f647f44b6b39dc63c1b77a54f9d6b613ca5fdb20dcf0f8ba"
+  ]
+}

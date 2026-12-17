@@ -1,0 +1,31 @@
+{
+  "id": "G085",
+  "name": "窗外大叶绿植带",
+  "room": "后院",
+  "parts": {},
+  "objects": 26,
+  "vertices": 39150,
+  "size": [
+    2.08953,
+    2.0806,
+    2.12405
+  ],
+  "minimum": [
+    -1.00224,
+    -0.98792,
+    0.0
+  ],
+  "maximum": [
+    1.08729,
+    1.09268,
+    2.12405
+  ],
+  "azimuth": 19,
+  "elevation": 13,
+  "folder": "assets/后院/G085",
+  "model": "G085.glb",
+  "source": "G085.blend",
+  "notes": "窗外大叶迎光弯折，叶脉清晰，底部叠窄叶",
+  "ref": "references/G085/generated/G085-01.png",
+  "quantity": "1 组"
+}

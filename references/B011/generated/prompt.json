@@ -1,0 +1,18 @@
+{
+  "id": "B011",
+  "paths": [
+    "references/B011/00m42s.png",
+    "references/B011/00m31s.png",
+    "references/B011/00m44s.png"
+  ],
+  "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Show a single arrangement of small pale pink and creamy white carnations in ONE clear narrow waisted glass vase. Ref 1 shows the entire silhouette, ref 2 the overall airy width, ref 3 the glass and flower heads. The transparent bottle has a flat thick round base, slopes gently inward from the bottom to a narrow waist and flares just slightly at the rim. The vase alone is about half the total height, with slender natural green cut stems crossing visibly inside. The floral dome is informal and moderately wide with around 16 small ruffled double blooms at varied heights, some buds leaning outward. Dense but airy, mainly ivory white with a few palest blush pink heads. The arrangement is slightly taller than wide. Render the entire one-piece still life upright from slightly above the rim. No books, side table, sofa, ribbon, other vases or background.",
+  "file": "references/B011/generated/B011-01.png",
+  "note": "按实拍保留收腰玻璃瓶、交错细茎和粉白花头。花头数量、品种和背面的枝叶分布均为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "85ed7652094b3f8c5f532131859c6bdce47d262abd8bde8705a8bc8223ff3fd0",
+  "inputSHA256": [
+    "f1c1643ee00a5a042f04c3a62c1befe2f8383e19aaf0dd700deebc269889bcf8",
+    "8b55dbe852fbac233f947c4a604c72b5e1d449371588fe5b64da8b1771a0abad",
+    "e30a7983013ec85f4c589b5661348ae3844242ccd1e5e3cae488dd65755ec8f2"
+  ]
+}

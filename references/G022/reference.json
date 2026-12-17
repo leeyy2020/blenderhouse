@@ -1,0 +1,134 @@
+{
+  "id": "G022",
+  "room": "餐厨",
+  "name": "长桌玻璃花器与切花",
+  "category": "装饰",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "木桌中部细脚高花器，白色或黄橙色切花随镜头变化，成片固定一版",
+  "material": "透明细脚玻璃瓶、细绿枝与浅色花瓣",
+  "scale": "比对扩香瓶高度和餐桌短边",
+  "method": "旋转成形瓶身，枝叶花冠实例化",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 137,
+      "box": [
+        251,
+        496,
+        555,
+        701
+      ],
+      "crop": "references/G022/02m17s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/02m17s-沿餐桌向内看.jpg",
+      "sha256": "a5b42a52d6a0e3448b4edbb69ce2c06cfa61819618736b31e76310ab4edc6d5a",
+      "pixels": [
+        329,
+        394
+      ]
+    },
+    {
+      "t": 10,
+      "box": [
+        102,
+        521,
+        312,
+        656
+      ],
+      "crop": "references/G022/00m10s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp",
+      "sha256": "cc66acec2b86fcd9e82ef7d7a87111d4892c0aef90a03185a027b39b73deaa38",
+      "pixels": [
+        227,
+        260
+      ]
+    },
+    {
+      "t": 73,
+      "box": [
+        661,
+        312,
+        1000,
+        691
+      ],
+      "crop": "references/G022/01m13s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m13s.webp",
+      "sha256": "1db39bbdade80bea5aa54c5ee6a878240a21cfa7e1e686761fa4ffcb6f265d11",
+      "pixels": [
+        367,
+        728
+      ]
+    },
+    {
+      "t": 6,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m06s.webp"
+    },
+    {
+      "t": 7,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m07s.webp"
+    },
+    {
+      "t": 8,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m08s-岛台与餐桌.jpg"
+    },
+    {
+      "t": 9,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m09s.webp"
+    },
+    {
+      "t": 69,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m09s.webp"
+    },
+    {
+      "t": 70,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m10s.webp"
+    },
+    {
+      "t": 71,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m11s.webp"
+    },
+    {
+      "t": 72,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m12s.webp"
+    },
+    {
+      "t": 128,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp"
+    },
+    {
+      "t": 129,
+      "file": "villa-concept/方案A/原片参考/关键视图/02m09s-窗与玻璃门并排.jpg"
+    },
+    {
+      "t": 135,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m15s.webp"
+    },
+    {
+      "t": 136,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m16s.webp"
+    },
+    {
+      "t": 138,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "细脚玻璃花器，保留外伸枝条和疏密变化",
+  "generated": {
+    "file": "references/G022/generated/G022-01.png",
+    "note": "采用第 137 秒的白色切花搭配，依据另外两帧补足透明花器底部球节和细脚。花头朝向、背面枝叶及水线为推定。",
+    "pixels": [
+      1146,
+      1372
+    ],
+    "inputs": [
+      "references/G022/02m17s.png",
+      "references/G022/00m10s.png",
+      "references/G022/01m13s.png"
+    ]
+  },
+  "model": "assets/餐厨/G022/asset.json"
+}

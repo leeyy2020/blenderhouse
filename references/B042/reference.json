@@ -1,0 +1,136 @@
+{
+  "id": "B042",
+  "room": "地下楼梯",
+  "name": "琴角上方直跑梯段",
+  "category": "建筑",
+  "quantity": "1 段",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "从投影幕旁的石台沿琴角上升接圆弧平台。踏面灰、侧板白，板底线平直，后续至一层的完整走向待核。",
+  "material": "浅灰细颗粒踏面，平整白色侧板",
+  "scale": "地下室标注层高 5.4 米，按平台标高及侧视踏步节奏反推，级数待核",
+  "method": "梯段参数化，踏步与斜侧板分件并校正净空",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 52,
+      "box": [
+        552,
+        355,
+        1000,
+        607
+      ],
+      "crop": "references/B042/00m52s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+      "sha256": "991962f29c642d913350dc54ced18eea09f39efc55af2ad2cfcb67ea2509ab7f",
+      "pixels": [
+        484,
+        485
+      ]
+    },
+    {
+      "t": 30,
+      "box": [
+        0,
+        498,
+        717,
+        1000
+      ],
+      "crop": "references/B042/00m30s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m30s-向下看的楼梯.jpg",
+      "sha256": "67a75ec8b7315a26ec0aca5f5ec72a36e19548378425b5d0bd26181abab80327",
+      "pixels": [
+        775,
+        964
+      ]
+    },
+    {
+      "t": 55,
+      "box": [
+        266,
+        247,
+        1000,
+        656
+      ],
+      "crop": "references/B042/00m55s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m55s.webp",
+      "sha256": "91a5fbc89e71b46e810991ddb54d41887acd24d017a73c1eb0fb0aa2846b97fd",
+      "pixels": [
+        793,
+        786
+      ]
+    },
+    {
+      "t": 46,
+      "box": [
+        0,
+        305,
+        535,
+        609
+      ],
+      "crop": "references/B042/00m46s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m46s.webp",
+      "sha256": "31bfdda82013dce940aa43a725241d2a0689ed043663dc5488b87c4d97a8998e",
+      "pixels": [
+        578,
+        585
+      ]
+    },
+    {
+      "t": 29,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m29s.webp"
+    },
+    {
+      "t": 32,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m32s.webp"
+    },
+    {
+      "t": 33,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp"
+    },
+    {
+      "t": 34,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg"
+    },
+    {
+      "t": 45,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m45s.webp"
+    },
+    {
+      "t": 51,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m51s.webp"
+    },
+    {
+      "t": 53,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m53s.webp"
+    },
+    {
+      "t": 54,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp"
+    },
+    {
+      "t": 56,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m56s.webp"
+    },
+    {
+      "t": 57,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m57s.webp"
+    },
+    {
+      "t": 58,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m58s.webp"
+    },
+    {
+      "t": 59,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m59s.webp"
+    },
+    {
+      "t": 60,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m00s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "用标注层高与平台位置校核梯段斜率，为钢琴留足净空。"
+}

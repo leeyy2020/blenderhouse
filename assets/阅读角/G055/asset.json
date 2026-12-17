@@ -1,0 +1,33 @@
+{
+  "id": "G055",
+  "name": "白色豆袋椅",
+  "room": "阅读角",
+  "parts": {
+    "G056": 4
+  },
+  "objects": 5,
+  "vertices": 103108,
+  "size": [
+    1.35611,
+    1.35609,
+    0.551
+  ],
+  "minimum": [
+    -0.80205,
+    -0.73804,
+    0.0
+  ],
+  "maximum": [
+    0.55406,
+    0.61805,
+    0.551
+  ],
+  "azimuth": -42,
+  "elevation": 24,
+  "folder": "assets/阅读角/G055",
+  "model": "G055.glb",
+  "source": "G055.blend",
+  "notes": "软座自然塌陷，斜靠背滚边局部被边几遮挡",
+  "ref": "references/G055/generated/G055-01.png",
+  "quantity": "1 张"
+}

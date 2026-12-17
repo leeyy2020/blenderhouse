@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>从玄关到后院 · 一层 Room Tour</title>
+<style>
+*{box-sizing:border-box}body{--ink:#232f29;--muted:#68756d;--line:#d9ddd6;--jade:#1d5646;--gray:#f7f7f2;--mono:"SFMono-Regular",Consolas,monospace;--h:clamp(518px,calc(100svh - 212px),810px);margin:0;color:var(--ink);background:var(--gray);font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+main,header,footer{width:min(1220px,94vw,calc(var(--h)*1.28 + 300px));margin:auto}
+header,footer,.row,.bar,.links,.legend{display:flex;align-items:center;gap:14px}
+header{padding:21px 0 17px;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;color:var(--jade);font-weight:600;font-size:18px;white-space:nowrap}
+.brand svg{width:28px;height:32px}.brand small{font-weight:400;font-size:13px;color:var(--muted);padding-left:10px;border-left:1px solid var(--line)}
+a{color:var(--jade);text-decoration:none}a:hover{text-decoration:underline}
+button{background:none;color:inherit;border:0;font:inherit;cursor:pointer}button:focus-visible,a:focus-visible,video:focus-visible{outline:2px solid #de8430;outline-offset:4px}
+.links{font-size:13px;gap:24px}.links a:last-child{padding:7px 14px;background:var(--jade);color:white;border-radius:6px}
+main{display:grid;grid-template-columns:calc(var(--h)*.5625) minmax(0,1fr) clamp(200px,22%,242px);gap:clamp(16px,2vw,36px);padding:24px 0 18px}
+.bar{justify-content:space-between;min-height:32px;margin-bottom:12px;gap:8px}
+h1,h2,p{margin:0}h1,h2{font-size:16px;letter-spacing:.02em;font-weight:600}
+.muted,.legend,footer{font-size:12px;color:var(--muted)}
+.movie{background:#161917;width:100%;aspect-ratio:9/16;position:relative;border-radius:10px;overflow:hidden}
+video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;background:#191f1c}
+.picker{background:#ebede7;display:flex;padding:3px;border:1px solid #dce1db;border-radius:7px;gap:1px}
+.picker button{font-size:12px;color:var(--muted);border-radius:4px;padding:3px 9px;white-space:nowrap}
+.picker button[aria-pressed=true]{background:white;color:var(--jade);box-shadow:0 1px 3px #172b2017;font-weight:550}
+.under{display:flex;align-items:center;justify-content:space-between;margin-top:10px;min-height:32px;gap:5px}
+.under .row button{height:28px;width:30px;display:grid;place-items:center;border-radius:6px}
+.under button:hover{background:#e2e7e1}.under svg{height:17px;width:17px}
+#stamp{font:12px var(--mono);font-variant-numeric:tabular-nums;color:var(--jade)}
+#map{height:var(--h);background:#eeefe9;border:1px solid var(--line);border-radius:9px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+#map svg{width:100%;height:100%;display:block}
+.maplabel{font:13px "PingFang SC",sans-serif;fill:#43534a;text-anchor:middle;letter-spacing:.07em}
+.legend{justify-content:center;gap:18px;margin-top:10px;min-height:32px}.legend span{display:flex;align-items:center;gap:6px}
+.legend i{height:2px;width:19px;background:var(--jade);border-radius:1px}.legend span:nth-child(2) i{border-top:2px dotted #959e96;background:none}.legend span:last-child i{height:10px;width:10px;border-radius:50%;background:#d56d38}
+.side{height:var(--h);display:flex;flex-direction:column;justify-content:space-between}
+#jumps{display:grid;gap:2px;margin:3px 0}
+.jump{display:flex;gap:15px;text-align:left;align-items:center;border-radius:6px;padding:0 13px;position:relative;height:clamp(36px,calc(var(--h)*.075),52px);width:100%}
+.jump span{font:12px var(--mono);color:var(--muted)}
+.jump:hover{background:#eaede7}.jump[aria-current=true]{background:#dce8dd;color:var(--jade);font-weight:600}.jump[aria-current=true] span{color:var(--jade)}
+.jump[aria-current=true]:after{content:"";margin-left:auto;width:6px;height:6px;border-radius:50%;background:#36735b}
+.stats{border-top:1px solid var(--line);display:flex;gap:7px;padding:16px 0 4px;justify-content:space-between}
+.stats strong{display:block;font:500 clamp(18px,2vw,25px)/1.2 var(--mono);margin-bottom:5px;color:#274e42}
+.stats small{display:block;color:var(--muted);font-size:12px}
+.notes{font-size:13px;line-height:1.85;color:var(--muted);padding:14px 0 3px}
+footer{justify-content:space-between;border-top:1px solid var(--line);padding:14px 0 25px;flex-wrap:wrap}
+footer a{font-size:13px}
+@media(max-width:995px){body{--h:min(72svh,75vw,740px)}main{grid-template-columns:calc(var(--h)*.5625) minmax(0,1fr)}aside{grid-column:1/-1}.side{height:auto;display:block}#jumps{grid-template-columns:repeat(3,minmax(0,1fr))}.stats,.notes{display:none}.jump{height:38px}}
+@media(max-width:665px){body{--h:auto}main{width:92vw;display:flex;flex-direction:column;gap:18px;padding:15px 0}header,footer{width:92vw}header{padding:13px 0}.links{font-size:12px;gap:11px}.brand small,.links a:first-child{display:none}.links a:last-child{padding:6px 10px}#viewer{width:min(92vw,40svh);min-width:262px;align-self:center}#plan{order:3}.bar{margin-bottom:8px}.picker button{font-size:11px;padding:4px 7px}.under{margin-top:6px}.under .row{gap:4px}#jumps{grid-template-columns:1fr 1fr}.jump{padding:6px 8px;gap:9px;font-size:13px}.jump span{font-size:11px}#map{height:min(130vw,70svh)}footer{gap:10px}.legend{margin-top:3px}}
+#versions{font-family:inherit;font-size:13px;color:var(--jade);padding:6px 8px;border-radius:6px;background:#fff;border:1px solid var(--line);max-width:65%}
+#versions:focus-visible{outline:2px solid #cc713d;outline-offset:2px}
+@media(max-width:440px){#versions{font-size:12px}.versionsTitle{font-size:15px}}
+</style>
+<header>
+<div class="brand">
+<svg viewBox="0 0 38 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M2 11 19 2l17 9v18L19 38 2 29ZM2 11l17 9 17-9M19 20v18M2 20l17 9 17-9M10 15v9m18-8v8M10 7l17 9m-8 13 9-5"/></svg>
+A 宅 <small>一层与后院</small></div>
+<div class="links"><a href="../../catalog/models.html">模型库 ↗</a><a href="一层连续漫游.blend" download>Blender 工程 ↓</a><a id="download" href="一层-RoomTour.mp4" download>保存视频 ↓</a></div>
+</header>
+<main>
+<section id="viewer">
+<div class="bar"><h1 class="versionsTitle">一层漫游</h1><select id="versions" aria-label="选择视频版本">
+<option value="film" selected>写实 · 配乐与标注</option>
+<option value="natural">写实 · 无字幕环境声</option>
+<option value="new">灰模 · 60 帧预演</option>
+<option value="old">灰模 · 30 帧初版</option>
+</select></div>
+<div class="movie"><video id="film" playsinline controls preload="auto" poster="关键画面/0042-玄关.jpg" src="一层-RoomTour.mp4" aria-label="从玄关到后院，连续步行 36 秒"></video></div>
+<div class="under"><div class="row">
+<button id="prev" title="上一帧" aria-label="上一帧"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 3v14M16 4 7 10l9 6Z"/></svg></button>
+<output id="stamp">00:00.00</output>
+<button id="next" title="下一帧" aria-label="下一帧"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M16 3v14M4 4l9 6-9 6Z"/></svg></button>
+</div>
+<div class="picker"><button data-speed="0.5" aria-pressed="false">0.5×</button><button data-speed="1" aria-pressed="true">1×</button></div></div>
+</section>
+<section id="plan">
+<div class="bar"><h2>步行路线</h2><span class="muted">按新版场景坐标绘制</span></div>
+<div id="map">
+<svg viewBox="-256 -394 534 728" xmlns="http://www.w3.org/2000/svg" aria-label="一层空间示意图，镜头位置与视频同步">
+<defs>
+<pattern id="wood" width=".18" height=".18" patternUnits="userSpaceOnUse"><rect width=".18" height=".18" fill="#e2d6c1"/><path d="M0 0H.18" stroke="#cab89d" stroke-width=".015"/></pattern>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".68" fill="#cfd5cd"/></pattern>
+<radialGradient id="look" cx="0" cy="0" r="2.85" gradientUnits="userSpaceOnUse"><stop stop-color="#dc6c35" stop-opacity=".57"/><stop offset="1" stop-color="#e78343" stop-opacity=".04"/></radialGradient>
+</defs>
+<rect x="-256" y="-394" width="534" height="728" fill="url(#grid)"/>
+<g transform="scale(41 -41)" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-3.55 4.35V8.95H3.53V4.35Z" fill="#f9f7ef" stroke="#9ea699" stroke-width=".085"/>
+<path d="M-3.54 4.35H3.52V8.91H1.02V5.35H-3.54Z" fill="url(#wood)"/>
+<path d="M-3.58 4.34H5.47V-2.54H1.58V-6.4H-1.37V-6.72H-5V-1.1H-3.58Z" stroke="#506054" stroke-width=".13" fill="#fffef9"/>
+<path d="M-4.97-4.02H-1.38V-1.31H-4.97Z" fill="#e4edeb"/>
+<g fill="#e7e4dc" stroke="#abaea4" stroke-width=".026" id="furniture"></g>
+<path d="M-5-4.21H-3.15M-1.38-6.7V-1.8M1.58-2.7V-1.87H5.4M3.1 4.32V3.11" stroke="#58665b" fill="none" stroke-width=".13"/>
+<path d="M-4.48-6.72H-3.28M.59 4.34H1.79" fill="none" stroke="#fffdf7" stroke-width=".19" stroke-linecap="butt"/>
+<path d="M-5-3.96V-1.32M-3.05 4.34H-.44M1.82 4.34H2.98" fill="none" stroke="#9fbbb8" stroke-width=".094" stroke-linecap="butt"/>
+<path d="M-4.46-6.7A1.16 1.16 0 0 0 -3.3-5.54" stroke="#bbc1bb" stroke-width=".027" stroke-dasharray=".06 .07" fill="none"/><path d="M-3.3-6.7V-5.54" stroke="#697b6b" stroke-width=".055"/>
+<path d="M1.39 8.94H2.52" stroke="#415146" stroke-width=".15"/>
+<g id="labels" class="maplabel" transform="scale(.02439 -.02439)"></g>
+<polyline id="route" stroke-width=".052" stroke="#728879" stroke-dasharray=".068 .108" fill="none"/>
+<polyline id="progress" fill="none" stroke="#265c49" stroke-width=".068" />
+<g id="cursor"><path d="M0 0L-1.40 2.45A2.82 2.82 0 0 0 1.40 2.45Z" fill="url(#look)"/><circle r=".177" fill="#d66c37" stroke="white" stroke-width=".053"/><path d="M-.063 .258L0 .35 .063 .258Z" fill="#c95f28" stroke="#c95f28" stroke-width=".04"/></g>
+</g>
+</svg></div>
+<div class="legend"><span><i></i>已走过</span><span><i></i>后续路线</span><span><i></i>位置与朝向</span></div>
+</section>
+<aside>
+<div class="bar"><h2>沿途空间</h2><span class="muted">点击跳转</span></div>
+<div class="side">
+<nav id="jumps" aria-label="按空间定位"></nav>
+<div>
+<div class="stats"><div><strong>19.4</strong><small>路线长度 / 米</small></div><div><strong id="speed">0.00</strong><small>当前速度 / 米每秒</small></div></div>
+<p class="notes">全程使用一台相机。切换版本会保留播放位置，可暂停逐帧查看转身和过门处。可对照写实成片和灰模预演，或切换到只保留环境声的版本。</p>
+</div></div>
+</aside>
+</main>
+<footer>
+<span>一镜到底　·　36 秒　·　固定焦距 17.9 mm　·　尺寸依据实拍估算</span>
+<div class="row"><a href="餐桌-新路线写实测试.mp4">餐桌写实小样 ↗</a><a href="花束-同机位去闪对照.mp4">花束去闪对照 ↗</a><a href="成片检查.json">成片检查 ↗</a></div>
+</footer>
+<script src="route.js"></script>
+<script src="viewer.js"></script>
+</html>

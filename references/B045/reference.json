@@ -1,0 +1,84 @@
+{
+  "id": "B045",
+  "room": "地下楼梯",
+  "name": "梯墙竖向灯槽",
+  "category": "灯具",
+  "quantity": "2 道",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "一道在琴旁白色饰柱后，另一道在接近幕墙的凹角。前者上下对齐，中间受平台遮挡。",
+  "material": "暖黄间接光，白色遮光收边",
+  "scale": "按平台、梯底和高墙边缘断点分段核对",
+  "method": "墙角留槽，线形光源配遮光板",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 33,
+      "box": [
+        579,
+        188,
+        951,
+        603
+      ],
+      "crop": "references/B045/00m33s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp",
+      "sha256": "656fc9740356328e784deb65de59082091eaca47e78a325b1e5a4438e8aaafa2",
+      "pixels": [
+        403,
+        798
+      ]
+    },
+    {
+      "t": 55,
+      "box": [
+        140,
+        31,
+        834,
+        239
+      ],
+      "crop": "references/B045/00m55s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m55s.webp",
+      "sha256": "91a5fbc89e71b46e810991ddb54d41887acd24d017a73c1eb0fb0aa2846b97fd",
+      "pixels": [
+        750,
+        400
+      ]
+    },
+    {
+      "t": 52,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg"
+    },
+    {
+      "t": 53,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m53s.webp"
+    },
+    {
+      "t": 54,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp"
+    },
+    {
+      "t": 56,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m56s.webp"
+    },
+    {
+      "t": 57,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m57s.webp"
+    },
+    {
+      "t": 58,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m58s.webp"
+    },
+    {
+      "t": 59,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m59s.webp"
+    },
+    {
+      "t": 60,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m00s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "记录梯墙两道竖向暖光，分别校准在平台上下的可见长度。"
+}

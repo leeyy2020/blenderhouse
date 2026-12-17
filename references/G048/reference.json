@@ -1,0 +1,88 @@
+{
+  "id": "G048",
+  "room": "餐厨",
+  "name": "一层浅灰大砖地面",
+  "category": "建筑",
+  "quantity": "1 片连续铺地",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "入口、健身区和餐厨连续铺装，通往院门处反光增强，阅读角切换至玻璃面",
+  "material": "浅灰偏暖哑光大砖，细同色勾缝",
+  "scale": "透视校正后比对砖缝、推拉门净宽和楼梯首级",
+  "method": "统一平铺网格加低对比接缝与反射变化",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 12,
+      "box": [
+        274,
+        813,
+        986,
+        998
+      ],
+      "crop": "references/G048/00m12s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m12s-餐桌、院门与楼梯.jpg",
+      "sha256": "ddeef240d93d51137a545bf486039397a4251fbd02d9fc12c7707590c0a59d7b",
+      "pixels": [
+        770,
+        357
+      ]
+    },
+    {
+      "t": 13,
+      "box": [
+        161,
+        812,
+        868,
+        998
+      ],
+      "crop": "references/G048/00m13s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m13s.webp",
+      "sha256": "0e957caa004af704ab143936d5ede1eee5d846925d5ff03a23488455c6ee3e5d",
+      "pixels": [
+        765,
+        358
+      ]
+    },
+    {
+      "t": 3,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m03s.webp"
+    },
+    {
+      "t": 4,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m04s-健身区与镜墙.jpg"
+    },
+    {
+      "t": 9,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m09s.webp"
+    },
+    {
+      "t": 10,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp"
+    },
+    {
+      "t": 11,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m11s.webp"
+    },
+    {
+      "t": 14,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m14s.webp"
+    },
+    {
+      "t": 128,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp"
+    },
+    {
+      "t": 138,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp"
+    },
+    {
+      "t": 144,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m24s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "地砖缝用于统一比例及阅读角玻璃分界"
+}

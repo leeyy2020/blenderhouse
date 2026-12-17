@@ -1,0 +1,58 @@
+{
+  "id": "G056",
+  "room": "阅读角",
+  "name": "圆形印花地毯",
+  "category": "软装",
+  "quantity": "1 张",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "豆袋椅下方，覆盖一部分玻璃分格，右边缘受边几遮挡",
+  "material": "米白色短绒，灰褐抽象纹样",
+  "scale": "以地面十字分格与豆袋宽度核对",
+  "method": "薄圆片加绒毛与纹理",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已随主件制作",
+  "refs": [
+    {
+      "t": 140,
+      "box": [
+        581,
+        609,
+        802,
+        664
+      ],
+      "crop": "references/G056/02m20s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m20s.webp",
+      "sha256": "59271d885289ea3ac47bee2060a22b9f6b8154b13d353f4a3497550315e8434f",
+      "pixels": [
+        240,
+        106
+      ]
+    },
+    {
+      "t": 139,
+      "box": [
+        731,
+        607,
+        943,
+        665
+      ],
+      "crop": "references/G056/02m19s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m19s.webp",
+      "sha256": "d9ab1fc3e774628e755433a2e9b8ac2eae2925658e0695bfc03bb1bac9153d46",
+      "pixels": [
+        230,
+        112
+      ]
+    },
+    {
+      "t": 138,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp"
+    }
+  ],
+  "parent": "G055",
+  "role": "随件",
+  "brief": "在豆袋椅下铺浅色印花圆毯，露出玻璃分格",
+  "model": "assets/阅读角/G055/asset.json"
+}

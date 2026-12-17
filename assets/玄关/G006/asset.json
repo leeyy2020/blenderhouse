@@ -1,0 +1,31 @@
+{
+  "id": "G006",
+  "name": "烟紫玻璃瓶与白花",
+  "room": "玄关",
+  "parts": {},
+  "objects": 12,
+  "vertices": 13667,
+  "size": [
+    0.27613,
+    0.15826,
+    0.34706
+  ],
+  "minimum": [
+    -0.1395,
+    -0.10319,
+    0.0
+  ],
+  "maximum": [
+    0.13662,
+    0.05507,
+    0.34706
+  ],
+  "azimuth": 29,
+  "elevation": 16,
+  "folder": "assets/玄关/G006",
+  "model": "G006.glb",
+  "source": "G006.blend",
+  "notes": "烟紫细颈玻璃瓶，浅色杯状花瓣错落舒展",
+  "ref": "references/G006/generated/G006-01.png",
+  "quantity": "1 套"
+}

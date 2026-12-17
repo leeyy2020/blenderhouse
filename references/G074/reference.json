@@ -1,0 +1,134 @@
+{
+  "id": "G074",
+  "room": "后院",
+  "name": "院门方花池与球冠树",
+  "category": "植物",
+  "quantity": "1 组",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "院门左侧，方砌池中一株分枝造型树，枝端多个球形树冠，室内开门方向清晰可见",
+  "material": "白色池壁，褐色分枝，黄绿色细叶",
+  "scale": "按门柱、木平台与花池顶宽核对树高",
+  "method": "砌池分件，曲线主枝与球冠叶片实例",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 17,
+      "box": [
+        130,
+        429,
+        344,
+        661
+      ],
+      "crop": "references/G074/00m17s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m17s.webp",
+      "sha256": "4450a8bcc37ebd3b7790042bb3a9e03e3d7805555c8001ce2569e06936e26ae4",
+      "pixels": [
+        232,
+        447
+      ]
+    },
+    {
+      "t": 80,
+      "box": [
+        571,
+        78,
+        846,
+        393
+      ],
+      "crop": "references/G074/01m20s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m20s.webp",
+      "sha256": "04cd6ce89dd06c0f803e0eae568eda3ce7a22d6a8ebfc8f59314c0dbd08e8ee4",
+      "pixels": [
+        298,
+        606
+      ]
+    },
+    {
+      "t": 14,
+      "box": [
+        394,
+        474,
+        558,
+        651
+      ],
+      "crop": "references/G074/00m14s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m14s.webp",
+      "sha256": "a7010a041af02d8b24fda1b979affada0d7c911f5fc653429fa253b1572335a1",
+      "pixels": [
+        178,
+        340
+      ]
+    },
+    {
+      "t": 13,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m13s.webp"
+    },
+    {
+      "t": 15,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m15s.webp"
+    },
+    {
+      "t": 16,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m16s-院门与铺地分界.jpg"
+    },
+    {
+      "t": 18,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m18s.webp"
+    },
+    {
+      "t": 20,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m20s.webp"
+    },
+    {
+      "t": 21,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m21s-遮阳伞下的座位.jpg"
+    },
+    {
+      "t": 81,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m21s.webp"
+    },
+    {
+      "t": 82,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m22s.webp"
+    },
+    {
+      "t": 129,
+      "file": "villa-concept/方案A/原片参考/关键视图/02m09s-窗与玻璃门并排.jpg"
+    },
+    {
+      "t": 141,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m21s.webp"
+    },
+    {
+      "t": 142,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m22s.webp"
+    },
+    {
+      "t": 143,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m23s.webp"
+    },
+    {
+      "t": 144,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m24s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "方花池衬多层球冠，分枝沿墙面展开",
+  "generated": {
+    "file": "references/G074/generated/G074-01.png",
+    "note": "方池与一株球冠树成组，主枝和树冠分层参考院内视角及餐厅回看。被墙挡住的池体背面、土面、株距与枝叶密度为推定。",
+    "pixels": [
+      1024,
+      1536
+    ],
+    "inputs": [
+      "references/G074/00m17s.png",
+      "references/G074/01m20s.png",
+      "references/G074/00m14s.png"
+    ]
+  },
+  "model": "assets/后院/G074/asset.json"
+}

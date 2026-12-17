@@ -1,0 +1,16 @@
+{
+  "id": "B033",
+  "paths": [
+    "references/B033/00m52s.png",
+    "references/B033/00m55s.png"
+  ],
+  "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Isolate the small black piano stool only, the four-legged bench IN FRONT of the keyboard in both reference photos. Image 1 defines its front oblique view, proportions and height. Image 2 shows its seam and front apron. One minimalist single-seat rectangular black piano bench. A flat thin padded black leatherette cushion with gently softened top edges, smooth low sheen, no tufting. A short flat black timber apron immediately below it with a tiny centered metallic pull. Four straight slender square-section vertical black timber legs at the corners, with a large open space underneath and feet terminating evenly. Seat width is around 1.25 times total stool height and depth a little over half the seat width. View slightly above the bench, front three-quarters, all four legs readable. Exclude piano, pedal board, cables, greenery, adjustment wheels, stretchers, lettering, logo and accessories.",
+  "file": "references/B033/generated/B033-01.png",
+  "note": "按两机位还原长方软座、前横板和直方腿。被琴身暗部遮住的后腿形状及坐垫厚度为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "82f7965da7a14058dc3909323d05e34aa9a77378be0d9c86f1cf7d02541d51f7",
+  "inputSHA256": [
+    "b25175afd51d3270e2a305d69a150562e82328c08fd5a86acd144790de7cfb74",
+    "2cf1d333dd94b5090cb3dd42bfb13c21ba6b46c9b4f4ac452bc53c6655be91de"
+  ]
+}

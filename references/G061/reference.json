@@ -1,0 +1,69 @@
+{
+  "id": "G061",
+  "room": "阅读角",
+  "name": "边几向日葵与花瓶",
+  "category": "装饰",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "黑色束腰边几上黄花插在浅色鼓腹瓶内，仰看采光井同侧能见花冠",
+  "material": "米白陶瓶、黄色花冠与弯曲绿茎",
+  "scale": "按瓶高与边几直径校正花冠宽度",
+  "method": "陶瓶旋转成形，花盘花瓣实例化",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 140,
+      "box": [
+        787,
+        511,
+        912,
+        607
+      ],
+      "crop": "references/G061/02m20s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m20s.webp",
+      "sha256": "59271d885289ea3ac47bee2060a22b9f6b8154b13d353f4a3497550315e8434f",
+      "pixels": [
+        136,
+        185
+      ]
+    },
+    {
+      "t": 38,
+      "box": [
+        169,
+        299,
+        265,
+        353
+      ],
+      "crop": "references/G061/00m38s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m38s-仰看室内采光井.jpg",
+      "sha256": "786d44d10b75838a804ad9be81277f2e59c19cb3ec80c7348f52e1670d988951",
+      "pixels": [
+        105,
+        104
+      ]
+    },
+    {
+      "t": 139,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m19s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "浅色鼓腹陶瓶配向日葵，仰视可见花冠",
+  "generated": {
+    "file": "references/G061/generated/G061-01.png",
+    "note": "对照第 140 秒正面和第 38 秒仰视补出米白陶瓶的鼓形腰部及黄色花头。花头数量、背面绿叶和瓶底直径为推定。",
+    "pixels": [
+      1077,
+      1460
+    ],
+    "inputs": [
+      "references/G061/02m20s.png",
+      "references/G061/00m38s.png"
+    ]
+  },
+  "model": "assets/阅读角/G061/asset.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "G095",
+  "room": "餐厨",
+  "name": "餐桌侧透光竖帘",
+  "category": "软装",
+  "quantity": "1 组可见",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "竖向白帘在桌花背后，窗框与轨道全长未入镜。与窗下水槽上方横百叶分开记录",
+  "material": "暖白透光帘片，明暗交叠",
+  "scale": "比照餐岛侧板高度和可见叶片间距",
+  "method": "竖向薄板阵列，控制旋转和透光",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 69,
+      "box": [
+        59,
+        0,
+        991,
+        340
+      ],
+      "crop": "references/G095/01m09s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m09s.webp",
+      "sha256": "7a3615836e267cbb0033c4d6972860d8a5cbe1c4f46390ad67136bf2b6a78ae1",
+      "pixels": [
+        1008,
+        653
+      ]
+    },
+    {
+      "t": 70,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m10s.webp"
+    },
+    {
+      "t": 71,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m11s.webp"
+    },
+    {
+      "t": 72,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m12s.webp"
+    },
+    {
+      "t": 73,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m13s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "桌侧竖帘用于保留背景明暗，轨道边界待核"
+}

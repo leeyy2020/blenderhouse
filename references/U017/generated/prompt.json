@@ -1,0 +1,18 @@
+{
+  "id": "U017",
+  "paths": [
+    "references/U017/01m52s.png",
+    "references/U017/01m29s.png",
+    "references/U017/01m28s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Reconstruct just one freestanding tilting full-length dressing mirror on casters. Image 1 is authoritative for the complete arched silhouette, side supports, pivots and wheel base, images 2 and 3 confirm frame and curvature. Front three-quarter view with the reflective face almost straight-on and a subtle rearward tilt. Tall narrow mirror panel whose height is approximately 3 times its width. Perfect semicircle rounded top, straight sides, square lower corners with a thin satin silver rim. Elegant polished chrome round uprights on either side run from the pedestal to just halfway up the mirror at small pivot bolts. A thin chrome crossbar below the mirror connects two parallel short tubular feet running front-to-back. Four very small dark casters, two per foot. Strong coherent chrome highlights. The mirror surface itself must be opaque clean neutral silvery gray glass with a restrained soft studio reflection taking the place of the reflected room. Empty reflective surface. No reflection of a person, furniture, doors, thermostat, switches or bedside table. No surroundings, ottoman, additional stands or text. All wheels and the arched top in frame.",
+  "file": "references/U017/generated/U017-01.png",
+  "note": "依据拱顶镜轮廓、两侧支杆和底座复原单体，保留极薄银框。右脚及脚轮间距按对称推定，镜面去除原房间倒影。",
+  "method": "内置 ImageGen",
+  "sha256": "b6015f95fdab1310eb7812ba715e11ea96a8f5ca757f5af6aa1e9d1601770f7a",
+  "inputSHA256": [
+    "97a15adeacdfaf7ee6dc9f07b7dd86ddb23f89fdfe27f5471ffcde68e6d75b93",
+    "6ccbf4859c2b7202f790c6f15da23a6a89512f8dfd77b0494ff82ffa13993617",
+    "fdc372a9cd5741470164bd0ebec45febbc87a7e0b0ddd4b159527efbfe392786"
+  ]
+}

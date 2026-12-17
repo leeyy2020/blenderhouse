@@ -1,0 +1,85 @@
+{
+  "id": "U018",
+  "room": "衣帽间",
+  "name": "奶白色方形软凳",
+  "category": "家具",
+  "quantity": "1 张",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "位于镜前，低矮圆角方体，坐面有浅拉扣，底边可见深色窄脚。镜中倒影不重复计数",
+  "material": "奶油色绒面、暗色底座",
+  "scale": "用地板拼缝和穿衣镜底座对比宽度",
+  "method": "细分曲面压出凹点，沿分缝做滚边",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 89,
+      "box": [
+        195,
+        617,
+        880,
+        1000
+      ],
+      "crop": "references/U018/01m29s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m29s-衣帽间旁的玻璃门.jpg",
+      "sha256": "60fcf57238b04ef2e02bac71c7b40780ad2299ba0a81b89c01cff1f2d1e82def",
+      "pixels": [
+        741,
+        736
+      ]
+    },
+    {
+      "t": 113,
+      "box": [
+        181,
+        705,
+        939,
+        874
+      ],
+      "crop": "references/U018/01m53s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m53s.webp",
+      "sha256": "d6f0f4178331d6504c7e8867c63ac8490f90d58f0d8fa61aec06bbc4c16c052b",
+      "pixels": [
+        820,
+        326
+      ]
+    },
+    {
+      "t": 88,
+      "box": [
+        610,
+        624,
+        1000,
+        940
+      ],
+      "crop": "references/U018/01m28s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m28s.webp",
+      "sha256": "a0271ced9ac07fbcfda436a320fe895f69f5f08d7aa1708d776ac1b43a159db9",
+      "pixels": [
+        422,
+        607
+      ]
+    },
+    {
+      "t": 90,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m30s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "保留低矮方体、圆角绒面与浅拉扣，结合侧视图核对底边。",
+  "generated": {
+    "file": "references/U018/generated/U018-01.png",
+    "note": "依照软凳的低矮方体和细暗底边补全下沿。坐面的浅收口和分缝可见，拉扣数量与底座后侧结构待核。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/U018/01m29s.png",
+      "references/U018/01m53s.png",
+      "references/U018/01m28s.png"
+    ]
+  }
+}

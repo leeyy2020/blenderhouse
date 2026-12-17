@@ -1,0 +1,80 @@
+{
+  "id": "U041",
+  "room": "主卫",
+  "name": "无框固定淋浴玻璃",
+  "category": "建筑",
+  "quantity": "1 片",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "隔开梳洗座与淋浴区，从地到顶，前缘呈青绿色，玻璃外侧保留开放通道",
+  "material": "高透玻璃、青绿色断面",
+  "scale": "沿天花、地面槽线及砖缝确定长度，上下端对齐吊顶和地面",
+  "method": "实体玻璃倒角，设折射和微弱体吸收",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 98,
+      "box": [
+        146,
+        72,
+        556,
+        886
+      ],
+      "crop": "references/U041/01m38s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m38s.webp",
+      "sha256": "62845b639f932bb1f7976615fd848a254d9b016b9d597d5448463cb479a37c3c",
+      "pixels": [
+        444,
+        1564
+      ]
+    },
+    {
+      "t": 95,
+      "box": [
+        540,
+        90,
+        875,
+        907
+      ],
+      "crop": "references/U041/01m35s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m35s.webp",
+      "sha256": "cd610bc963736e2e15f12c54257aea39080ce43bc2c3aa9de67fb932cdb9a170",
+      "pixels": [
+        362,
+        1570
+      ]
+    },
+    {
+      "t": 92,
+      "box": [
+        540,
+        181,
+        674,
+        739
+      ],
+      "crop": "references/U041/01m32s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m32s.webp",
+      "sha256": "fe7c4ed0ce11809cbf426b4b59f3038a2936f81240e7687ea0939446eed9016e",
+      "pixels": [
+        145,
+        1072
+      ]
+    },
+    {
+      "t": 97,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m37s-淋浴区与浴缸.jpg"
+    },
+    {
+      "t": 96,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m36s.webp"
+    },
+    {
+      "t": 93,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m33s-从门口看浴室.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "无框固定玻璃划分梳洗座与淋浴区，核对青绿色断面和通道净宽。"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "G040",
+  "room": "餐厨",
+  "name": "内嵌咖啡柜与灯带",
+  "category": "家具",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "健身区通道旁的壁龛，平板下柜与台面齐墙，悬挑层板上下各一道暖光",
+  "material": "浅灰米色哑光面板、暖白灯带",
+  "scale": "对照相邻门洞、咖啡机及壁龛进深",
+  "method": "Blender 柜体分板，层板嵌线性灯",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 135,
+      "box": [
+        539,
+        347,
+        813,
+        620
+      ],
+      "crop": "references/G040/02m15s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m15s.webp",
+      "sha256": "dbd1ccb9fa26f0a98f7ef4eaddf91cb8cddf793ba2026f83be55c6493df7fbac",
+      "pixels": [
+        297,
+        525
+      ]
+    },
+    {
+      "t": 137,
+      "box": [
+        186,
+        350,
+        462,
+        616
+      ],
+      "crop": "references/G040/02m17s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/02m17s-沿餐桌向内看.jpg",
+      "sha256": "a5b42a52d6a0e3448b4edbb69ce2c06cfa61819618736b31e76310ab4edc6d5a",
+      "pixels": [
+        299,
+        511
+      ]
+    },
+    {
+      "t": 6,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m06s.webp"
+    },
+    {
+      "t": 7,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m07s.webp"
+    },
+    {
+      "t": 136,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m16s.webp"
+    },
+    {
+      "t": 138,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "齐墙下柜、悬挑层板与上下两道暖光",
+  "generated": {
+    "file": "references/G040/generated/G040-01.png",
+    "note": "依壁龛层板和上下两道灯光推定完整柜体。下柜扇数、退脚及柜深待核，台面小电器不随柜补入。",
+    "pixels": [
+      1068,
+      1473
+    ],
+    "inputs": [
+      "references/G040/02m15s.png",
+      "references/G040/02m17s.png"
+    ]
+  },
+  "model": "assets/餐厨/G040/asset.json"
+}

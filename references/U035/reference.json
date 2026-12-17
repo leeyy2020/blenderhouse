@@ -1,0 +1,85 @@
+{
+  "id": "U035",
+  "room": "主卫",
+  "name": "双层带轮浴室推车",
+  "category": "家具",
+  "quantity": "1 辆",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "靠浴缸左端，弧形围栏连接两层透明托盘，底部小脚轮，顶层放花瓶",
+  "material": "银色细管架、透明条纹托盘",
+  "scale": "对照缸沿与推车上层高度，按柜侧空隙确定宽度",
+  "method": "曲线管架、托盘与轮组分件制作",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 95,
+      "box": [
+        89,
+        544,
+        286,
+        736
+      ],
+      "crop": "references/U035/01m35s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m35s.webp",
+      "sha256": "cd610bc963736e2e15f12c54257aea39080ce43bc2c3aa9de67fb932cdb9a170",
+      "pixels": [
+        213,
+        370
+      ]
+    },
+    {
+      "t": 93,
+      "box": [
+        445,
+        507,
+        569,
+        653
+      ],
+      "crop": "references/U035/01m33s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m33s-从门口看浴室.jpg",
+      "sha256": "d1bffb50e8c970bf4e5d6981e1d53ad273078b3836c7b2471bb481920df46f14",
+      "pixels": [
+        135,
+        281
+      ]
+    },
+    {
+      "t": 101,
+      "box": [
+        0,
+        618,
+        240,
+        998
+      ],
+      "crop": "references/U035/01m41s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m41s.webp",
+      "sha256": "0f2b442740eb27c5fed92ba708cd09102310a3e620c0ee9adc2d23bb4220c95c",
+      "pixels": [
+        260,
+        731
+      ]
+    },
+    {
+      "t": 92,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m32s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "还原细管框架、两层透明托盘、弧形围栏与底部小轮。",
+  "generated": {
+    "file": "references/U035/generated/U035-01.png",
+    "note": "按完整侧影及近景补全双层压纹透明托盘、银色管架和小滚轮。远侧轮组和推把连接方式依据对称性推定，顶层花瓶另列。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/U035/01m35s.png",
+      "references/U035/01m33s.png",
+      "references/U035/01m41s.png"
+    ]
+  }
+}

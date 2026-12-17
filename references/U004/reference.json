@@ -1,0 +1,68 @@
+{
+  "id": "U004",
+  "room": "主卧",
+  "name": "深色床头柜",
+  "category": "家具",
+  "quantity": "2 个",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "靠门侧的柜体悬空，窗侧台面放白色花器，床与门框遮住柜体下部",
+  "material": "炭灰色薄台面、深色平板抽屉",
+  "scale": "用墙面插座和床垫高度比较，两侧柜宽分开复核",
+  "method": "Blender 参数化柜体，抽屉单独建模",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 91,
+      "box": [
+        869,
+        492,
+        994,
+        588
+      ],
+      "crop": "references/U004/01m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m31s.webp",
+      "sha256": "69a586c5dc988ef2655baa1623f4bee932be1592666a250ca90961f2c6740304",
+      "pixels": [
+        136,
+        185
+      ]
+    },
+    {
+      "t": 115,
+      "box": [
+        355,
+        461,
+        550,
+        506
+      ],
+      "crop": "references/U004/01m55s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m55s.webp",
+      "sha256": "3b81c908d3a86e0687373ef1c8240e51f72f9a40da4ed2aaaad5df242a995649",
+      "pixels": [
+        211,
+        87
+      ]
+    },
+    {
+      "t": 118,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m58s-主卧床区.jpg"
+    }
+  ],
+  "role": "主件",
+  "brief": "复原深色薄台面与悬空柜体，窗侧下缘被床遮挡，两侧柜宽分别核对。",
+  "generated": {
+    "file": "references/U004/generated/U004-01.png",
+    "note": "据床两侧柜体露出的台面与悬空下沿还原单只床头柜。柜深、抽屉数量和背部安装方式待核。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/U004/01m31s.png",
+      "references/U004/01m55s.png"
+    ]
+  }
+}

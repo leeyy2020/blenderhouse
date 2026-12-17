@@ -1,0 +1,33 @@
+{
+  "id": "G065",
+  "name": "帆布折叠休闲椅",
+  "room": "后院",
+  "parts": {
+    "G066": 1
+  },
+  "objects": 22,
+  "vertices": 44650,
+  "size": [
+    0.652,
+    0.77964,
+    0.85303
+  ],
+  "minimum": [
+    -0.326,
+    -0.31731,
+    0.0
+  ],
+  "maximum": [
+    0.326,
+    0.46233,
+    0.85303
+  ],
+  "azimuth": -30,
+  "elevation": 20,
+  "folder": "assets/后院/G065",
+  "model": "G065.glb",
+  "source": "G065.blend",
+  "notes": "弯管折架、张紧帆布、木扶手，靠墙第三把部分遮挡",
+  "ref": "references/G065/generated/G065-01.png",
+  "quantity": "3 把"
+}

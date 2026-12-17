@@ -1,0 +1,88 @@
+{
+  "id": "G033",
+  "room": "餐厨",
+  "name": "窗下操作台与方形水槽",
+  "category": "厨卫",
+  "quantity": "1 套",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "黑框窗下另有白台和大矩形深槽，正面柜门带横向长拉手。第 128 秒能同时看到岛台白龙头与窗下金属龙头",
+  "material": "不锈钢槽，白色台面、浅灰纹挡水板",
+  "scale": "利用窗框、长拉手和龙头底座对照槽体开口",
+  "method": "台面独立开孔，拉伸内胆，倒圆角",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 74,
+      "box": [
+        97,
+        648,
+        966,
+        916
+      ],
+      "crop": "references/G033/01m14s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m14s.webp",
+      "sha256": "2b2cf945b51a9b39ee9444325124a73127e132ba906a8d5b85770a3304aa4833",
+      "pixels": [
+        940,
+        515
+      ]
+    },
+    {
+      "t": 119,
+      "box": [
+        290,
+        695,
+        1000,
+        912
+      ],
+      "crop": "references/G033/01m59s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m59s.webp",
+      "sha256": "fe380db0086921717a7e93c32f6325b01cdf1591cad2d6ac2ac6ce008fa14902",
+      "pixels": [
+        767,
+        418
+      ]
+    },
+    {
+      "t": 128,
+      "box": [
+        0,
+        485,
+        302,
+        594
+      ],
+      "crop": "references/G033/02m08s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp",
+      "sha256": "e9afc623734fe558e3318d781f20f0cfba601a3b143ac67ed24008e399bb90cd",
+      "pixels": [
+        327,
+        210
+      ]
+    },
+    {
+      "t": 75,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m15s.webp"
+    },
+    {
+      "t": 76,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m16s.webp"
+    },
+    {
+      "t": 120,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m00s.webp"
+    },
+    {
+      "t": 121,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m01s.webp"
+    },
+    {
+      "t": 122,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m02s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "窗下水槽与岛台圆盆分处两地"
+}

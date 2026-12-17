@@ -1,0 +1,31 @@
+{
+  "id": "G020",
+  "name": "弧背软包餐椅",
+  "room": "餐厨",
+  "parts": {},
+  "objects": 13,
+  "vertices": 91557,
+  "size": [
+    0.52442,
+    0.57637,
+    0.78712
+  ],
+  "minimum": [
+    -0.25861,
+    -0.30137,
+    0.0
+  ],
+  "maximum": [
+    0.26581,
+    0.275,
+    0.78712
+  ],
+  "azimuth": -32,
+  "elevation": 19,
+  "folder": "assets/餐厨/G020",
+  "model": "G020.glb",
+  "source": "G020.blend",
+  "notes": "弧背与座垫间留缝，金属细腿沿椅背外侧上伸",
+  "ref": "references/G020/generated/G020-01.png",
+  "quantity": "4 把"
+}

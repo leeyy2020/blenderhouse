@@ -1,0 +1,120 @@
+{
+  "id": "B043",
+  "room": "地下楼梯",
+  "name": "楼梯与平台玻璃护栏",
+  "category": "建筑",
+  "quantity": "1 组",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "沿梯段斜向上升，至平台随圆角转弯，无明显粗扶手，可见竖向拼缝和底部嵌槽。",
+  "material": "清玻璃，侧边淡青，白色压槽",
+  "scale": "以踏面至上口垂距和平台圆弧校分段",
+  "method": "实体玻璃按梯段分片，弧段沿平台放样",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 30,
+      "box": [
+        495,
+        498,
+        1000,
+        773
+      ],
+      "crop": "references/B043/00m30s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m30s-向下看的楼梯.jpg",
+      "sha256": "67a75ec8b7315a26ec0aca5f5ec72a36e19548378425b5d0bd26181abab80327",
+      "pixels": [
+        546,
+        529
+      ]
+    },
+    {
+      "t": 55,
+      "box": [
+        237,
+        135,
+        853,
+        475
+      ],
+      "crop": "references/B043/00m55s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m55s.webp",
+      "sha256": "91a5fbc89e71b46e810991ddb54d41887acd24d017a73c1eb0fb0aa2846b97fd",
+      "pixels": [
+        667,
+        653
+      ]
+    },
+    {
+      "t": 52,
+      "box": [
+        286,
+        248,
+        843,
+        478
+      ],
+      "crop": "references/B043/00m52s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+      "sha256": "991962f29c642d913350dc54ced18eea09f39efc55af2ad2cfcb67ea2509ab7f",
+      "pixels": [
+        603,
+        442
+      ]
+    },
+    {
+      "t": 32,
+      "box": [
+        744,
+        50,
+        1000,
+        523
+      ],
+      "crop": "references/B043/00m32s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m32s.webp",
+      "sha256": "bef5b80331f979cf62d61cb3d9dfe609e7efb68ee59d6614cb987fb00b143b70",
+      "pixels": [
+        277,
+        909
+      ]
+    },
+    {
+      "t": 29,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m29s.webp"
+    },
+    {
+      "t": 33,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp"
+    },
+    {
+      "t": 34,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg"
+    },
+    {
+      "t": 45,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m45s.webp"
+    },
+    {
+      "t": 46,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m46s.webp"
+    },
+    {
+      "t": 51,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m51s.webp"
+    },
+    {
+      "t": 53,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m53s.webp"
+    },
+    {
+      "t": 54,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp"
+    },
+    {
+      "t": 60,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m00s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "保留玻璃侧边和弧形护栏的拼缝，核对与平台的交界。"
+}

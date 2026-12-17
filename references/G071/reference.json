@@ -1,0 +1,106 @@
+{
+  "id": "G071",
+  "room": "后院",
+  "name": "院门旁细杆落地灯",
+  "category": "灯具",
+  "quantity": "1 盏",
+  "priority": "A",
+  "evidence": "多视角推定",
+  "notes": "紧贴院门左柱，浅色梯形罩、黑色方底，按造型推定为灯具",
+  "material": "暖木色竖条罩、深色细杆",
+  "scale": "对照院门高度和方形花池墙高",
+  "method": "梯形骨架与细条阵列",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 18,
+      "box": [
+        149,
+        573,
+        231,
+        680
+      ],
+      "crop": "references/G071/00m18s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m18s.webp",
+      "sha256": "b8c4175c99aa7e05ca7428f5ceccdf048d28484c384054906c79a426756f79e5",
+      "pixels": [
+        90,
+        206
+      ]
+    },
+    {
+      "t": 16,
+      "box": [
+        517,
+        568,
+        590,
+        663
+      ],
+      "crop": "references/G071/00m16s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m16s-院门与铺地分界.jpg",
+      "sha256": "47dc86055ab59bc23b7b2af5a08680f44d37f23addbc887fcc9bd69ef8db082c",
+      "pixels": [
+        80,
+        183
+      ]
+    },
+    {
+      "t": 14,
+      "box": [
+        531,
+        578,
+        601,
+        656
+      ],
+      "crop": "references/G071/00m14s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m14s.webp",
+      "sha256": "a7010a041af02d8b24fda1b979affada0d7c911f5fc653429fa253b1572335a1",
+      "pixels": [
+        77,
+        151
+      ]
+    },
+    {
+      "t": 15,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m15s.webp"
+    },
+    {
+      "t": 17,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m17s.webp"
+    },
+    {
+      "t": 19,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m19s-木平台与长花池.jpg"
+    },
+    {
+      "t": 20,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m20s.webp"
+    },
+    {
+      "t": 21,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m21s-遮阳伞下的座位.jpg"
+    },
+    {
+      "t": 22,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m22s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "浅色梯形竖条罩、细杆与黑色方底，功能待核",
+  "generated": {
+    "file": "references/G071/generated/G071-01.png",
+    "note": "依三张院门机位还原窄长梯形竖纹罩、纤细暗色支架及方底座。灯具用途、顶口、背面和罩材为推定，参考图按未点亮状态表现。",
+    "pixels": [
+      724,
+      2172
+    ],
+    "inputs": [
+      "references/G071/00m18s.png",
+      "references/G071/00m16s.png",
+      "references/G071/00m14s.png"
+    ]
+  },
+  "model": "assets/后院/G071/asset.json"
+}

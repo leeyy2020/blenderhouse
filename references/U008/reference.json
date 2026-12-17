@@ -1,0 +1,68 @@
+{
+  "id": "U008",
+  "room": "主卧",
+  "name": "窗边木杆落地灯",
+  "category": "灯具",
+  "quantity": "1 盏",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "窗洞左侧，浅木立杆微斜，灯罩向右挑出，后有垂线，底座被床遮挡",
+  "material": "浅木色杆、米白灯罩、黑线",
+  "scale": "按窗洞净高及与床垫的遮挡关系控制高度",
+  "method": "Blender 分建灯架、透光罩和线缆",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 115,
+      "box": [
+        622,
+        314,
+        758,
+        516
+      ],
+      "crop": "references/U008/01m55s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m55s.webp",
+      "sha256": "3b81c908d3a86e0687373ef1c8240e51f72f9a40da4ed2aaaad5df242a995649",
+      "pixels": [
+        148,
+        389
+      ]
+    },
+    {
+      "t": 118,
+      "box": [
+        620,
+        320,
+        756,
+        514
+      ],
+      "crop": "references/U008/01m58s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m58s-主卧床区.jpg",
+      "sha256": "c465a108c31ae04ec57654a4942762c9352910679d865efd23b79d44ba11cca8",
+      "pixels": [
+        148,
+        373
+      ]
+    },
+    {
+      "t": 117,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m57s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "保留微斜木杆、侧挑浅色灯罩和垂线，底座被床遮挡。",
+  "generated": {
+    "file": "references/U008/generated/U008-01.png",
+    "note": "还原微斜浅木立杆、向右伸出的米白灯罩和细线。原片床挡住下段，底座、灯罩截面及线缆末端属于推定。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/U008/01m55s.png",
+      "references/U008/01m58s.png"
+    ]
+  }
+}

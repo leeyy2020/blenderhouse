@@ -1,0 +1,16 @@
+{
+  "id": "G055",
+  "paths": [
+    "references/G055/02m20s.png",
+    "references/G055/00m02s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One single very low white soft fabric beanbag lounge chair. Reconstruct the seat shown behind the small black table in image 1. Image 2 is the most important detail reference for its side profile, soft depressed center and very thin dark contrast piping along the perimeter seams. Three-quarter front view slightly above seat height with front pointing toward the right, gently raised triangular back portion toward the left. It is one soft, flattened folded pillow-like wedge with broad, rounded rectangular footprint, lower bulging front edge, loosely gathered pinched upper corners, smooth continuous white matte canvas fabric flowing into the slumped sitting hollow and raised back. Natural relaxed folding and slight compression, approximately twice as wide as its height. Keep it simple and casual. No rigid frame, separate cushion, extra pillow, feet, base, rug, table, bookcase, vase or plants.",
+  "file": "references/G055/generated/G055-01.png",
+  "note": "根据玻璃地面两侧机位还原白色豆袋椅和细滚边。被黑色边几遮住的前角、背面及座面下陷程度为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "fbc244f32051d43d1374eb9fe7d8ed5b66224ce4b543478207d9dc9ec3f3a87a",
+  "inputSHA256": [
+    "b50388a42f8c9badf410da9a48227c12ae9f7f2e8a24de0213b8f2f1a5751ca8",
+    "247ad82da34383f3357a7410541c74214a429cc83afcbd60cfb1fe305b047244"
+  ]
+}

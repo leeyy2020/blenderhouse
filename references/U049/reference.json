@@ -1,0 +1,53 @@
+{
+  "id": "U049",
+  "room": "主卫",
+  "name": "台上圆镜与洗漱小件",
+  "category": "厨卫",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "白色支座圆镜位于台面，壁龛有白花和杯具。01:34 是叠化帧，忽略偏右重影，物件背部待核",
+  "material": "白色镜框、玻璃镜面、浅色小容器",
+  "scale": "按台面厚度及壁龛层高估算镜面直径",
+  "method": "圆镜分件，容器与花枝简化建模",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 94,
+      "box": [
+        101,
+        331,
+        311,
+        643
+      ],
+      "crop": "references/U049/01m34s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m34s.webp",
+      "sha256": "3b0f506cb564581fbf3e0b31d0d3b61b9993fef620ff048e91a2a8a3aca0d8cd",
+      "pixels": [
+        227,
+        600
+      ]
+    },
+    {
+      "t": 93,
+      "box": [
+        211,
+        341,
+        279,
+        513
+      ],
+      "crop": "references/U049/01m33s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m33s-从门口看浴室.jpg",
+      "sha256": "d1bffb50e8c970bf4e5d6981e1d53ad273078b3836c7b2471bb481920df46f14",
+      "pixels": [
+        75,
+        331
+      ]
+    }
+  ],
+  "parent": "U046",
+  "role": "随件",
+  "brief": "只保留台面上的白色支座圆镜，排除转场重影与零散洗漱用品。"
+}

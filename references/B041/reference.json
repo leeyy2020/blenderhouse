@@ -1,0 +1,112 @@
+{
+  "id": "B041",
+  "room": "地下楼梯",
+  "name": "白色石纹起步台",
+  "category": "建筑",
+  "quantity": "1 组",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "投影幕一侧由窄低阶接宽平台。平台向琴角伸出，承托台灯和影音箱，灰色梯段从上方起步。",
+  "material": "白色细灰脉石面，底缘细暗缝",
+  "scale": "对照投影设备台的转角及首级踏步，复核两段高差",
+  "method": "与幕墙低台共用石纹，参数控制凸出量与收口",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 48,
+      "box": [
+        68,
+        22,
+        1000,
+        284
+      ],
+      "crop": "references/B041/00m48s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m48s.webp",
+      "sha256": "4b0d38a9f8c52c4a62b112600f33ed565ac294f984847c83e124ec064fe7a690",
+      "pixels": [
+        1007,
+        504
+      ]
+    },
+    {
+      "t": 52,
+      "box": [
+        764,
+        575,
+        1000,
+        715
+      ],
+      "crop": "references/B041/00m52s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+      "sha256": "991962f29c642d913350dc54ced18eea09f39efc55af2ad2cfcb67ea2509ab7f",
+      "pixels": [
+        255,
+        269
+      ]
+    },
+    {
+      "t": 46,
+      "box": [
+        157,
+        551,
+        534,
+        646
+      ],
+      "crop": "references/B041/00m46s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m46s.webp",
+      "sha256": "31bfdda82013dce940aa43a725241d2a0689ed043663dc5488b87c4d97a8998e",
+      "pixels": [
+        408,
+        184
+      ]
+    },
+    {
+      "t": 30,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m30s-向下看的楼梯.jpg"
+    },
+    {
+      "t": 42,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m42s.webp"
+    },
+    {
+      "t": 43,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m43s.webp"
+    },
+    {
+      "t": 44,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m44s.webp"
+    },
+    {
+      "t": 45,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m45s.webp"
+    },
+    {
+      "t": 49,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m49s.webp"
+    },
+    {
+      "t": 50,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m50s.webp"
+    },
+    {
+      "t": 51,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m51s.webp"
+    },
+    {
+      "t": 61,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m01s.webp"
+    },
+    {
+      "t": 62,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m02s.webp"
+    },
+    {
+      "t": 63,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m03s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "白色大理石纹起步台承托蘑菇灯，核对与灰色梯段的高差。"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "G005",
+  "room": "玄关",
+  "name": "天鹅装饰画",
+  "category": "装饰",
+  "quantity": "1 幅",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "高柜旁从入口能见白天鹅，健身区反看同一面墙可见玻璃反光。黑框下方是控制面板",
+  "material": "深底白天鹅、红喙，细黑框、玻璃面",
+  "scale": "以控制面板组宽度和相邻黑门为参照",
+  "method": "薄框加玻璃，独立画芯材质",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 1,
+      "box": [
+        159,
+        265,
+        345,
+        392
+      ],
+      "crop": "references/G005/00m01s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m01s-入户第一眼.jpg",
+      "sha256": "847f2f95b30456b62341acf4c472d7e414a852d4845b8092109aafd7d8010c49",
+      "pixels": [
+        202,
+        245
+      ]
+    },
+    {
+      "t": 79,
+      "box": [
+        690,
+        261,
+        950,
+        538
+      ],
+      "crop": "references/G005/01m19s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m19s.webp",
+      "sha256": "6c13b1178af162e1481949b1e7c9b3ba91e645ef10ef92b4c2388999a0af9b65",
+      "pixels": [
+        281,
+        532
+      ]
+    },
+    {
+      "t": 0,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m00s.webp"
+    },
+    {
+      "t": 2,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m02s.webp"
+    },
+    {
+      "t": 77,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m17s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "深底白天鹅配窄黑框，画面有玻璃反光",
+  "generated": {
+    "file": "references/G005/generated/G005-01.png",
+    "note": "参照入户机位的天鹅朝向和健身区侧拍的黑框深度。去除玻璃倒影，羽毛、暗部及画面边缘为补绘。",
+    "pixels": [
+      1122,
+      1402
+    ],
+    "inputs": [
+      "references/G005/00m01s.png",
+      "references/G005/01m19s.png"
+    ]
+  },
+  "model": "assets/玄关/G005/asset.json"
+}

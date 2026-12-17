@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8f7f2">
+<title>走进视频，再拍一遍 — A 宅的 AI 三维创作手记</title>
+<link rel="stylesheet" href="showcase/style.css">
+</head>
+<body>
+<div class="shell">
+<header>
+<button class="logo" id="home" aria-label="回到开场">
+<svg viewBox="0 0 42 44" width="38" height="40" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M2 12 21 2l19 10v20L21 42 2 32Z M2 12l19 10 19-10M21 22v20M11 37V17L30 7M30 37V27l10-5"/></svg>
+<b>A 宅</b><span>AI 三维创作手记</span></button>
+<div class="toolbar">
+<button id="directions">指令与复核</button>
+<button id="resources" class="local">项目资料</button>
+<button id="speech" aria-expanded="false" aria-controls="scriptPanel">讲稿</button>
+<button id="full" title="全屏演示 (F)" aria-label="全屏演示"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg><span>全屏</span></button>
+</div>
+</header>
+<main>
+<section id="source" data-name="原片" class="active">
+<div class="copy">
+<div class="eyebrow">01　原片</div>
+<h1>270 平叠墅</h1>
+<p class="source-title">今天用 Room Tour 看我家</p>
+<a id="original" class="byline" target="_blank" rel="noopener noreferrer"></a>
+<div class="source-actions" role="group" aria-label="原片播放控制">
+<button id="sourcePlay" aria-controls="sourceFilm" title="播放或暂停原片（空格）">
+<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path id="playGlyph" d="M6 3L21 12 6 21Z"/></svg>
+<span id="sourcePlayLabel">播放原片</span>
+</button>
+<button id="sourceSound" aria-controls="sourceFilm" aria-label="开启原声" title="开启原声">
+<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path id="soundGlyph" d="m16 10 5 5m0-5-5 5"/></svg>
+</button>
+<button id="sourceRestart" aria-controls="sourceFilm" title="从头播放" aria-label="从头播放">
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v6h6M3.6 9.5a9 9 0 1 1 .1 5.5"/></svg>
+</button>
+</div>
+<p class="small" id="sourceError" hidden></p>
+</div>
+<div class="art original-media">
+<video id="sourceFilm" muted playsinline preload="metadata" aria-label="ni尤珍的原片，270 平叠墅，今天用 Room Tour 看我家"></video>
+<button id="sourceHit" aria-label="播放原片" aria-controls="sourceFilm">
+<svg viewBox="0 0 64 64" fill="none" width="70" height="70" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#15201cc7" stroke="#fff" stroke-opacity=".58"/><path d="M26 20 45 32 26 44Z" fill="#fff"/></svg>
+</button>
+<div class="source-timeline">
+<input id="sourceSeek" type="range" min="0" max="1" value="0" step="any" disabled aria-label="原片播放进度" aria-controls="sourceFilm">
+<span id="sourceElapsed">00:00</span><span id="sourceLength">--:--</span>
+</div>
+</div>
+</section>
+<section id="space" data-name="空间" hidden>
+ <div class="concept-header">
+  <div class="concept-heading"><div class="eyebrow">02　空间构思</div><h2 id="conceptTitle">分层概念图</h2></div>
+  <nav id="levels" class="choice" aria-label="切换楼层概念图"></nav>
+ </div>
+ <div id="conceptBody" class="concept-overview"></div>
+ <div class="concept-foot">
+  <p id="levelNote"></p>
+  <span class="small" id="levelHelp">点选楼层展开查看</span>
+ </div>
+</section>
+<section id="prompt" data-name="补图" hidden>
+ <div class="gallery-head">
+  <div class="gallery-title"><div class="eyebrow">03　AI 补图</div><h2>74 张单品参考图</h2></div>
+  <nav class="gallery-links" id="floorJumps" aria-label="跳转到对应楼层"></nav>
+ </div>
+ <div class="gallery-stage">
+  <div id="galleryScroll" tabindex="0" role="region" aria-label="全屋 74 张单品补图，滚动浏览，点选查看实拍和提示词">
+   <div id="galleryGrid"></div>
+  </div>
+  <div id="galleryRail" tabindex="0" role="scrollbar" aria-orientation="vertical" aria-controls="galleryScroll" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="上下滚动补图">
+   <div id="galleryThumb"></div>
+  </div>
+ </div>
+ <div class="gallery-caption"><span>点开单品，查看原片局部、补图说明和原始提示词</span><span id="galleryPosition"></span></div>
+</section>
+<section id="model" data-name="建模" hidden>
+ <div class="gallery-head">
+  <div class="gallery-title"><div class="eyebrow">04　三维建模</div><h2>27 件模型</h2></div>
+  <nav class="gallery-links" id="modelRooms" aria-label="按房间筛选模型"></nav>
+ </div>
+ <div class="gallery-stage">
+  <div id="modelScroll" tabindex="0" role="region" aria-label="一层与后院的三维模型，拖动旋转，点开放大">
+   <div id="modelGrid" class="gallery-group"></div>
+  </div>
+  <div id="modelRail" tabindex="0" role="scrollbar" aria-orientation="vertical" aria-controls="modelScroll" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="上下滚动模型库">
+   <div id="modelThumb"></div>
+  </div>
+ </div>
+ <div class="gallery-caption"><span id="modelHint">拖动模型旋转，点开放大查看尺寸、材质和补图</span><div class="mesh-view-meta"><button id="modelLayout" class="textlink" aria-pressed="false" aria-controls="modelGrid">大图浏览</button><span id="modelPosition"></span></div></div>
+</section>
+<section id="assembly" data-name="组装" hidden>
+<div class="copy">
+<div class="eyebrow">05　分件制作与场景组装</div>
+<h2>一层和后院，<br>27 件模型怎么做？</h2>
+<p>3 件软包家具用 AI 生成三维初稿，再做修整。其余 24 件用 Blender 脚本分件制作，柜门的间距和桌板的厚度都能单独调。</p>
+<div class="choice" id="rooms"><button data-room="餐厨" aria-pressed="true">餐厨</button><button data-room="玄关">玄关</button><button data-room="阅读角">阅读角</button><button data-room="后院">后院</button></div>
+<p class="note" id="roomNote"></p>
+<div class="row"><button class="textlink" id="openPanorama">环看一层场景 ↗</button><button class="textlink" id="allModels">全部 27 件 ↗</button><button class="textlink local" data-page="models">打开三维模型库 ↗</button></div>
+</div>
+<div class="art assembly">
+<figure><div><img id="roomImage" alt="分区模型试排"></div><figcaption><b id="roomCaption">餐厨</b><span>分组试排</span></figcaption></figure>
+<div id="thumbs"></div>
+</div>
+</section>
+<section id="camera" data-name="运镜" hidden>
+<div class="copy">
+<div class="eyebrow">06　相机路线与渲染测试</div>
+<h2>先转头，<br>脚步再跟上</h2>
+<p>我把相机的位置和注视方向分开调，让视线先转向餐桌，再沿过道绕行。从玄关出发，经过阅读角、餐厨区，最后走到后院。</p>
+<div class="route-controls">
+ <button id="routeToggle" aria-controls="walkframe" aria-label="播放运镜" title="播放或暂停（空格）">
+  <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path id="routeGlyph" d="M6 3L21 12 6 21Z"/></svg><span id="routeAction">播放</span>
+ </button>
+ <button id="routeRestart" aria-controls="walkframe" aria-label="从头播放运镜" title="从头播放">
+  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v6h6M3.6 9.5a9 9 0 1 1 .1 5.5"/></svg>
+ </button>
+ <span class="route-clock"><strong id="routeTime">00:00</strong> / 00:36</span>
+ <span id="routeName">入户玄关</span>
+</div>
+<input type="range" min="0" max="36" step="0.01" value="0" id="pathTime" aria-label="运镜预演播放进度" aria-controls="walkframe">
+<div id="routeJumps" class="row"><button data-t="0">玄关</button><button data-t="6">阅读角</button><button data-t="18">餐桌</button><button data-t="32">后院</button></div>
+<p class="small">路线图按修订后的概念布局示意。灰模和成片沿用原工程，实际运镜长约 19.4 米。</p>
+<button class="textlink" id="lighting">对照灰模与灯光测试帧 ↗</button>
+</div>
+<div class="art routeArt">
+<figure class="mapFig"><div id="map"></div><figcaption><b>位置与朝向</b><span>动线示意</span></figcaption></figure>
+<figure class="step">
+ <div class="route-frame">
+  <video id="walkframe" muted playsinline loop preload="none" aria-label="与俯视图同步的一层灰模运镜预演"></video>
+  <button id="routeHit" aria-label="播放运镜" aria-controls="walkframe"></button>
+ </div>
+ <figcaption><b>灰模预演</b><span id="routeCode">00:00</span></figcaption>
+</figure>
+</div>
+</section>
+<section id="tour" data-name="Room Tour" hidden>
+<div class="copy">
+<div class="eyebrow">07　从玄关到后院</div>
+<h2 class="filmTitle">Room Tour</h2>
+<div class="choice" id="moviePick" hidden><button data-movie="walk">灰模预演</button><button data-movie="final">正式成片</button></div>
+<p class="lead" id="movieLabel">一层与后院的正式成片</p>
+<p id="movieInfo">沿刚才的相机路线，用 Blender 渲染灯光、材质和反射。全程 36 秒，一镜到底。</p>
+<div id="movieStops" class="movieStops"><button data-seek="0">00:00　玄关</button><button data-seek="6">00:06　阅读角</button><button data-seek="18">00:18　餐桌</button><button data-seek="28">00:28　后院</button></div>
+<div class="row"><button class="textlink" id="again">从头播放 ↻</button><button class="textlink local" data-page="walk">原工程运镜复核 ↗</button></div>
+<p class="small" id="videoError" hidden></p>
+</div>
+<div class="art cinema"><video id="film" playsinline muted controls preload="none" aria-label="Room Tour 视频"></video></div>
+</section>
+</main>
+<footer>
+<button id="prev" aria-label="上一章">←</button><nav id="steps" aria-label="制作流程"></nav>
+<span id="count" aria-live="polite">01 / 07</span><button id="next" aria-label="下一章">→</button>
+</footer>
+</div>
+<dialog id="assemblyPano" aria-label="一层组装全景">
+ <div class="popBar"><b>一层组装全景（原工程）</b><button id="endPano">关闭 ×</button></div>
+ <div class="pano-body">
+  <div id="spots" class="choice" role="group" aria-label="切换组装机位"></div>
+  <div class="space-result" id="spaceResult">
+   <img id="roomStill" alt="组装场景预览" draggable="false">
+   <canvas hidden id="roomPano" aria-label="拖动查看周围陈设"></canvas>
+  </div>
+  <div class="pano-foot"><span id="viewLabel"></span><span class="small" id="spotHint"></span><button class="textlink" id="recenter" hidden>回正 ↻</button></div>
+ </div>
+</dialog>
+<aside id="scriptPanel" hidden><div class="meta"><strong>排练讲稿</strong><button id="closeScript">收起 ×</button></div><div id="speechText"></div></aside>
+<dialog id="pop"><div class="popBar"><b id="popTitle"></b><button id="closePop" aria-label="关闭窗口">关闭 ×</button></div><div id="popContent"></div></dialog>
+<script src="catalog/viewer/model-viewer.local.js"></script>
+<script src="showcase/data.js"></script>
+<script src="showcase/story.js"></script>
+</body>
+</html>

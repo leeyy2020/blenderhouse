@@ -1,0 +1,31 @@
+{
+  "id": "G074",
+  "name": "院门方花池与球冠树",
+  "room": "后院",
+  "parts": {},
+  "objects": 20,
+  "vertices": 117742,
+  "size": [
+    0.95209,
+    0.67679,
+    1.68986
+  ],
+  "minimum": [
+    -0.48706,
+    -0.34779,
+    0.0
+  ],
+  "maximum": [
+    0.46503,
+    0.329,
+    1.68986
+  ],
+  "azimuth": 19,
+  "elevation": 10,
+  "folder": "assets/后院/G074",
+  "model": "G074.glb",
+  "source": "G074.blend",
+  "notes": "方花池衬多层球冠，分枝沿墙面展开",
+  "ref": "references/G074/generated/G074-01.png",
+  "quantity": "1 组"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "U048",
+  "room": "主卫",
+  "name": "台盆侧壁龛高柜",
+  "category": "家具",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "台面靠浴缸端，正面可见上下两格内龛，侧面另有深色矩形开口与浅色柜面",
+  "material": "灰褐石纹面、浅色直板、深色内衬",
+  "scale": "从台面到天花高度估算龛位，侧面深度按浴缸间隙调整",
+  "method": "Blender 柜体分板，切出正侧凹槽",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 93,
+      "box": [
+        210,
+        192,
+        456,
+        543
+      ],
+      "crop": "references/U048/01m33s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m33s-从门口看浴室.jpg",
+      "sha256": "d1bffb50e8c970bf4e5d6981e1d53ad273078b3836c7b2471bb481920df46f14",
+      "pixels": [
+        267,
+        675
+      ]
+    },
+    {
+      "t": 94,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m34s.webp"
+    },
+    {
+      "t": 95,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m35s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "复原台盆侧高柜的双层凹格、深色内衬与侧面开口。",
+  "generated": {
+    "file": "references/U048/generated/U048-01.png",
+    "note": "依据台盆侧一个斜角画面补出石纹端面双龛、浅色柜面和侧开口。整柜宽深、下段门缝和踢脚缺少实拍，按常规柜体推定。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/U048/01m33s.png"
+    ]
+  }
+}

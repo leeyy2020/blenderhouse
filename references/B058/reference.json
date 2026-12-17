@@ -1,0 +1,80 @@
+{
+  "id": "B058",
+  "room": "储物间",
+  "name": "端景壁柜与开放格",
+  "category": "家具",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "过道尽头通顶柜，中央嵌纵向木色开放格，下部横带有竖纹，最下方留深色空位。",
+  "material": "浅米色平板、棕色内衬、竖向细条",
+  "scale": "据过道净宽、柜门分缝和下方留空高度校正",
+  "method": "柜体参数化分格，凹槽与饰条阵列",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 32,
+      "box": [
+        382,
+        463,
+        745,
+        763
+      ],
+      "crop": "references/B058/00m32s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m32s.webp",
+      "sha256": "bef5b80331f979cf62d61cb3d9dfe609e7efb68ee59d6614cb987fb00b143b70",
+      "pixels": [
+        393,
+        577
+      ]
+    },
+    {
+      "t": 31,
+      "box": [
+        523,
+        312,
+        886,
+        614
+      ],
+      "crop": "references/B058/00m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m31s.webp",
+      "sha256": "ecc13bd10a09512c79a5030d30565ed4ce7cfa5e23e3dd09266152baaf72579b",
+      "pixels": [
+        393,
+        580
+      ]
+    },
+    {
+      "t": 33,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp"
+    },
+    {
+      "t": 34,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg"
+    },
+    {
+      "t": 52,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg"
+    },
+    {
+      "t": 54,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "按实拍保留通顶壁柜的木色开放格、底部竖纹和留空，宽度随过道校正。",
+  "generated": {
+    "file": "references/B058/generated/B058-01.png",
+    "note": "按正面轮廓补出端景柜的木色凹格、浅色竖纹底带和下部留空。内部深度、侧向收口与悬挑长度为推定。",
+    "pixels": [
+      1024,
+      1536
+    ],
+    "inputs": [
+      "references/B058/00m32s.png",
+      "references/B058/00m31s.png"
+    ]
+  }
+}

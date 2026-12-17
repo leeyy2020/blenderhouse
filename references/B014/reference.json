@@ -1,0 +1,101 @@
+{
+  "id": "B014",
+  "room": "地下客厅",
+  "name": "深色长边柜",
+  "category": "家具",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "沙发后、储物间开口左边，通长平顶，柜面有窄竖缝。下半部被沙发挡住。",
+  "material": "深咖近黑，低光泽面板",
+  "scale": "用上方三列相框总宽和储物间开口比对",
+  "method": "参数化分柜，留缝、倒角，底部待核",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 34,
+      "box": [
+        76,
+        535,
+        428,
+        603
+      ],
+      "crop": "references/B014/00m34s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg",
+      "sha256": "aeae64fded0215ec9b24f7d25a710a48e8de1baf4e06639b5bab34672f724df5",
+      "pixels": [
+        381,
+        131
+      ]
+    },
+    {
+      "t": 31,
+      "box": [
+        0,
+        537,
+        424,
+        703
+      ],
+      "crop": "references/B014/00m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m31s.webp",
+      "sha256": "ecc13bd10a09512c79a5030d30565ed4ce7cfa5e23e3dd09266152baaf72579b",
+      "pixels": [
+        458,
+        319
+      ]
+    },
+    {
+      "t": 33,
+      "box": [
+        0,
+        532,
+        288,
+        604
+      ],
+      "crop": "references/B014/00m33s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp",
+      "sha256": "656fc9740356328e784deb65de59082091eaca47e78a325b1e5a4438e8aaafa2",
+      "pixels": [
+        312,
+        139
+      ]
+    },
+    {
+      "t": 32,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m32s.webp"
+    },
+    {
+      "t": 51,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m51s.webp"
+    },
+    {
+      "t": 52,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg"
+    },
+    {
+      "t": 53,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m53s.webp"
+    },
+    {
+      "t": 54,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "依据相框排列校正柜长和柜面竖缝。柜底被沙发遮挡，保持可调。",
+  "generated": {
+    "file": "references/B014/generated/B014-01.png",
+    "note": "参考边柜上缘长度和竖向分缝补出遮挡的柜面。四扇分板、柜底内收和深度为暂定。",
+    "pixels": [
+      2172,
+      724
+    ],
+    "inputs": [
+      "references/B014/00m34s.png",
+      "references/B014/00m31s.png",
+      "references/B014/00m33s.png"
+    ]
+  }
+}

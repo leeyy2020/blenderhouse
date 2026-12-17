@@ -1,0 +1,33 @@
+{
+  "id": "G026",
+  "name": "通顶厨房高柜与吊柜",
+  "room": "餐厨",
+  "parts": {
+    "G029": 4
+  },
+  "objects": 117,
+  "vertices": 28288,
+  "size": [
+    4.66,
+    0.6805,
+    2.68
+  ],
+  "minimum": [
+    -2.33,
+    -0.34025,
+    0.0
+  ],
+  "maximum": [
+    2.33,
+    0.34025,
+    2.68
+  ],
+  "azimuth": 20,
+  "elevation": 9,
+  "folder": "assets/餐厨/G026",
+  "model": "G026.glb",
+  "source": "G026.blend",
+  "notes": "通顶高柜接双排吊柜，保留黑色厨电的嵌入开口",
+  "ref": "references/G026/generated/G026-01.png",
+  "quantity": "1 组"
+}

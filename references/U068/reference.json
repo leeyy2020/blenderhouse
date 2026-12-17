@@ -1,0 +1,36 @@
+{
+  "id": "U068",
+  "room": "次卧",
+  "name": "书桌黑色台灯",
+  "category": "灯具",
+  "quantity": "1 盏",
+  "priority": "B",
+  "evidence": "方案补绘",
+  "notes": "靠书桌右端，圆形底座、直立灯杆和短横臂，扁平灯头朝左",
+  "material": "哑黑金属、暖白发光面",
+  "scale": "以桌宽与旁边笔筒高度估算",
+  "method": "回转底座、金属杆和面光分建",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": "J18",
+      "box": [
+        842,
+        480,
+        942,
+        570
+      ],
+      "crop": "references/U068/design-J18.png",
+      "file": "villa-concept/方案A/原片层级校准稿/18-二层次卧补绘.jpg",
+      "sha256": "1ddb42c2dcffbfd59a33a5f77df89df6f205ed13bc46fa73f11e18879b723941",
+      "pixels": [
+        110,
+        131
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "次卧黑色台灯仅见于补绘，保留书桌照明意向待确认。"
+}

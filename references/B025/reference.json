@@ -1,0 +1,116 @@
+{
+  "id": "B025",
+  "room": "影音区",
+  "name": "幕墙通长石材设备台",
+  "category": "建筑",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "贴地沿幕墙展开，左端与楼梯最低踏步转角相接，右端收在设备旁的墙角。",
+  "material": "白底灰脉石材，直边、下口细阴缝",
+  "scale": "以相连的底级踏步校高度，设备进深校宽度",
+  "method": "沿墙建低台，转角与梯口共享材质及分缝",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 64,
+      "box": [
+        0,
+        166,
+        773,
+        354
+      ],
+      "crop": "references/B025/01m04s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m04s.webp",
+      "sha256": "b8bdea800cf7958f94109b68a0caf44da1491157b22884770f542850334e4c02",
+      "pixels": [
+        835,
+        362
+      ]
+    },
+    {
+      "t": 63,
+      "box": [
+        0,
+        140,
+        1000,
+        285
+      ],
+      "crop": "references/B025/01m03s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m03s.webp",
+      "sha256": "529b6a85049b67ca7befe139d02406968f953f48a362f363ab602a6f2aeff588",
+      "pixels": [
+        1080,
+        280
+      ]
+    },
+    {
+      "t": 61,
+      "box": [
+        362,
+        190,
+        1000,
+        328
+      ],
+      "crop": "references/B025/01m01s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m01s.webp",
+      "sha256": "9ff43750c8431ef2373f0787a1c623f4cbd161195d8cdfe0cd4834fff9cfadd2",
+      "pixels": [
+        690,
+        266
+      ]
+    },
+    {
+      "t": 30,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m30s-向下看的楼梯.jpg"
+    },
+    {
+      "t": 39,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m39s.webp"
+    },
+    {
+      "t": 40,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m40s-从高处俯看客厅.jpg"
+    },
+    {
+      "t": 41,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m41s.webp"
+    },
+    {
+      "t": 42,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m42s.webp"
+    },
+    {
+      "t": 43,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m43s.webp"
+    },
+    {
+      "t": 44,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m44s.webp"
+    },
+    {
+      "t": 45,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m45s.webp"
+    },
+    {
+      "t": 46,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m46s.webp"
+    },
+    {
+      "t": 47,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m47s.webp"
+    },
+    {
+      "t": 62,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m02s.webp"
+    },
+    {
+      "t": 65,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m05s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "沿投影墙保留通长浅色石台，核对与最低踏步连接的转角。"
+}

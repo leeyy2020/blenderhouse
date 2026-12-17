@@ -1,0 +1,97 @@
+{
+  "id": "B017",
+  "room": "地下客厅",
+  "name": "镂空底座褶罩台灯",
+  "category": "灯具",
+  "quantity": "1 盏",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "长柜靠储物间一端，灯罩上窄下宽，黑色雕塑底座中央镂空，电线从柜侧下垂。",
+  "material": "奶白细褶灯罩、黑色异形底座、暖黄透光",
+  "scale": "比较灯罩直径与单个相框，结合柜面和画框下缘校高度",
+  "method": "底座雕刻修孔，褶罩环形阵列并添加暖光源",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 32,
+      "box": [
+        95,
+        621,
+        258,
+        732
+      ],
+      "crop": "references/B017/00m32s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m32s.webp",
+      "sha256": "bef5b80331f979cf62d61cb3d9dfe609e7efb68ee59d6614cb987fb00b143b70",
+      "pixels": [
+        177,
+        214
+      ]
+    },
+    {
+      "t": 31,
+      "box": [
+        242,
+        474,
+        401,
+        575
+      ],
+      "crop": "references/B017/00m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m31s.webp",
+      "sha256": "ecc13bd10a09512c79a5030d30565ed4ce7cfa5e23e3dd09266152baaf72579b",
+      "pixels": [
+        173,
+        194
+      ]
+    },
+    {
+      "t": 52,
+      "box": [
+        123,
+        507,
+        206,
+        566
+      ],
+      "crop": "references/B017/00m52s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+      "sha256": "991962f29c642d913350dc54ced18eea09f39efc55af2ad2cfcb67ea2509ab7f",
+      "pixels": [
+        91,
+        114
+      ]
+    },
+    {
+      "t": 33,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp"
+    },
+    {
+      "t": 34,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg"
+    },
+    {
+      "t": 51,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m51s.webp"
+    },
+    {
+      "t": 54,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "按原片校对黑色雕塑底座的不规则透孔与浅锥褶罩，在场景中单独控制暖光。",
+  "generated": {
+    "file": "references/B017/generated/B017-01.png",
+    "note": "补出黑色雕塑底座的不规则镂空与褶罩。原片分辨率较低，孔形、褶数和背面轮廓待核。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/B017/00m32s.png",
+      "references/B017/00m31s.png",
+      "references/B017/00m52s.png"
+    ]
+  }
+}

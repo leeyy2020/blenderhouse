@@ -1,0 +1,16 @@
+{
+  "id": "U005",
+  "paths": [
+    "references/U005/01m55s.png",
+    "references/U005/01m31s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 is the full drop of a single minimal matte-black bedside pendant, image 2 confirms its fine cable and slim tubular downlight. Straight-on close product portrait of one complete ceiling pendant in its hanging position, from the top of its short black round disk-shaped ceiling canopy to the small open lower end of the matte black tubular light. Very thin straight dark suspension wire perfectly vertical and attached throughout, about four and a half times the length of the lower cylindrical pendant tube. The small cylinder at the bottom is very slender, about ten times as tall as its diameter. The ceiling mounting puck at the top is twice the diameter of the hanging tube. Show legible edges against transparency, realistic metallic highlight along one side. Show just one single pendant with the lamp off. No shade, oversized bulb, glare, ceiling, other fitting or furniture.",
+  "file": "references/U005/generated/U005-01.png",
+  "note": "根据两侧吊线、窗侧圆形吸顶座和细黑灯筒还原一盏床头灯。吊线长度比例取自可见侧，灯筒底部结构推定。",
+  "method": "内置 ImageGen",
+  "sha256": "31b40fb30c908db6edc5efd7e9fe3ce21323797cbaf89911e955951ec7de89a1",
+  "inputSHA256": [
+    "e6c5562e22296a8b94cb6f0c6385b09eed8a0b379a6c1ee1899d731614bb35dd",
+    "10c501e8e7593c5d4674f9c43b98fd4a36a15b14f285f0a30c42b8a7a3728390"
+  ]
+}

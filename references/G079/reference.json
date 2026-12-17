@@ -1,0 +1,60 @@
+{
+  "id": "G079",
+  "room": "后院",
+  "name": "户外台上盆与黑弯龙头",
+  "category": "厨卫",
+  "quantity": "1 套",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "洗手台白色长方形浅盆，黑色高拱龙头居后，右端有花盆，旁边放洗手液",
+  "material": "亮白浅盆、细黑金属弯管",
+  "scale": "按台面宽和上方墙面插座高度核对",
+  "method": "浅盆倒角，曲线放样龙头",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 24,
+      "box": [
+        440,
+        476,
+        610,
+        556
+      ],
+      "crop": "references/G079/00m24s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m24s-洗手台与平台高差.jpg",
+      "sha256": "e7761e7246698675461cf8e78df049dd500b7f498d3d5a22a265c17ac78a7952",
+      "pixels": [
+        184,
+        155
+      ]
+    },
+    {
+      "t": 22,
+      "box": [
+        571,
+        497,
+        740,
+        578
+      ],
+      "crop": "references/G079/00m22s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m22s.webp",
+      "sha256": "318b36be289c8932118a4dfd0b1219415f40339a31141a011f0b471a1cda52fb",
+      "pixels": [
+        184,
+        156
+      ]
+    },
+    {
+      "t": 19,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m19s-木平台与长花池.jpg"
+    },
+    {
+      "t": 23,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m23s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "台盆和弯龙头随户外固定台面定位"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "B006",
+  "paths": [
+    "references/B006/01m06s.png",
+    "references/B006/00m55s.png",
+    "references/B006/01m23s.png"
+  ],
+  "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Isolate the one small satin matte black square pedestal side table only. Reference 1 shows its shape, 2 the straight-on proportions, 3 the tabletop finish and vertical base grooves. Show the full table from a slightly elevated three-quarter angle, broad face of the column in front, adjacent recessed side visible. A precisely square chunky black slab top with straight edges and a minimal edge break is centered over ONE vertical single column made of boxy black boards, flat to the floor. Column face width is just over half of the tabletop width. The other side has a partially recessed face and two thin vertical grooves near the lower edges. Overall height slightly exceeds one tabletop width. The tabletop thickness is around one tenth of its width. Bare top and no vase, branches, cup, handles, feet, plinth, metal framework or shelves.",
+  "file": "references/B006/generated/B006-01.png",
+  "note": "依据台面与方柱的宽度比例补出空桌面，保留柱侧窄槽，背面的拼板结构与细部为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "ec757b78f247b642a94e9034b55818221c6ad22a555997155777ae3c824a5072",
+  "inputSHA256": [
+    "d830911fa1bc6cfc908ac5d2014cd1254d7c76c354f24e462240fd7e41acf37a",
+    "28ec006068c4699be0a67ed701eb8ebac99e95fddd12378dffd6eab6d90bda59",
+    "9e75ed24343869208245899a84839ac8c38896fc94eebb3161bc35cc1f5cce05"
+  ]
+}

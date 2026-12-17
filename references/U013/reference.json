@@ -1,0 +1,52 @@
+{
+  "id": "U013",
+  "room": "衣帽间",
+  "name": "套房双开入户门与金色执手",
+  "category": "建筑",
+  "quantity": "1 樘",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "进入衣帽间处的深色双扇平开门，左扇上部有竖纹透光板，下部有压框，镜中可复核执手位置",
+  "material": "深灰门板、竖纹玻璃、亮金色执手",
+  "scale": "用执手长度与门扇宽度比对，镜中仅核对构造",
+  "method": "门扇分轴，造型线、锁具和玻璃分材质",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 85,
+      "box": [
+        0,
+        228,
+        391,
+        972
+      ],
+      "crop": "references/U013/01m25s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m25s.webp",
+      "sha256": "bbd70f71313bb6ce0be81371cc632c03683ebdea25afa12f9bbff73526603ccf",
+      "pixels": [
+        423,
+        1430
+      ]
+    },
+    {
+      "t": 112,
+      "box": [
+        75,
+        406,
+        166,
+        633
+      ],
+      "crop": "references/U013/01m52s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m52s.webp",
+      "sha256": "b842997736b9e21e87574ede2ce4edc762715f6a967fc1b0220b16d481769dd3",
+      "pixels": [
+        99,
+        437
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "套房入口双扇门、竖纹玻璃和金色执手纳入门窗工程。"
+}

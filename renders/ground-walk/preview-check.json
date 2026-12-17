@@ -1,0 +1,77 @@
+{
+  "metric": "Mean absolute luma residual after motion alignment. Both at 540 x 960 with a 1/30 s time interval. Includes occlusions and camera motion.",
+  "regions": [
+    {
+      "name": "阅读角",
+      "first_frame": 169,
+      "last_frame": 206,
+      "pairs": 37,
+      "old": 2.203,
+      "new": 1.01,
+      "reduction_pct": 54.2
+    },
+    {
+      "name": "装饰树",
+      "first_frame": 213,
+      "last_frame": 246,
+      "pairs": 33,
+      "old": 4.041,
+      "new": 1.365,
+      "reduction_pct": 66.2
+    },
+    {
+      "name": "楼梯",
+      "first_frame": 274,
+      "last_frame": 304,
+      "pairs": 30,
+      "old": 1.276,
+      "new": 0.593,
+      "reduction_pct": 53.5
+    },
+    {
+      "name": "健身区",
+      "first_frame": 399,
+      "last_frame": 441,
+      "pairs": 42,
+      "old": 0.947,
+      "new": 0.554,
+      "reduction_pct": 41.5
+    },
+    {
+      "name": "餐桌与花",
+      "first_frame": 530,
+      "last_frame": 588,
+      "pairs": 58,
+      "old": 1.228,
+      "new": 0.541,
+      "reduction_pct": 56.0
+    },
+    {
+      "name": "岛台与厨房",
+      "first_frame": 680,
+      "last_frame": 721,
+      "pairs": 41,
+      "old": 1.088,
+      "new": 0.511,
+      "reduction_pct": 53.0
+    },
+    {
+      "name": "院门",
+      "first_frame": 869,
+      "last_frame": 917,
+      "pairs": 48,
+      "old": 2.484,
+      "new": 1.22,
+      "reduction_pct": 50.9
+    },
+    {
+      "name": "后院绿植",
+      "first_frame": 941,
+      "last_frame": 988,
+      "pairs": 47,
+      "old": 3.586,
+      "new": 1.432,
+      "reduction_pct": 60.1
+    }
+  ]
+}

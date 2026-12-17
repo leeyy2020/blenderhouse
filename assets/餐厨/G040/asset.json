@@ -1,0 +1,31 @@
+{
+  "id": "G040",
+  "name": "内嵌咖啡柜与灯带",
+  "room": "餐厨",
+  "parts": {},
+  "objects": 22,
+  "vertices": 2112,
+  "size": [
+    1.26,
+    0.53,
+    1.98
+  ],
+  "minimum": [
+    -0.63,
+    -0.265,
+    0.0
+  ],
+  "maximum": [
+    0.63,
+    0.265,
+    1.98
+  ],
+  "azimuth": 20,
+  "elevation": 7,
+  "folder": "assets/餐厨/G040",
+  "model": "G040.glb",
+  "source": "G040.blend",
+  "notes": "齐墙下柜、悬挑层板与上下两道暖光",
+  "ref": "references/G040/generated/G040-01.png",
+  "quantity": "1 组"
+}

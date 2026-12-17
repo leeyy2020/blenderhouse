@@ -1,0 +1,68 @@
+{
+  "id": "U014",
+  "room": "衣帽间",
+  "name": "入口衣柜与开放挂衣格",
+  "category": "家具",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "入套房左侧白色平门接木色开格，上封柜，下部三层抽屉，挂杆位于格内上部",
+  "material": "哑光白门板、暖棕木饰面",
+  "scale": "用抽屉分格与挂衣净高比较，柜高对齐天花",
+  "method": "Blender 参数化柜体、挂杆和抽屉",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 86,
+      "box": [
+        0,
+        226,
+        623,
+        765
+      ],
+      "crop": "references/U014/01m26s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m26s.webp",
+      "sha256": "5ad14c68a0612ff731d2bdd66edb7b23ddeb5de7f9a60f3c6846905a1d46cef0",
+      "pixels": [
+        673,
+        1036
+      ]
+    },
+    {
+      "t": 87,
+      "box": [
+        114,
+        112,
+        362,
+        695
+      ],
+      "crop": "references/U014/01m27s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m27s-套房入口与衣帽间.jpg",
+      "sha256": "1d5b18175bf518d484b27cbe2afbd07248b138a4374f812143faaa20f340749a",
+      "pixels": [
+        268,
+        1120
+      ]
+    },
+    {
+      "t": 85,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m25s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "白色通顶柜衔接暖棕色开放挂衣格，保留上封柜与三层横抽。",
+  "generated": {
+    "file": "references/U014/generated/U014-01.png",
+    "note": "根据开放挂衣格、顶部柜门和三层抽屉补齐整体衣柜。白门总宽、挂衣杆位置和内深待复核。",
+    "pixels": [
+      1086,
+      1448
+    ],
+    "inputs": [
+      "references/U014/01m26s.png",
+      "references/U014/01m27s.png"
+    ]
+  }
+}

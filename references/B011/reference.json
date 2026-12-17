@@ -1,0 +1,105 @@
+{
+  "id": "B011",
+  "room": "地下客厅",
+  "name": "粉白花束与束腰玻璃瓶",
+  "category": "装饰",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "金属套几外层靠走道一侧，小瓶中部收腰，浅粉花头与白花高低错落。",
+  "material": "透明玻璃、浅粉白重瓣花、细绿茎",
+  "scale": "比对同桌平装书短边与套几桌高",
+  "method": "旋转瓶体，花头和茎叶独立实例化",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 42,
+      "box": [
+        719,
+        620,
+        908,
+        745
+      ],
+      "crop": "references/B011/00m42s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m42s.webp",
+      "sha256": "6e4a9b37630c32a63aa342b669adc3c74a183073a45e07dd2aea057a340e3d34",
+      "pixels": [
+        205,
+        241
+      ]
+    },
+    {
+      "t": 31,
+      "box": [
+        238,
+        649,
+        414,
+        761
+      ],
+      "crop": "references/B011/00m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m31s.webp",
+      "sha256": "ecc13bd10a09512c79a5030d30565ed4ce7cfa5e23e3dd09266152baaf72579b",
+      "pixels": [
+        191,
+        216
+      ]
+    },
+    {
+      "t": 44,
+      "box": [
+        724,
+        650,
+        929,
+        774
+      ],
+      "crop": "references/B011/00m44s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m44s.webp",
+      "sha256": "8af8d8de0e94e8a7982404d56f9bf955aa49ee87783f97de7e493dafd97e0a52",
+      "pixels": [
+        223,
+        239
+      ]
+    },
+    {
+      "t": 32,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m32s.webp"
+    },
+    {
+      "t": 34,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg"
+    },
+    {
+      "t": 43,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m43s.webp"
+    },
+    {
+      "t": 52,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg"
+    },
+    {
+      "t": 55,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m55s.webp"
+    },
+    {
+      "t": 66,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m06s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "按正侧两面还原玻璃瓶的束腰轮廓和粉白花束的高低层次。",
+  "generated": {
+    "file": "references/B011/generated/B011-01.png",
+    "note": "按实拍保留收腰玻璃瓶、交错细茎和粉白花头。花头数量、品种和背面的枝叶分布均为推定。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/B011/00m42s.png",
+      "references/B011/00m31s.png",
+      "references/B011/00m44s.png"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "frames": [
+    170,
+    206
+  ],
+  "pairs": 36,
+  "measure": "mean absolute 8-bit luma residual in tracked bouquet after identical motion alignment",
+  "original_16": 6.360520014964459,
+  "revised_32": 4.8081953797231565,
+  "revised_32_and_temporal": 2.3049097456041903
+}

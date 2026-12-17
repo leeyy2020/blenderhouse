@@ -1,0 +1,16 @@
+{
+  "id": "B021",
+  "paths": [
+    "references/B021/00m40s.png",
+    "references/B021/01m06s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Reconstruct only the WHITE textural relief canvas behind the smaller black picture in image 1, not the black foreground painting. Image 2 confirms the softly visible diagonal white ridges in frontal light. Single vertical portrait rectangular art panel, about 3 to 5 width to height, full outline with very slim white wrapped edge. Almost frontal, minimal rotation, upright. Pure tonal warm-white impasto, very shallow hand-troweled irregular sweeping plaster ridges. Long granular palette-knife marks in gentle diagonal waves with slightly lifted ragged edges, similar spacing and direction to exposed portion of image 1. Use raking soft light from upper left so white-on-white ripples are clearly visible. Continue this same tactile texture across the previously hidden corner. No regular geometric corrugation, illustration, black elements, beige ovals, foreign frame or writing.",
+  "file": "references/B021/generated/B021-01.png",
+  "note": "根据前画后露出的斜向起伏延续白色浮雕纹，遮挡区域的纹路与画板厚度为推测。",
+  "method": "内置 ImageGen",
+  "sha256": "821e03aaef48a66b1eb2fb94ffe25b0a00c02293fd6111df75b02c6618deb180",
+  "inputSHA256": [
+    "7061e6accab4b643a513fa442d00ee5120acffb5de12e235f52eea5fb353d29f",
+    "102ed607f7077aef97f369fb98511652d8b34900f005cd5b8c410fed65b6f373"
+  ]
+}

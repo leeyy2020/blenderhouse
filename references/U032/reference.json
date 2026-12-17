@@ -1,0 +1,108 @@
+{
+  "id": "U032",
+  "room": "主卫",
+  "name": "独立椭圆浴缸",
+  "category": "厨卫",
+  "quantity": "1 只",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "沿竖帘前横置，缸口薄边，中部有窄条溢水口，缸体下半部向内圆收，无外露支脚",
+  "material": "纯白柔光表面",
+  "scale": "按窗墙净宽、缸边余量和侧面曲率估算长宽高",
+  "method": "多层椭圆截面放样，实体化内外壁与溢水口",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 93,
+      "box": [
+        545,
+        533,
+        998,
+        644
+      ],
+      "crop": "references/U032/01m33s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m33s-从门口看浴室.jpg",
+      "sha256": "d1bffb50e8c970bf4e5d6981e1d53ad273078b3836c7b2471bb481920df46f14",
+      "pixels": [
+        490,
+        214
+      ]
+    },
+    {
+      "t": 101,
+      "box": [
+        168,
+        643,
+        1000,
+        882
+      ],
+      "crop": "references/U032/01m41s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m41s.webp",
+      "sha256": "0f2b442740eb27c5fed92ba708cd09102310a3e620c0ee9adc2d23bb4220c95c",
+      "pixels": [
+        899,
+        460
+      ]
+    },
+    {
+      "t": 92,
+      "box": [
+        334,
+        518,
+        746,
+        618
+      ],
+      "crop": "references/U032/01m32s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m32s.webp",
+      "sha256": "fe7c4ed0ce11809cbf426b4b59f3038a2936f81240e7687ea0939446eed9016e",
+      "pixels": [
+        446,
+        193
+      ]
+    },
+    {
+      "t": 102,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m42s.webp"
+    },
+    {
+      "t": 95,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m35s.webp"
+    },
+    {
+      "t": 96,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m36s.webp"
+    },
+    {
+      "t": 97,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m37s-淋浴区与浴缸.jpg"
+    },
+    {
+      "t": 98,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m38s.webp"
+    },
+    {
+      "t": 103,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m43s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "还原独立落地缸的薄椭圆口、内收底弧和窄溢水口。",
+  "parts": [
+    "U033"
+  ],
+  "generated": {
+    "file": "references/U032/generated/U032-01.png",
+    "note": "参考正面与侧前方画面复原水平椭圆缸沿、窄溢水口和圆收底弧。消除前景玻璃线，内腔深度与底部接触面属推定。",
+    "pixels": [
+      2138,
+      735
+    ],
+    "inputs": [
+      "references/U032/01m33s.png",
+      "references/U032/01m41s.png",
+      "references/U032/01m32s.png"
+    ]
+  }
+}

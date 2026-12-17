@@ -1,0 +1,16 @@
+{
+  "id": "U046",
+  "paths": [
+    "references/U046/01m45s.png",
+    "references/U046/01m33s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 is the left end of a wall-mounted white bathroom vanity top over a dark floating base, image 2 shows the opposite end. Reconstruct just this vanity as one complete assembled two-level product, isolated in a slightly elevated three-quarter frontal view with both ends visible. Keep two sharply rectangular horizontal masses as complementary parts of one installed, wall-hung vanity. Top element is an extra-long pure warm-white solid-surface countertop with a deep plain straight square-edged fascia and ONE shallow rectangular white integrated recessed basin slightly to one side, linear clean lines, rounded internal basin corners. Below this a separate, equally long, very dark espresso-charcoal floating drawer cabinet of similar depth to the top, with two broad flat handleless front panels and a slim vertical seam. Leave an open strip of air for shelf storage between white top and dark cabinet, just as in image 1, both pieces horizontally aligned. Slim hidden rear support only. No objects on the top or in the gap. No side panel closing off the gap. Remove the baskets, tap props, mirror, chair, scales, ribbed doors, reflections of room or floor. Overall proportions about 3.5 times wider than the height of this pair, composed as ONE unified cutout.",
+  "file": "references/U046/generated/U046-01.png",
+  "note": "按左右两端露出的厚白台面和悬空深色下柜还原台盆组合。中段、盆口位置和抽面分缝均被遮挡，补图仅示意，省去篮筐与零散用品。",
+  "method": "内置 ImageGen",
+  "sha256": "e9b21bdc5a860a7573e32d579bff7e35659c9f83a5e50479a2991077ac5f846c",
+  "inputSHA256": [
+    "c558a88cfb02e921ed10818eb0167642f71160ff5f9a92ef46519b8f6c956d9e",
+    "a46a0c2c11a02a15b64a4f981cf4776848573162e46458a32a89afeb31423fb2"
+  ]
+}

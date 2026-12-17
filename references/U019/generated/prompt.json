@@ -1,0 +1,16 @@
+{
+  "id": "U019",
+  "paths": [
+    "references/U019/01m53s.png",
+    "references/U019/01m45s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 is the main reference for the graphic pattern and full outline of the floor mat. Image 2 confirms the reverse view. Produce one complete rectangular low-pile bath mat. Directly overhead orthographic flat lay, long edge horizontal, width about 1.55 times its height. Four subtly softened corners, black bound edges and subtly fuzzy cotton pile. Replicate the bold irregular black and warm ivory zebra design of image 1 as seen from above, including the asymmetrical sweeping chevrons coming in from each short edge and the curved central band of close parallel wavy streaks. Keep black predominant, with textured off-white markings following the contours. Solid opaque rug including its black portions. Do not introduce paw prints, text, fringe, new borders, room, tile, wood, furniture legs or an animal. Fully isolated single product, ideally suited to reference both shape and texture.",
+  "file": "references/U019/generated/U019-01.png",
+  "note": "原片斑马纹地垫按完整长方形俯视展开，黑底和白色弯纹据实拍。被门框和软凳挡住的角与图案走向为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "a4b4f5e2770dd9a93c120d50cf03a50ba4b791cef732eb1df5f114827879d149",
+  "inputSHA256": [
+    "170118941bfe005b6e762f62b91152af3b08719db73fdb7e4e241eba45a8bfa3",
+    "ffc2e78177c0f98662e19104452bc855afa43d0b0c686e14e11cd42e9004fc96"
+  ]
+}

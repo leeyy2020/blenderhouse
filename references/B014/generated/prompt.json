@@ -1,0 +1,18 @@
+{
+  "id": "B014",
+  "paths": [
+    "references/B014/00m34s.png",
+    "references/B014/00m31s.png",
+    "references/B014/00m33s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Image 1 is the proportion reference for the long dark console behind a cream sofa, image 2 reveals the front and right side, image 3 confirms the top. Reconstruct only the long narrow sideboard, in mild three quarter perspective slightly above and showing its right end. Low rectilinear solid case about 3.5 times as wide as tall and about half as deep as tall, subtle deep espresso wood grain almost black under neutral light. Thin continuous top with a very modest lip, matching smooth flush fronts divided into four equal full-height slabs by narrow vertical seams. A short recessed matching plinth under the base, consistent with the partially hidden cabinet. No visible hardware, open shelves, knobs, raised legs or extra grooves. Top completely bare, remove lamp, flower vases, sticks, sofa, flowers and all reflections of the room.",
+  "file": "references/B014/generated/B014-01.png",
+  "note": "参考边柜上缘长度和竖向分缝补出遮挡的柜面。四扇分板、柜底内收和深度为暂定。",
+  "method": "内置 ImageGen",
+  "sha256": "980f859e5311d9d049a0dc724107cea1d9743bc4fa896370b7df2c8d239cb4bd",
+  "inputSHA256": [
+    "b3995cd821ae7b2d4c716f4aea6ace194153bdf89a1c5c0312b34cf9f3d3b139",
+    "13f0f8ddf08d23c5b0a1afa7188672e3cb6c4c737a344f15849da6a2adcaffaa",
+    "3ae89d8ae7de2338b8385f5f7f045bf5f59730c6575f7776e5acb145c1744832"
+  ]
+}

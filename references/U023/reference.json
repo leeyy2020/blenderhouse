@@ -1,0 +1,53 @@
+{
+  "id": "U023",
+  "room": "衣帽间",
+  "name": "梳妆柜小花器与叠盒",
+  "category": "装饰",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "下层台面左侧为浅粉白花与灰色小瓶，旁边为浅色层叠方物，具体用途待核",
+  "material": "灰白花器、浅色哑光叠件",
+  "scale": "以抽面宽度与壁龛净高估算",
+  "method": "花器、花枝与叠件分件制作",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 91,
+      "box": [
+        428,
+        455,
+        583,
+        509
+      ],
+      "crop": "references/U023/01m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m31s.webp",
+      "sha256": "69a586c5dc988ef2655baa1623f4bee932be1592666a250ca90961f2c6740304",
+      "pixels": [
+        168,
+        105
+      ]
+    },
+    {
+      "t": 90,
+      "box": [
+        715,
+        440,
+        885,
+        500
+      ],
+      "crop": "references/U023/01m30s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m30s.webp",
+      "sha256": "0ef9607b9647db0290078ca2e523bd75cf705df883853b685879b4bc6c94ebf6",
+      "pixels": [
+        184,
+        116
+      ]
+    }
+  ],
+  "parent": "U021",
+  "role": "随件",
+  "brief": "保留柜面左端的小花器与浅粉花束，省去旁边的叠盒。"
+}

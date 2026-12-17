@@ -1,0 +1,84 @@
+{
+  "id": "U042",
+  "room": "主卫",
+  "name": "方形墙出顶喷",
+  "category": "厨卫",
+  "quantity": "1 套",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "右墙细横臂托起薄方盘，喷孔成规则阵列，02:03 下半屏可见开启状态",
+  "material": "银色镜面横臂、深色喷孔",
+  "scale": "对照墙砖分缝和同墙手持花洒校正悬挑距离",
+  "method": "Blender 薄盘与喷孔阵列，出水独立控制",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 123,
+      "box": [
+        419,
+        528,
+        993,
+        642
+      ],
+      "crop": "references/U042/02m03s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m03s.webp",
+      "sha256": "9853694b9de22ea3440d19e0c7ee89abc77a5c7360f94bd32583e51316f2a35f",
+      "pixels": [
+        621,
+        220
+      ]
+    },
+    {
+      "t": 100,
+      "box": [
+        198,
+        57,
+        529,
+        131
+      ],
+      "crop": "references/U042/01m40s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m40s.webp",
+      "sha256": "e4d042c1ab647e26a0b5a9bf9a383706310afba0177ba29515b5ea086bd7a159",
+      "pixels": [
+        359,
+        143
+      ]
+    },
+    {
+      "t": 97,
+      "box": [
+        623,
+        241,
+        846,
+        287
+      ],
+      "crop": "references/U042/01m37s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m37s-淋浴区与浴缸.jpg",
+      "sha256": "ed5471bc63761cfb08c364461c9cd1810622b1d31f38a019a2e4392455724110",
+      "pixels": [
+        242,
+        90
+      ]
+    },
+    {
+      "t": 96,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m36s.webp"
+    },
+    {
+      "t": 98,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m38s.webp"
+    },
+    {
+      "t": 99,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m39s.webp"
+    },
+    {
+      "t": 124,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m04s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "墙出顶喷随淋浴区定位，按实拍保留薄方盘与横臂。"
+}

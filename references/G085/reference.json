@@ -1,0 +1,114 @@
+{
+  "id": "G085",
+  "room": "后院",
+  "name": "窗外大叶绿植带",
+  "category": "植物",
+  "quantity": "1 组",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "厨房窗外、壁挂炉旁宽长叶片沿侧墙舒展，底层有披针形叶，屋内能透窗看见",
+  "material": "背光黄绿色宽叶、平行叶脉、自然裂口",
+  "scale": "对照厨房窗、壁挂机身及伞下高度",
+  "method": "匹配大叶植物，叶片弯曲和透光材质",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 28,
+      "box": [
+        357,
+        343,
+        1000,
+        949
+      ],
+      "crop": "references/G085/00m28s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m28s.webp",
+      "sha256": "baaf5455d4da9ce1a01d3f5ffb97de1bcbddbc62ae1c49144b6a93c1a87dc03d",
+      "pixels": [
+        695,
+        1165
+      ]
+    },
+    {
+      "t": 74,
+      "box": [
+        134,
+        0,
+        831,
+        312
+      ],
+      "crop": "references/G085/01m14s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m14s.webp",
+      "sha256": "2b2cf945b51a9b39ee9444325124a73127e132ba906a8d5b85770a3304aa4833",
+      "pixels": [
+        754,
+        600
+      ]
+    },
+    {
+      "t": 67,
+      "box": [
+        5,
+        387,
+        903,
+        755
+      ],
+      "crop": "references/G085/01m07s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m07s.webp",
+      "sha256": "92a26de7069a2e91dc844c7e55c2342d1093bfa3f49f81b524d16919ef6beeb2",
+      "pixels": [
+        971,
+        707
+      ]
+    },
+    {
+      "t": 21,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m21s-遮阳伞下的座位.jpg"
+    },
+    {
+      "t": 26,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m26s-回看外墙与窗.jpg"
+    },
+    {
+      "t": 27,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m27s.webp"
+    },
+    {
+      "t": 68,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m08s.webp"
+    },
+    {
+      "t": 75,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m15s.webp"
+    },
+    {
+      "t": 76,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m16s.webp"
+    },
+    {
+      "t": 128,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp"
+    },
+    {
+      "t": 129,
+      "file": "villa-concept/方案A/原片参考/关键视图/02m09s-窗与玻璃门并排.jpg"
+    }
+  ],
+  "role": "主件",
+  "brief": "窗外大叶迎光弯折，叶脉清晰，底部叠窄叶",
+  "generated": {
+    "file": "references/G085/generated/G085-01.png",
+    "note": "比对后院与厨房窗内机位补全一丛大叶植物，保留挺直叶柄、平行叶脉与卷曲裂口。完整冠幅、基部遮挡和叶片数量为推定。",
+    "pixels": [
+      1312,
+      1199
+    ],
+    "inputs": [
+      "references/G085/00m28s.png",
+      "references/G085/01m14s.png",
+      "references/G085/01m07s.png"
+    ]
+  },
+  "model": "assets/后院/G085/asset.json"
+}

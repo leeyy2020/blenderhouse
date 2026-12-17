@@ -1,0 +1,80 @@
+{
+  "id": "G011",
+  "room": "健身区",
+  "name": "综合力量训练器",
+  "category": "设备",
+  "quantity": "1 套",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "背靠窗的右侧，高位下拉杆、配重塔、夹胸臂与前方腿托属同套设备",
+  "material": "深灰金属支架、黑色软垫及滚轮、钢索",
+  "scale": "由靠背高度、横杆宽度和窗侧柱位置匹配",
+  "method": "硬表面分组，镜像两臂、滚轮与曲线拉索",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 5,
+      "box": [
+        699,
+        391,
+        1000,
+        770
+      ],
+      "crop": "references/G011/00m05s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m05s.webp",
+      "sha256": "5a4351810dc165460ba50da58d96bb642fe6a895689c8981fe2fbf1d4c183c2e",
+      "pixels": [
+        326,
+        729
+      ]
+    },
+    {
+      "t": 79,
+      "box": [
+        0,
+        365,
+        369,
+        972
+      ],
+      "crop": "references/G011/01m19s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m19s.webp",
+      "sha256": "6c13b1178af162e1481949b1e7c9b3ba91e645ef10ef92b4c2388999a0af9b65",
+      "pixels": [
+        399,
+        1167
+      ]
+    },
+    {
+      "t": 4,
+      "box": [
+        679,
+        395,
+        898,
+        726
+      ],
+      "crop": "references/G011/00m04s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m04s-健身区与镜墙.jpg",
+      "sha256": "0ac57da81f74672aa1605ba86d154a8e75024a085fc56382e6eb2b17c9a602ce",
+      "pixels": [
+        237,
+        636
+      ]
+    },
+    {
+      "t": 3,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m03s.webp"
+    },
+    {
+      "t": 77,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m17s.webp"
+    },
+    {
+      "t": 78,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m18s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "宽横杆、配重塔、夹胸臂与前伸腿托组合"
+}

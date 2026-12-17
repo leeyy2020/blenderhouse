@@ -1,0 +1,16 @@
+{
+  "id": "G086",
+  "paths": [
+    "references/G086/00m25s.png",
+    "references/G086/00m24s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One complete unlit modern outdoor vertical wall sconce only. The first image shows its almost square ends and tightly fluted diffuser, the second image shows it from the opposite side and confirms depth. Present a near-frontal three-quarter view, the narrow right side visible, keeping the vertical axis true. A tall narrow, straight ribbed frosted glass cover, about three times as high as the sconce is wide, with many thin continuous vertical flutes, translucent ivory-grey edges and very gently rounded corners. Behind the diffuser is a narrow rectangular dark charcoal metal backing plate. A pair of thin projecting flat rectangular black horizontal plates form a shallow canopy at the top and a little sill at the bottom, each reaching just beyond the glass. No protruding bulb or lantern handle. Float the entire fixture on alpha without a mounting wall, cables, masonry, scenery, illuminated halo, or second light.",
+  "file": "references/G086/generated/G086-01.png",
+  "note": "依据窗外和洗手台上方同款壁灯校对细竖纹透光罩、上下黑色薄板。原片未点亮，背板深度与固定方式为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "df8bbdb6efdd26d81cda95b789630d342e3e3f8221fdeba44cde0e699e162e6e",
+  "inputSHA256": [
+    "b04f3f4fc24cba43f3450b8d241f9037b1fc8b6ab563718a9600ad12ef3a92aa",
+    "ddddc60128566449022bc74a4feda3e4f7c6e743a27f080cd63090562eef2490"
+  ]
+}

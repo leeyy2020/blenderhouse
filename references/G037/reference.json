@@ -1,0 +1,60 @@
+{
+  "id": "G037",
+  "room": "餐厨",
+  "name": "窗上白色横百叶",
+  "category": "软装",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "在厨房黑框窗上段，收起后下段留出采光。与餐桌旁的竖帘分别记录",
+  "material": "乳白薄片、细拉绳",
+  "scale": "按窗框宽度与压叠段高度确定叶片间距",
+  "method": "水平阵列百叶，控制收卷高度和叶片倾角",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 128,
+      "box": [
+        42,
+        267,
+        525,
+        375
+      ],
+      "crop": "references/G037/02m08s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp",
+      "sha256": "e9afc623734fe558e3318d781f20f0cfba601a3b143ac67ed24008e399bb90cd",
+      "pixels": [
+        522,
+        208
+      ]
+    },
+    {
+      "t": 129,
+      "box": [
+        0,
+        267,
+        334,
+        381
+      ],
+      "crop": "references/G037/02m09s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/02m09s-窗与玻璃门并排.jpg",
+      "sha256": "003af3580e8eb8bb27e3740a7991fcf58c790378a92194ca17ff6de96922b187",
+      "pixels": [
+        361,
+        220
+      ]
+    },
+    {
+      "t": 10,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp"
+    },
+    {
+      "t": 13,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m13s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "用百叶压叠高度控制厨房窗入光"
+}

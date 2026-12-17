@@ -1,0 +1,85 @@
+{
+  "id": "G003",
+  "room": "玄关",
+  "name": "双列通顶玄关柜",
+  "category": "家具",
+  "quantity": "1 组",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "开门正对两列无外露拉手的柜门，横向凹槽与黑矮柜台面齐平。柜后通往餐厨",
+  "material": "暖白哑光门板，灰色凹槽",
+  "scale": "按地面至吊顶净高、双扇等分和横缝高度校准",
+  "method": "Blender 参数化分板、暗拉槽及踢脚",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 1,
+      "box": [
+        319,
+        49,
+        843,
+        830
+      ],
+      "crop": "references/G003/00m01s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m01s-入户第一眼.jpg",
+      "sha256": "847f2f95b30456b62341acf4c472d7e414a852d4845b8092109aafd7d8010c49",
+      "pixels": [
+        567,
+        1500
+      ]
+    },
+    {
+      "t": 2,
+      "box": [
+        269,
+        42,
+        804,
+        835
+      ],
+      "crop": "references/G003/00m02s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m02s.webp",
+      "sha256": "dfb89b5847e40447e32c79b9ae618188166a528b6cc224a8fedb11d021ddd2f8",
+      "pixels": [
+        579,
+        1524
+      ]
+    },
+    {
+      "t": 137,
+      "box": [
+        675,
+        294,
+        847,
+        581
+      ],
+      "crop": "references/G003/02m17s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/02m17s-沿餐桌向内看.jpg",
+      "sha256": "a5b42a52d6a0e3448b4edbb69ce2c06cfa61819618736b31e76310ab4edc6d5a",
+      "pixels": [
+        186,
+        552
+      ]
+    }
+  ],
+  "role": "主件",
+  "brief": "两列无拉手门板，横向凹槽与左侧矮柜等高",
+  "parts": [
+    "G004"
+  ],
+  "generated": {
+    "file": "references/G003/generated/G003-01.png",
+    "note": "玄关柜门的横缝和中缝按两帧正面图定位。侧板进深和踢脚细节取近似值，左侧黑矮柜单独记录。",
+    "pixels": [
+      778,
+      2020
+    ],
+    "inputs": [
+      "references/G003/00m01s.png",
+      "references/G003/00m02s.png",
+      "references/G003/02m17s.png"
+    ]
+  },
+  "model": "assets/玄关/G003/asset.json"
+}

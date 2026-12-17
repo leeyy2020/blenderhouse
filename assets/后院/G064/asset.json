@@ -1,0 +1,33 @@
+{
+  "id": "G064",
+  "name": "黑色格栅脚圆桌",
+  "room": "后院",
+  "parts": {
+    "G067": 6
+  },
+  "objects": 12,
+  "vertices": 11661,
+  "size": [
+    0.64,
+    0.64,
+    0.69547
+  ],
+  "minimum": [
+    -0.32,
+    -0.32,
+    0.0
+  ],
+  "maximum": [
+    0.32,
+    0.32,
+    0.69547
+  ],
+  "azimuth": 34,
+  "elevation": 24,
+  "folder": "assets/后院/G064",
+  "model": "G064.glb",
+  "source": "G064.blend",
+  "notes": "薄圆桌面与束腰竖杆底座",
+  "ref": "references/G064/generated/G064-01.png",
+  "quantity": "1 张"
+}

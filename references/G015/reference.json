@@ -1,0 +1,56 @@
+{
+  "id": "G015",
+  "room": "健身区",
+  "name": "细长顶面风口",
+  "category": "设备",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "跑步机上方与窗墙平行，靠窗另有窄槽，回风或送风功能待核",
+  "material": "浅灰多道窄格栅",
+  "scale": "对照窗宽与两侧灯位",
+  "method": "格栅剖面阵列嵌入吊顶",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 5,
+      "box": [
+        452,
+        324,
+        902,
+        353
+      ],
+      "crop": "references/G015/00m05s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m05s.webp",
+      "sha256": "5a4351810dc165460ba50da58d96bb642fe6a895689c8981fe2fbf1d4c183c2e",
+      "pixels": [
+        487,
+        56
+      ]
+    },
+    {
+      "t": 4,
+      "box": [
+        448,
+        342,
+        867,
+        364
+      ],
+      "crop": "references/G015/00m04s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m04s-健身区与镜墙.jpg",
+      "sha256": "0ac57da81f74672aa1605ba86d154a8e75024a085fc56382e6eb2b17c9a602ce",
+      "pixels": [
+        454,
+        43
+      ]
+    },
+    {
+      "t": 3,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m03s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "按窗宽和顶面关系定位风口"
+}

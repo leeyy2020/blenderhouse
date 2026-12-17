@@ -1,0 +1,68 @@
+{
+  "id": "U056",
+  "room": "主卫",
+  "name": "吊顶风口与嵌入筒灯",
+  "category": "设备",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "浴缸前上方有矩形面板与长条出风口，从门口可辨两列至少五个黑色圆孔灯位",
+  "material": "白色边框、深色风槽与黑色灯筒",
+  "scale": "用玻璃隔断顶边长度和灯位间距估算面板宽度",
+  "method": "吊顶开孔，风口与复用筒灯分件布置",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 92,
+      "box": [
+        351,
+        175,
+        905,
+        269
+      ],
+      "crop": "references/U056/01m32s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m32s.webp",
+      "sha256": "fe7c4ed0ce11809cbf426b4b59f3038a2936f81240e7687ea0939446eed9016e",
+      "pixels": [
+        599,
+        181
+      ]
+    },
+    {
+      "t": 103,
+      "box": [
+        132,
+        0,
+        631,
+        82
+      ],
+      "crop": "references/U056/01m43s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m43s.webp",
+      "sha256": "3e77f08305f2b1855f9e1900a38e86ac8e7c42542873e00ca71027ec584fb0f4",
+      "pixels": [
+        540,
+        158
+      ]
+    },
+    {
+      "t": 93,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m33s-从门口看浴室.jpg"
+    },
+    {
+      "t": 95,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m35s.webp"
+    },
+    {
+      "t": 96,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m36s.webp"
+    },
+    {
+      "t": 97,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m37s-淋浴区与浴缸.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "出风面板与黑色灯孔随主卫吊顶布置，保留两排灯位线索。"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "G049",
+  "room": "一层楼梯",
+  "name": "梯口黑色方柱",
+  "category": "建筑",
+  "quantity": "1 根",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "从餐厅看黑柱在玻璃门右前方，底端与首级相接，顶部接吊顶风口边",
+  "material": "近黑半哑光面，窄侧面反光",
+  "scale": "用踏步进深与门框交叠关系推算截面",
+  "method": "参数化矩形柱体，微倒角",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 12,
+      "box": [
+        509,
+        283,
+        654,
+        697
+      ],
+      "crop": "references/G049/00m12s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m12s-餐桌、院门与楼梯.jpg",
+      "sha256": "ddeef240d93d51137a545bf486039397a4251fbd02d9fc12c7707590c0a59d7b",
+      "pixels": [
+        158,
+        796
+      ]
+    },
+    {
+      "t": 14,
+      "box": [
+        664,
+        298,
+        816,
+        776
+      ],
+      "crop": "references/G049/00m14s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m14s.webp",
+      "sha256": "a7010a041af02d8b24fda1b979affada0d7c911f5fc653429fa253b1572335a1",
+      "pixels": [
+        165,
+        918
+      ]
+    },
+    {
+      "t": 10,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp"
+    },
+    {
+      "t": 11,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m11s.webp"
+    },
+    {
+      "t": 13,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m13s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "柱底紧靠首级踏步，标记门与楼梯间距"
+}

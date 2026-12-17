@@ -1,0 +1,14 @@
+{
+  "id": "U006",
+  "paths": [
+    "references/U006/01m55s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. The only image is a partially foreshortened piece of wall art to the side of a bed. Reconstruct this single complete framed work in an undistorted near straight-on upright view, just enough slant to see the narrow black-brown left edge. Tall narrow vertical format, about 0.62 as wide as tall, with a hairline dark metal rail and a generous warm white mat. A single pale, very low-contrast grey-beige fine-line sketch occupies the inner tall rectangular panel. The details are indistinct. Infer quiet, faint organic contour drawings with layered arcs, delicate verticals and a pale diagonal mesh pattern, muted warm grey ink on light cotton paper, similar to the visible fine lines. Restrained, soft and nearly monochrome, no strong central feature. No black graphic motif, people, text, signature, labels, wall or furniture.",
+  "file": "references/U006/generated/U006-01.png",
+  "note": "按实拍的窄竖框、白色衬纸和灰调线稿补全画芯。原画题材不清，画面仅用于比对明暗和比例。",
+  "method": "内置 ImageGen",
+  "sha256": "821ff573ce9edc3ec6050efd2e8d22d559b16d0b2d258d4a17c7e00eef623dfa",
+  "inputSHA256": [
+    "4a0cdc48864d4e62d6c5e8b180371d3f7fa9a6757fc3f928c6254d8d857a0f4c"
+  ]
+}

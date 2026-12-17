@@ -1,0 +1,77 @@
+{
+  "id": "G006",
+  "room": "玄关",
+  "name": "烟紫玻璃瓶与白花",
+  "category": "装饰",
+  "quantity": "1 套",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "黑矮柜上白色杯形花朵与细颈瓶。阅读角书架另有相近摆件，可共用瓶型",
+  "material": "深紫半透明玻璃、乳白花瓣与绿茎",
+  "scale": "对比矮柜台面宽度和画框边长",
+  "method": "瓶身旋转成形，花苞与花茎实例化",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 2,
+      "box": [
+        135,
+        418,
+        301,
+        545
+      ],
+      "crop": "references/G006/00m02s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m02s.webp",
+      "sha256": "dfb89b5847e40447e32c79b9ae618188166a528b6cc224a8fedb11d021ddd2f8",
+      "pixels": [
+        181,
+        245
+      ]
+    },
+    {
+      "t": 1,
+      "box": [
+        187,
+        419,
+        355,
+        538
+      ],
+      "crop": "references/G006/00m01s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m01s-入户第一眼.jpg",
+      "sha256": "847f2f95b30456b62341acf4c472d7e414a852d4845b8092109aafd7d8010c49",
+      "pixels": [
+        183,
+        229
+      ]
+    },
+    {
+      "t": 0,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m00s.webp"
+    },
+    {
+      "t": 3,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m03s.webp"
+    },
+    {
+      "t": 4,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m04s-健身区与镜墙.jpg"
+    }
+  ],
+  "role": "主件",
+  "brief": "烟紫细颈玻璃瓶，浅色杯状花瓣错落舒展",
+  "generated": {
+    "file": "references/G006/generated/G006-01.png",
+    "note": "依两张玄关正面原片保留烟紫色短颈玻璃瓶与白色杯形花冠，瓶背轮廓、花茎交叠和叶片角度为推定。",
+    "pixels": [
+      1136,
+      1385
+    ],
+    "inputs": [
+      "references/G006/00m02s.png",
+      "references/G006/00m01s.png"
+    ]
+  },
+  "model": "assets/玄关/G006/asset.json"
+}

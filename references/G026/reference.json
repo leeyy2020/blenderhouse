@@ -1,0 +1,68 @@
+{
+  "id": "G026",
+  "room": "餐厨",
+  "name": "通顶厨房高柜与吊柜",
+  "category": "家具",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "烹饪墙左侧通顶高柜内嵌黑色电器，右侧吊柜分上下两排。下柜局部有金属横拉手",
+  "material": "奶白色哑光柜门，窄缝、细拉手",
+  "scale": "以嵌入电器宽度和排烟机高度对齐柜门缝",
+  "method": "Blender 按模块分板及留电器空位",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 8,
+      "box": [
+        84,
+        207,
+        1000,
+        519
+      ],
+      "crop": "references/G026/00m08s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m08s-岛台与餐桌.jpg",
+      "sha256": "086d54378dc21c4ee4d7210e2b5d08546038cf8a2c83542a742cf3a7736fb919",
+      "pixels": [
+        990,
+        600
+      ]
+    },
+    {
+      "t": 9,
+      "box": [
+        109,
+        221,
+        571,
+        519
+      ],
+      "crop": "references/G026/00m09s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m09s.webp",
+      "sha256": "da3e64e463e246bfd72c29a0e286618001074cccc5e295238b83317a48dc6494",
+      "pixels": [
+        500,
+        573
+      ]
+    }
+  ],
+  "role": "主件",
+  "brief": "通顶高柜接双排吊柜，保留黑色厨电的嵌入开口",
+  "parts": [
+    "G029"
+  ],
+  "generated": {
+    "file": "references/G026/generated/G026-01.png",
+    "note": "据烹饪墙两帧补全高柜与吊柜，保留厨电开口。操作台下方分板、柜底和画面以外的收口为推定。",
+    "pixels": [
+      1612,
+      976
+    ],
+    "inputs": [
+      "references/G026/00m08s.png",
+      "references/G026/00m09s.png"
+    ]
+  },
+  "model": "assets/餐厨/G026/asset.json"
+}

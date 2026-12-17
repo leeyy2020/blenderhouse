@@ -1,0 +1,141 @@
+{
+  "id": "B005",
+  "room": "地下客厅",
+  "name": "八瓣雏菊坐垫",
+  "category": "软装",
+  "quantity": "1 只",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "地毯靠黑色边几的一侧，八片圆鼓花瓣围着下陷的浅黄花心。不同镜头可见位置略变。",
+  "material": "象牙白短绒，淡黄绒面花心",
+  "scale": "俯拍与地毯短边比较直径，侧面按直径折算厚度",
+  "method": "八瓣径向阵列，软体雕刻与绒毛材质",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 52,
+      "box": [
+        194,
+        801,
+        515,
+        968
+      ],
+      "crop": "references/B005/00m52s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+      "sha256": "991962f29c642d913350dc54ced18eea09f39efc55af2ad2cfcb67ea2509ab7f",
+      "pixels": [
+        348,
+        322
+      ]
+    },
+    {
+      "t": 40,
+      "box": [
+        501,
+        538,
+        722,
+        657
+      ],
+      "crop": "references/B005/00m40s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m40s-从高处俯看客厅.jpg",
+      "sha256": "cefc460bd2a0f8ef0745f7d76810d6a3290dba9b8649f527316efb009c743562",
+      "pixels": [
+        239,
+        230
+      ]
+    },
+    {
+      "t": 48,
+      "box": [
+        165,
+        568,
+        992,
+        847
+      ],
+      "crop": "references/B005/00m48s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m48s.webp",
+      "sha256": "4b0d38a9f8c52c4a62b112600f33ed565ac294f984847c83e124ec064fe7a690",
+      "pixels": [
+        894,
+        537
+      ]
+    },
+    {
+      "t": 66,
+      "box": [
+        309,
+        289,
+        598,
+        390
+      ],
+      "crop": "references/B005/01m06s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m06s.webp",
+      "sha256": "34523eec833bceff893b8775e45eb748db982a7ecc01670d5c27c7f278056f07",
+      "pixels": [
+        313,
+        195
+      ]
+    },
+    {
+      "t": 33,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp"
+    },
+    {
+      "t": 34,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg"
+    },
+    {
+      "t": 39,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m39s.webp"
+    },
+    {
+      "t": 41,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m41s.webp"
+    },
+    {
+      "t": 45,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m45s.webp"
+    },
+    {
+      "t": 49,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m49s.webp"
+    },
+    {
+      "t": 50,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m50s.webp"
+    },
+    {
+      "t": 53,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m53s.webp"
+    },
+    {
+      "t": 65,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m05s.webp"
+    },
+    {
+      "t": 83,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m23s.webp"
+    },
+    {
+      "t": 84,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m24s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "按俯拍还原八片饱满花瓣，侧视核对坐垫厚度和浅黄花心的下陷程度。",
+  "generated": {
+    "file": "references/B005/generated/B005-01.png",
+    "note": "按俯拍核对八片花瓣，结合侧视还原花心凹陷与白色短绒。背面缝法和内部填充量为推定。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/B005/00m40s.png",
+      "references/B005/00m52s.png",
+      "references/B005/01m06s.png"
+    ]
+  }
+}

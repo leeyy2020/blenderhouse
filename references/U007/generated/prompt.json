@@ -1,0 +1,14 @@
+{
+  "id": "U007",
+  "paths": [
+    "references/U007/01m58s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1, a small crop from a bedside table, is the single reference. Reconstruct only the little ivory ceramic vase WITH its subtle spray of decorative pale off-white flower stems as a single bedside arrangement. Camera at vessel height, very slightly from above and left. This is a minimalist, flattened semi-circular flask silhouette viewed on its broad side. Smooth matte ceramic, quiet warm ivory, wide flat foot with softly curving shoulders which rise into a short narrow tapered neck and a tiny mouth. Height of the vessel is slightly less than its width. A few delicate, sparse warm-white petals on thin gently curving stems come out of the neck, reaching upward and principally toward the left, just as pictured. The vase occupies the lower half of the arrangement. Natural rounded irregular petals, subtle studio highlights and believable ceramic thickness. No tabletop, outlet, dark wall, electronic device or bedding. Do not add foliage in other colors.",
+  "file": "references/U007/generated/U007-01.png",
+  "note": "依照床头柜上的半圆瓶腹和向左散开的浅色花枝补全。花数、花瓣轮廓、瓶颈和侧面厚度根据小幅原片推定。",
+  "method": "内置 ImageGen",
+  "sha256": "e456070250c35cb1bbce64ed0df84e0e5c96380c67474bfa713cc18f813955d3",
+  "inputSHA256": [
+    "031656732c177fa7cf15fc3b4c30afd75ced6480e6ff9832d36a1a67be84efde"
+  ]
+}

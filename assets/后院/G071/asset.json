@@ -1,0 +1,31 @@
+{
+  "id": "G071",
+  "name": "院门旁细杆落地灯",
+  "room": "后院",
+  "parts": {},
+  "objects": 9,
+  "vertices": 6944,
+  "size": [
+    0.288,
+    0.288,
+    0.894
+  ],
+  "minimum": [
+    -0.144,
+    -0.144,
+    0.0
+  ],
+  "maximum": [
+    0.144,
+    0.144,
+    0.894
+  ],
+  "azimuth": 29,
+  "elevation": 16,
+  "folder": "assets/后院/G071",
+  "model": "G071.glb",
+  "source": "G071.blend",
+  "notes": "浅色梯形竖条罩、细杆与黑色方底，功能待核",
+  "ref": "references/G071/generated/G071-01.png",
+  "quantity": "1 盏"
+}

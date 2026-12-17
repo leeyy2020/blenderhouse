@@ -1,0 +1,116 @@
+{
+  "id": "G047",
+  "room": "餐厨",
+  "name": "后院黑框推拉玻璃门",
+  "category": "建筑",
+  "quantity": "1 樘",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "厨房窗右侧通往木平台，内侧可见细竖框、暗拉手、银色锁件与低门槛。第 24 秒从院内回看同一处",
+  "material": "黑色金属型材、透明玻璃",
+  "scale": "对照柱边、门槛和院门相对位置，校验窗间墙宽",
+  "method": "Blender 分扇建框、轨道与有厚度玻璃",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 12,
+      "box": [
+        75,
+        299,
+        542,
+        663
+      ],
+      "crop": "references/G047/00m12s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m12s-餐桌、院门与楼梯.jpg",
+      "sha256": "ddeef240d93d51137a545bf486039397a4251fbd02d9fc12c7707590c0a59d7b",
+      "pixels": [
+        505,
+        699
+      ]
+    },
+    {
+      "t": 14,
+      "box": [
+        304,
+        340,
+        976,
+        721
+      ],
+      "crop": "references/G047/00m14s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m14s.webp",
+      "sha256": "a7010a041af02d8b24fda1b979affada0d7c911f5fc653429fa253b1572335a1",
+      "pixels": [
+        727,
+        733
+      ]
+    },
+    {
+      "t": 24,
+      "box": [
+        677,
+        237,
+        1000,
+        668
+      ],
+      "crop": "references/G047/00m24s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m24s-洗手台与平台高差.jpg",
+      "sha256": "e7761e7246698675461cf8e78df049dd500b7f498d3d5a22a265c17ac78a7952",
+      "pixels": [
+        349,
+        828
+      ]
+    },
+    {
+      "t": 80,
+      "box": [
+        477,
+        0,
+        576,
+        453
+      ],
+      "crop": "references/G047/01m20s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m20s.webp",
+      "sha256": "04cd6ce89dd06c0f803e0eae568eda3ce7a22d6a8ebfc8f59314c0dbd08e8ee4",
+      "pixels": [
+        108,
+        870
+      ]
+    },
+    {
+      "t": 10,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp"
+    },
+    {
+      "t": 11,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m11s.webp"
+    },
+    {
+      "t": 13,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m13s.webp"
+    },
+    {
+      "t": 129,
+      "file": "villa-concept/方案A/原片参考/关键视图/02m09s-窗与玻璃门并排.jpg"
+    },
+    {
+      "t": 141,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m21s.webp"
+    },
+    {
+      "t": 142,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m22s.webp"
+    },
+    {
+      "t": 143,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m23s.webp"
+    },
+    {
+      "t": 144,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m24s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "门框、低门槛与院外木平台共同限定通行边界"
+}

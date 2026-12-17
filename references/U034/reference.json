@@ -1,0 +1,72 @@
+{
+  "id": "U034",
+  "room": "主卫",
+  "name": "窗前垂直百叶帘",
+  "category": "软装",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "浴缸后通长竖叶，中央留窄缝，靠外透冷光，顶部有暖色线光",
+  "material": "乳白半透竖叶",
+  "scale": "用窗墙净宽和可见折片节距估算叶宽",
+  "method": "几何节点阵列，旋转叶片控制透光",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 101,
+      "box": [
+        0,
+        152,
+        846,
+        651
+      ],
+      "crop": "references/U034/01m41s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m41s.webp",
+      "sha256": "0f2b442740eb27c5fed92ba708cd09102310a3e620c0ee9adc2d23bb4220c95c",
+      "pixels": [
+        914,
+        959
+      ]
+    },
+    {
+      "t": 95,
+      "box": [
+        80,
+        264,
+        690,
+        590
+      ],
+      "crop": "references/U034/01m35s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m35s.webp",
+      "sha256": "cd610bc963736e2e15f12c54257aea39080ce43bc2c3aa9de67fb932cdb9a170",
+      "pixels": [
+        660,
+        627
+      ]
+    },
+    {
+      "t": 93,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m33s-从门口看浴室.jpg"
+    },
+    {
+      "t": 102,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m42s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "复原通长乳白竖叶帘与中央透光窄缝，叶片角度可调。",
+  "generated": {
+    "file": "references/U034/generated/U034-01.png",
+    "note": "按实拍竖向百叶的细密节距和中央窄缝还原整组帘。原片未露完整轨道和下缘，叶片数量与开合角度为推定。",
+    "pixels": [
+      1312,
+      1199
+    ],
+    "inputs": [
+      "references/U034/01m41s.png",
+      "references/U034/01m35s.png"
+    ]
+  }
+}

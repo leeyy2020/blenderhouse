@@ -1,0 +1,33 @@
+{
+  "id": "G003",
+  "name": "双列通顶玄关柜",
+  "room": "玄关",
+  "parts": {
+    "G004": 4
+  },
+  "objects": 23,
+  "vertices": 3264,
+  "size": [
+    1.38,
+    0.4,
+    2.68
+  ],
+  "minimum": [
+    -0.69,
+    -0.2,
+    0.0
+  ],
+  "maximum": [
+    0.69,
+    0.2,
+    2.68
+  ],
+  "azimuth": -22,
+  "elevation": 8,
+  "folder": "assets/玄关/G003",
+  "model": "G003.glb",
+  "source": "G003.blend",
+  "notes": "两列无拉手门板，横向凹槽与左侧矮柜等高",
+  "ref": "references/G003/generated/G003-01.png",
+  "quantity": "1 组"
+}

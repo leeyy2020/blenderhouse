@@ -1,0 +1,18 @@
+{
+  "id": "G064",
+  "paths": [
+    "references/G064/00m15s.png",
+    "references/G064/00m20s.png",
+    "references/G064/00m16s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One compact round black outdoor bistro table shown bare in a three-quarter view a little above the top. All three references are different angles on this same circular table. Preserve its thin, flat, plain satin graphite tabletop with a slim dark rim. A single central open pedestal formed by many evenly spaced thin round vertical black steel rods around two circular metal rings. The pedestal tapers gently in towards its upper end and flares slightly wider at the floor ring, giving the subtle fluted silhouette in the reference. Through the gaps, the opposite rods should be visible and remaining holes transparent. Bottom ring approximately half the diameter of the tabletop, total table height about 0.88 times the diameter. Do not reconstruct any rod belonging to the surrounding chairs. No chairs, planter, fruit, drinks, umbrella, solid plinth, extra legs or decoration.",
+  "file": "references/G064/generated/G064-01.png",
+  "note": "根据三张伞下实拍保留深灰薄圆桌面与黑色细杆底座。移除餐椅和桌面陈设，杆件总数、环口直径及连接方式为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "34017af3b732b9a477bcdf1f447cf005473ff67dea0b46a919d2012e614e829a",
+  "inputSHA256": [
+    "c1192ed17f06923b7f19826f41521f20ef46047c500e25b9a4f6837c893005bb",
+    "9a420b10ef030f5b1e8086acbb46598513be7c90203ad61598a7992ae2899cac",
+    "3b18cbbf85655520b97c1520acf3d6109acdc58deed0ed8c581b41b5e5241bb4"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "G064",
+  "room": "后院",
+  "name": "黑色格栅脚圆桌",
+  "category": "家具",
+  "quantity": "1 张",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "位于遮阳伞下浅色铺地，薄圆桌面下为束腰竖杆底座，桌面摆设随镜头改变",
+  "material": "深灰平滑桌面、黑色金属细杆",
+  "scale": "按三把折叠椅宽度和座高比较",
+  "method": "旋转桌面与圆环阵列杆件",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 15,
+      "box": [
+        266,
+        584,
+        424,
+        669
+      ],
+      "crop": "references/G064/00m15s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m15s.webp",
+      "sha256": "54b166614af7f73f93672ec70506f0afcd4991fe4cbad46b3598068c737e57dd",
+      "pixels": [
+        171,
+        164
+      ]
+    },
+    {
+      "t": 20,
+      "box": [
+        331,
+        577,
+        498,
+        671
+      ],
+      "crop": "references/G064/00m20s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m20s.webp",
+      "sha256": "7c630a885bf43ca675c15b4dbeda577778d2792bd386956ba3b39517c2c9e339",
+      "pixels": [
+        181,
+        182
+      ]
+    },
+    {
+      "t": 16,
+      "box": [
+        35,
+        586,
+        216,
+        682
+      ],
+      "crop": "references/G064/00m16s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m16s-院门与铺地分界.jpg",
+      "sha256": "47dc86055ab59bc23b7b2af5a08680f44d37f23addbc887fcc9bd69ef8db082c",
+      "pixels": [
+        197,
+        185
+      ]
+    },
+    {
+      "t": 21,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m21s-遮阳伞下的座位.jpg"
+    }
+  ],
+  "role": "主件",
+  "brief": "薄圆桌面与束腰竖杆底座",
+  "parts": [
+    "G067"
+  ],
+  "generated": {
+    "file": "references/G064/generated/G064-01.png",
+    "note": "根据三张伞下实拍保留深灰薄圆桌面与黑色细杆底座。移除餐椅和桌面陈设，杆件总数、环口直径及连接方式为推定。",
+    "pixels": [
+      1316,
+      1195
+    ],
+    "inputs": [
+      "references/G064/00m15s.png",
+      "references/G064/00m20s.png",
+      "references/G064/00m16s.png"
+    ]
+  },
+  "model": "assets/后院/G064/asset.json"
+}

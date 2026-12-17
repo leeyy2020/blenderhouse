@@ -1,0 +1,85 @@
+{
+  "id": "U017",
+  "room": "衣帽间",
+  "name": "拱顶移动穿衣镜",
+  "category": "家具",
+  "quantity": "1 面",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "立在主卫门与家政通道之间，两侧有转轴支杆，底座带滚轮。镜中门扇和床为反射",
+  "material": "银色细金属架、拱顶镜面",
+  "scale": "用主卫门框高度和镜底脚轮到顶弧距离校正",
+  "method": "圆弧镜片、转轴和脚轮分件，真实反射",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 112,
+      "box": [
+        58,
+        389,
+        318,
+        838
+      ],
+      "crop": "references/U017/01m52s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m52s.webp",
+      "sha256": "b842997736b9e21e87574ede2ce4edc762715f6a967fc1b0220b16d481769dd3",
+      "pixels": [
+        282,
+        863
+      ]
+    },
+    {
+      "t": 89,
+      "box": [
+        239,
+        321,
+        475,
+        664
+      ],
+      "crop": "references/U017/01m29s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m29s-衣帽间旁的玻璃门.jpg",
+      "sha256": "60fcf57238b04ef2e02bac71c7b40780ad2299ba0a81b89c01cff1f2d1e82def",
+      "pixels": [
+        255,
+        659
+      ]
+    },
+    {
+      "t": 88,
+      "box": [
+        671,
+        315,
+        911,
+        633
+      ],
+      "crop": "references/U017/01m28s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m28s.webp",
+      "sha256": "a0271ced9ac07fbcfda436a320fe895f69f5f08d7aa1708d776ac1b43a159db9",
+      "pixels": [
+        260,
+        612
+      ]
+    },
+    {
+      "t": 111,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m51s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "突出拱顶轮廓、细银色双支柱、转轴与滚轮，镜中倒影不单独建模。",
+  "generated": {
+    "file": "references/U017/generated/U017-01.png",
+    "note": "依据拱顶镜轮廓、两侧支杆和底座复原单体，保留极薄银框。右脚及脚轮间距按对称推定，镜面去除原房间倒影。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/U017/01m52s.png",
+      "references/U017/01m29s.png",
+      "references/U017/01m28s.png"
+    ]
+  }
+}

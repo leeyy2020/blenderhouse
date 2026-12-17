@@ -1,0 +1,104 @@
+{
+  "id": "B038",
+  "room": "琴角",
+  "name": "黑罩暖光蘑菇灯",
+  "category": "灯具",
+  "quantity": "1 盏",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "放在梯段下的白色石台上，半球灯罩顶有小圆钮，锥形灯柱通体透暖光。",
+  "material": "黑色亮面圆罩、琥珀黄色灯柱",
+  "scale": "按石台立面高度和一旁黑色箱体估算灯高",
+  "method": "剖面旋转成型，分离灯罩、透光灯柱与局部光源",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 43,
+      "box": [
+        283,
+        570,
+        384,
+        646
+      ],
+      "crop": "references/B038/00m43s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m43s.webp",
+      "sha256": "71fac8a6c084090df64a85fbec76a59edfa7c837e336b7fa6c1e705847f84809",
+      "pixels": [
+        110,
+        147
+      ]
+    },
+    {
+      "t": 61,
+      "box": [
+        19,
+        171,
+        161,
+        274
+      ],
+      "crop": "references/B038/01m01s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m01s.webp",
+      "sha256": "9ff43750c8431ef2373f0787a1c623f4cbd161195d8cdfe0cd4834fff9cfadd2",
+      "pixels": [
+        154,
+        199
+      ]
+    },
+    {
+      "t": 42,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m42s.webp"
+    },
+    {
+      "t": 44,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m44s.webp"
+    },
+    {
+      "t": 45,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m45s.webp"
+    },
+    {
+      "t": 46,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m46s.webp"
+    },
+    {
+      "t": 47,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m47s.webp"
+    },
+    {
+      "t": 48,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m48s.webp"
+    },
+    {
+      "t": 49,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m49s.webp"
+    },
+    {
+      "t": 50,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m50s.webp"
+    },
+    {
+      "t": 51,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m51s.webp"
+    },
+    {
+      "t": 52,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg"
+    }
+  ],
+  "role": "主件",
+  "brief": "用石台高度校准蘑菇灯比例，分建黑色半球罩与透暖光的圆锥灯柱。",
+  "generated": {
+    "file": "references/B038/generated/B038-01.png",
+    "note": "半球黑罩、顶部圆钮与琥珀色锥形灯柱以实拍为准。琴颈挡住的灯罩边缘按旋转对称补全，灯柱透光度为推定。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/B038/00m43s.png",
+      "references/B038/01m01s.png"
+    ]
+  }
+}

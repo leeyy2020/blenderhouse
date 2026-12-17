@@ -1,0 +1,72 @@
+{
+  "id": "U019",
+  "room": "衣帽间",
+  "name": "浴室外斑马纹地垫",
+  "category": "软装",
+  "quantity": "1 块",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "主卫门轨外侧，靠衣柜端。前段镜头未铺，后段出现，保留独立可隐藏物件",
+  "material": "黑底白色弯曲条纹、短绒",
+  "scale": "对照推拉门开启侧净宽和轨道长度",
+  "method": "低绒地垫与可替换条纹贴图",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 113,
+      "box": [
+        539,
+        659,
+        892,
+        747
+      ],
+      "crop": "references/U019/01m53s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m53s.webp",
+      "sha256": "d6f0f4178331d6504c7e8867c63ac8490f90d58f0d8fa61aec06bbc4c16c052b",
+      "pixels": [
+        382,
+        170
+      ]
+    },
+    {
+      "t": 105,
+      "box": [
+        383,
+        604,
+        606,
+        652
+      ],
+      "crop": "references/U019/01m45s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m45s.webp",
+      "sha256": "91591b74bdd92b4b0f60415089d24ec6e55fe682a9c6e61200369d14d6dab442",
+      "pixels": [
+        242,
+        93
+      ]
+    },
+    {
+      "t": 106,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m46s-从浴室回望床区.jpg"
+    },
+    {
+      "t": 114,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m54s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "复原黑白斑马纹、毛边和短绒，分镜间铺设状态有变化，可独立隐藏。",
+  "generated": {
+    "file": "references/U019/generated/U019-01.png",
+    "note": "原片斑马纹地垫按完整长方形俯视展开，黑底和白色弯纹据实拍。被门框和软凳挡住的角与图案走向为推定。",
+    "pixels": [
+      1560,
+      1008
+    ],
+    "inputs": [
+      "references/U019/01m53s.png",
+      "references/U019/01m45s.png"
+    ]
+  }
+}

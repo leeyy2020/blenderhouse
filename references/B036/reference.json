@@ -1,0 +1,93 @@
+{
+  "id": "B036",
+  "room": "琴角",
+  "name": "独立谱架与翻开乐谱",
+  "category": "设备",
+  "quantity": "1 套",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "吉他旁的圆角薄底座上立一根伸缩杆，倾斜托板上摊开白纸乐谱。与电钢琴自带谱板分开。",
+  "material": "深色杆、银色接环、棕色托板、白纸",
+  "scale": "以旁边吉他的总高及琴身宽度校托板",
+  "method": "分建底板和伸缩杆，谱纸曲面微翘",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 43,
+      "box": [
+        138,
+        557,
+        319,
+        745
+      ],
+      "crop": "references/B036/00m43s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m43s.webp",
+      "sha256": "71fac8a6c084090df64a85fbec76a59edfa7c837e336b7fa6c1e705847f84809",
+      "pixels": [
+        196,
+        362
+      ]
+    },
+    {
+      "t": 52,
+      "box": [
+        717,
+        545,
+        812,
+        647
+      ],
+      "crop": "references/B036/00m52s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg",
+      "sha256": "991962f29c642d913350dc54ced18eea09f39efc55af2ad2cfcb67ea2509ab7f",
+      "pixels": [
+        103,
+        197
+      ]
+    },
+    {
+      "t": 42,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m42s.webp"
+    },
+    {
+      "t": 44,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m44s.webp"
+    },
+    {
+      "t": 45,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m45s.webp"
+    },
+    {
+      "t": 46,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m46s.webp"
+    },
+    {
+      "t": 47,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m47s.webp"
+    },
+    {
+      "t": 51,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m51s.webp"
+    },
+    {
+      "t": 53,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m53s.webp"
+    },
+    {
+      "t": 54,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp"
+    },
+    {
+      "t": 55,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m55s.webp"
+    },
+    {
+      "t": 60,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m00s.webp"
+    }
+  ],
+  "parent": "B034",
+  "role": "随件",
+  "brief": "旁置独立谱架，保留细杆、圆角底座和倾斜的谱页轮廓。"
+}

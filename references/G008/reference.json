@@ -1,0 +1,86 @@
+{
+  "id": "G008",
+  "room": "玄关",
+  "name": "圆拱软包换鞋凳",
+  "category": "家具",
+  "quantity": "1 张",
+  "priority": "A",
+  "evidence": "多视角推定",
+  "notes": "靠镜墙入口放置，侧面是圆润拱形，镜中可见重复轮廓。用途据位置推定",
+  "material": "奶白色织物质感、圆角厚腿",
+  "scale": "比对同平面门框、地砖缝与镜底收口",
+  "method": "细分曲面塑形，补织物法线",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 4,
+      "box": [
+        88,
+        742,
+        333,
+        965
+      ],
+      "crop": "references/G008/00m04s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m04s-健身区与镜墙.jpg",
+      "sha256": "0ac57da81f74672aa1605ba86d154a8e75024a085fc56382e6eb2b17c9a602ce",
+      "pixels": [
+        265,
+        429
+      ]
+    },
+    {
+      "t": 3,
+      "box": [
+        179,
+        700,
+        384,
+        859
+      ],
+      "crop": "references/G008/00m03s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m03s.webp",
+      "sha256": "c860fab66377e0917505d66a38be507d345cfb8b45e833748e7cdb2a1deef228",
+      "pixels": [
+        222,
+        306
+      ]
+    },
+    {
+      "t": 138,
+      "box": [
+        390,
+        499,
+        477,
+        553
+      ],
+      "crop": "references/G008/02m18s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp",
+      "sha256": "805db52db1147b6789515d1c28a78ddfd578acf62ef83955c67dca50f18affc4",
+      "pixels": [
+        95,
+        104
+      ]
+    },
+    {
+      "t": 5,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m05s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "圆拱软包凳与厚圆腿，镜像可辅助判断后侧",
+  "generated": {
+    "file": "references/G008/generated/G008-01.png",
+    "note": "按第 4 秒与反向机位还原拱形缺口、圆腿与连续白色软包，避开左侧镜像。后腿、坐面进深及底部结构为推定。",
+    "pixels": [
+      1536,
+      1024
+    ],
+    "inputs": [
+      "references/G008/00m04s.png",
+      "references/G008/00m03s.png",
+      "references/G008/02m18s.png"
+    ]
+  },
+  "model": "assets/玄关/G008/asset.json"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "B060",
+  "room": "储物间",
+  "name": "双层悬挑储物搁板",
+  "category": "家具",
+  "quantity": "2 层",
+  "priority": "B",
+  "evidence": "方案补绘",
+  "notes": "补绘图右墙的两块通长搁板，下部预留大箱及矮凳空间。",
+  "material": "浅米白色板材",
+  "scale": "按补绘柜墙与储物箱的比例暂定，进深待核",
+  "method": "等厚板件倒角，层距可调",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": "J17",
+      "box": [
+        489,
+        326,
+        1000,
+        698
+      ],
+      "crop": "references/B060/design-J17.png",
+      "file": "villa-concept/方案A/原片层级校准稿/17-夹层下储物间.jpg",
+      "sha256": "dca91ab796055ce10cd33e40f4622983909a308051d42a1dd9b8ca81fd1f623b",
+      "pixels": [
+        555,
+        539
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "双层搁板只在补绘图出现，待确认储物间内部布局。"
+}

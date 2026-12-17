@@ -1,0 +1,18 @@
+{
+  "id": "B001",
+  "paths": [
+    "references/B001/00m34s.png",
+    "references/B001/00m52s.png",
+    "references/B001/00m40s.png"
+  ],
+  "prompt": "Use case product-mockup. Make a standalone, photoreal single-object product photograph to guide later 3D modeling of a real residence. Use the attached crops of one object as reference images. Respect the visible proportions and details, infer only missing surfaces conservatively. Keep the entire object visible with an even 8–10% clear margin on all sides, centered in a square composition. Use a long-lens, low distortion studio perspective and broad neutral diffuse lighting with readable material and form. Return one isolated object on genuine transparent alpha, with no studio floor or cast shadow. No labels, added props, surroundings, text, watermarks, multiple views or contact sheet. Image 1 is the principal source for the three upholstered modules, image 2 documents the arm construction, image 3 documents the seams from overhead. Reconstruct only the freestanding straight three-seat modular sofa, in a front three-quarter product view from a little above seated eye level. Like image 1 the right arm of the couch is slightly farther away. All three equal-width sections have low plump subtly reclined backs with the same horizontal stitched seam, broad seats rolling directly down into deep boxy front panels with thin matching piping halfway down, a short recessed plinth under each section almost touching the floor. Preserve the warm ivory fine matte short-pile upholstery and soft, restrained compression marks. A slender, low, softly rounded integrated arm at each end slopes gently downward toward the seat front, matching the exposed end at right. The left edge is obscured in the photo, infer it from the right. Keep the long and low silhouette, straight-on alignment of all three modules. Remove the zebra pillow, loose cushions, game controller, flowers, plant, side tables, rug and room completely. No chaise, buttons, loose seat pads, visible wooden feet or extra seams.",
+  "file": "references/B001/generated/B001-01.png",
+  "note": "参考三段坐包和细滚边补出被枝叶挡住的左扶手。左右对称、靠背分缝和底座厚度属于推定，抱枕另列。",
+  "method": "内置 ImageGen",
+  "sha256": "0fcd7af3ab2192ce6990c2c48d496d9796d2ab6cca8c5ff258efb15459e39bbe",
+  "inputSHA256": [
+    "7f49fa9b6555e138c542e0479cc888c70c677d325a294115a9cc64099ab4f82d",
+    "667a957396b3cf8c9ebf7226dcaf61205f0112f2b8b7dc5bbc7d3d9127c6f83c",
+    "837daab9d9220387c7522fd9b61e95054ad37ea1f2653bb76d63140d4696630a"
+  ]
+}

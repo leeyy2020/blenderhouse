@@ -1,0 +1,56 @@
+{
+  "id": "G001",
+  "room": "玄关",
+  "name": "深色入户门及门框",
+  "category": "建筑",
+  "quantity": "1 樘",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "开门时可见深色门扇、灰色侧边及门框锁孔，门扇全宽待核",
+  "material": "近黑哑光门面，银灰金属包边",
+  "scale": "比对门边锁舌、门锁面板与入户净高",
+  "method": "Blender 分建门扇、门框和包边",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 0,
+      "box": [
+        334,
+        0,
+        1000,
+        998
+      ],
+      "crop": "references/G001/00m00s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m00s.webp",
+      "sha256": "c1b7b87e2b0d663ebf1ce0c04b1f7ef7465952023ebc1e8a655257f99086ef7b",
+      "pixels": [
+        720,
+        1917
+      ]
+    },
+    {
+      "t": 3,
+      "box": [
+        0,
+        206,
+        171,
+        955
+      ],
+      "crop": "references/G001/00m03s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m03s.webp",
+      "sha256": "c860fab66377e0917505d66a38be507d345cfb8b45e833748e7cdb2a1deef228",
+      "pixels": [
+        185,
+        1439
+      ]
+    },
+    {
+      "t": 1,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m01s-入户第一眼.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "用门框和门扇确定入口位置"
+}

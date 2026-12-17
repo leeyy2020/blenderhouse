@@ -1,0 +1,84 @@
+{
+  "id": "U047",
+  "room": "主卫",
+  "name": "黑色 S 形梳妆椅",
+  "category": "家具",
+  "quantity": "1 把",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "靠台盆，弧形椅背、坐面和下翻宽底座连续成型，侧影呈反向弯折",
+  "material": "黑色半哑光曲面",
+  "scale": "以台面高度与座面净空校正曲率和宽度",
+  "method": "按两侧视角建立截面曲线，放样加厚与细分",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 105,
+      "box": [
+        516,
+        581,
+        986,
+        967
+      ],
+      "crop": "references/U047/01m45s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m45s.webp",
+      "sha256": "91591b74bdd92b4b0f60415089d24ec6e55fe682a9c6e61200369d14d6dab442",
+      "pixels": [
+        508,
+        742
+      ]
+    },
+    {
+      "t": 93,
+      "box": [
+        271,
+        564,
+        570,
+        795
+      ],
+      "crop": "references/U047/01m33s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m33s-从门口看浴室.jpg",
+      "sha256": "d1bffb50e8c970bf4e5d6981e1d53ad273078b3836c7b2471bb481920df46f14",
+      "pixels": [
+        324,
+        445
+      ]
+    },
+    {
+      "t": 106,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m46s-从浴室回望床区.jpg"
+    },
+    {
+      "t": 107,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m47s.webp"
+    },
+    {
+      "t": 92,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m32s.webp"
+    },
+    {
+      "t": 95,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m35s.webp"
+    },
+    {
+      "t": 104,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m44s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "按左右侧视角校正黑色 S 形连续曲面，保留弧形靠背、薄座面和宽底脚。",
+  "generated": {
+    "file": "references/U047/generated/U047-01.png",
+    "note": "参考左右侧影补全被台盆柜遮挡的前弯和底脚。曲面厚度与弯折半径待核。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/U047/01m45s.png",
+      "references/U047/01m33s.png"
+    ]
+  }
+}

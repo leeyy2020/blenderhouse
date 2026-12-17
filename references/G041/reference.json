@@ -1,0 +1,68 @@
+{
+  "id": "G041",
+  "room": "餐厨",
+  "name": "台式咖啡机",
+  "category": "电器",
+  "quantity": "1 台",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "咖啡龛左侧，斜屏、突出冲煮头和接水盘分层，机侧可见细管",
+  "material": "浅色机身、深色屏与金属托盘",
+  "scale": "以壁龛台面宽及杯架高度核对",
+  "method": "硬表面分件与细金属管",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 135,
+      "box": [
+        562,
+        433,
+        654,
+        494
+      ],
+      "crop": "references/G041/02m15s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m15s.webp",
+      "sha256": "dbd1ccb9fa26f0a98f7ef4eaddf91cb8cddf793ba2026f83be55c6493df7fbac",
+      "pixels": [
+        101,
+        118
+      ]
+    },
+    {
+      "t": 137,
+      "box": [
+        212,
+        431,
+        295,
+        492
+      ],
+      "crop": "references/G041/02m17s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/02m17s-沿餐桌向内看.jpg",
+      "sha256": "a5b42a52d6a0e3448b4edbb69ce2c06cfa61819618736b31e76310ab4edc6d5a",
+      "pixels": [
+        91,
+        118
+      ]
+    },
+    {
+      "t": 6,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m06s.webp"
+    },
+    {
+      "t": 7,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m07s.webp"
+    },
+    {
+      "t": 136,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m16s.webp"
+    },
+    {
+      "t": 138,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "咖啡柜台面左端预留电器位置"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "U059",
+  "room": "家政间",
+  "name": "通顶收纳柜",
+  "category": "家具",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "方案补绘",
+  "notes": "补绘图内端高柜，单侧竖缝带细黑拉手，朝向与柜深待核",
+  "material": "暖白平板、细黑五金",
+  "scale": "按台面与吊顶的比例确定柜体尺寸",
+  "method": "参数化板件和拉手",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": "J16",
+      "box": [
+        287,
+        209,
+        543,
+        721
+      ],
+      "crop": "references/U059/design-J16.png",
+      "file": "villa-concept/方案A/原片层级校准稿/16-套房家政间.jpg",
+      "sha256": "645516ade4929468af61008f8f230e6be8577b68579e389a8e18898db91b57d1",
+      "pixels": [
+        279,
+        743
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "通顶柜仅见于补绘，待确认家政间内部布局。"
+}

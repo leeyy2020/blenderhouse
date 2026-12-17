@@ -1,0 +1,16 @@
+{
+  "id": "G040",
+  "paths": [
+    "references/G040/02m15s.png",
+    "references/G040/02m17s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Reconstruct only the fitted coffee station cabinetry seen in these two nearly frontal images of the same alcove, viewed with a small amount of left side visible. A full tall architectural module wider than a single door, with clean greige matte faces, a wide completely open recess in the upper half, one thin countertop, a quiet plain back panel and shallow jambs. Under the counter, flush cabinet with three simple equal flat handleless vertical doors and a recessed toe space, no legs. A single slim cantilever shelf toward the upper third of the alcove stops short of the right side by roughly one quarter, as the images show. Thin warm linear lighting extends along the underside of the top and bottom of the suspended shelf with soft gradients on the inner back panel. Use the wall trim only as a slim enclosure for the actual unit. Remove coffee machines and all jars, table, flowers, appliances and surroundings. Empty shelf and counter.",
+  "file": "references/G040/generated/G040-01.png",
+  "note": "依壁龛层板和上下两道灯光推定完整柜体。下柜扇数、退脚及柜深待核，台面小电器不随柜补入。",
+  "method": "内置 ImageGen",
+  "sha256": "2b3636a6a3fb4d87d2d8f329b737255ffc76fdc3ad0bcbc5179c5951afe43fcd",
+  "inputSHA256": [
+    "e70a5367a714f54b60a418f773d8c1dd22b4cf52d8631513e9fb8d9ab15d1985",
+    "677d088351ae89225b9054beb600863ff4f0adbf7387632d2074fe41d42b070e"
+  ]
+}

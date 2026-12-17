@@ -1,0 +1,56 @@
+{
+  "id": "U003",
+  "room": "主卧",
+  "name": "床头背板与暗藏灯带",
+  "category": "灯具",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "深色背板高出软包床头，上缘向墙面洗光，靠门侧可见插座。灯带总长待核",
+  "material": "深色半哑光板、暖白间接光",
+  "scale": "按背板上缘高出软包的距离与床头柜宽度估算",
+  "method": "板件倒角，分设灯槽与线形光源",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 118,
+      "box": [
+        267,
+        399,
+        451,
+        494
+      ],
+      "crop": "references/U003/01m58s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m58s-主卧床区.jpg",
+      "sha256": "c465a108c31ae04ec57654a4942762c9352910679d865efd23b79d44ba11cca8",
+      "pixels": [
+        200,
+        183
+      ]
+    },
+    {
+      "t": 91,
+      "box": [
+        881,
+        446,
+        1000,
+        520
+      ],
+      "crop": "references/U003/01m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m31s.webp",
+      "sha256": "69a586c5dc988ef2655baa1623f4bee932be1592666a250ca90961f2c6740304",
+      "pixels": [
+        129,
+        143
+      ]
+    },
+    {
+      "t": 115,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m55s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "深色背板和上缘暖光随床头墙定位，控制灯光照到软包的范围。"
+}

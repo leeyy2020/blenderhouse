@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "B001",
+    "paths": [
+      "references/B001/00m34s.png",
+      "references/B001/00m52s.png",
+      "references/B001/00m40s.png"
+    ],
+    "prompt": "Use case product-mockup. Make a standalone, photoreal single-object product photograph to guide later 3D modeling of a real residence. Use the attached crops of one object as reference images. Respect the visible proportions and details, infer only missing surfaces conservatively. Keep the entire object visible with an even 8–10% clear margin on all sides, centered in a square composition. Use a long-lens, low distortion studio perspective and broad neutral diffuse lighting with readable material and form. Return one isolated object on genuine transparent alpha, with no studio floor or cast shadow. No labels, added props, surroundings, text, watermarks, multiple views or contact sheet. Image 1 is the principal source for the three upholstered modules, image 2 documents the arm construction, image 3 documents the seams from overhead. Reconstruct only the freestanding straight three-seat modular sofa, in a front three-quarter product view from a little above seated eye level. Like image 1 the right arm of the couch is slightly farther away. All three equal-width sections have low plump subtly reclined backs with the same horizontal stitched seam, broad seats rolling directly down into deep boxy front panels with thin matching piping halfway down, a short recessed plinth under each section almost touching the floor. Preserve the warm ivory fine matte short-pile upholstery and soft, restrained compression marks. A slender, low, softly rounded integrated arm at each end slopes gently downward toward the seat front, matching the exposed end at right. The left edge is obscured in the photo, infer it from the right. Keep the long and low silhouette, straight-on alignment of all three modules. Remove the zebra pillow, loose cushions, game controller, flowers, plant, side tables, rug and room completely. No chaise, buttons, loose seat pads, visible wooden feet or extra seams.",
+    "file": "references/B001/generated/B001-01.png",
+    "note": "参考三段坐包和细滚边补出被枝叶挡住的左扶手。左右对称、靠背分缝和底座厚度属于推定，抱枕另列。",
+    "method": "内置 ImageGen",
+    "sha256": "0fcd7af3ab2192ce6990c2c48d496d9796d2ab6cca8c5ff258efb15459e39bbe",
+    "inputSHA256": [
+      "7f49fa9b6555e138c542e0479cc888c70c677d325a294115a9cc64099ab4f82d",
+      "667a957396b3cf8c9ebf7226dcaf61205f0112f2b8b7dc5bbc7d3d9127c6f83c",
+      "837daab9d9220387c7522fd9b61e95054ad37ea1f2653bb76d63140d4696630a"
+    ]
+  },
+  {
+    "id": "B004",
+    "paths": [
+      "references/B004/01m05s.png",
+      "references/B004/01m04s.png",
+      "references/B004/01m24s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Isolate the large plain rectangular woven floor rug only, fully unrolled, with ALL FOUR square corners visible. Image 1 shows its overall color and proportions, image 2 the edge and border and image 3 the weave. The broad face is a near-solid pale oatmeal beige, with a very subtle mottled fine tight low loop woven texture. A flat slightly lighter narrow band runs around the full perimeter, finished with a very fine cord binding. The whole rug is very thin and sits completely level. Use a high near-overhead oblique view, the long side roughly horizontal and turned about 12 degrees, a long to short side ratio around 1.45. Clearly reveal the woven surface and thin near edge. No patterns, fringe, pile tufts, fold, curls, daisy pillow, coffee table, greenery or sofa. Transparent alpha beyond all four edges.",
+    "file": "references/B004/generated/B004-01.png",
+    "note": "依据近景补全浅燕麦色细圈织面、浅边带和锁边。四角未同时入镜，长宽比与背面厚度为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "9cdc5046436318780158054edc07b44d938946b6bbb8380dd8958a4e464aeed0",
+    "inputSHA256": [
+      "2138f553d696a06531bae4316ccf61321e2ed4ba6349736f09de78b57906469a",
+      "1ed85358aa4157a72cc1c3207007ab171b535a31a7572f09b1f238244330d97d",
+      "0010c4d6e380f6ff6d1006b904e86c2ccec357d60e8bccf9bbad76d0a050b63f"
+    ]
+  },
+  {
+    "id": "B005",
+    "paths": [
+      "references/B005/00m40s.png",
+      "references/B005/00m52s.png",
+      "references/B005/01m06s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Isolate the single daisy-shaped plush floor cushion, precisely matching the count and proportions in image 1. Image 2 shows its rounded stuffing and image 3 its low side profile. A soft, squat, one-piece upholstered daisy with EXACTLY EIGHT distinct pillowy ivory white oval petals separated by softly pinched seams. A pale butter yellow circular central cushion spans roughly one quarter of the flower diameter, nestled just below the plump petals. Fine short plush nap and minor natural fabric wrinkles. Show the entire circular bloom, lying flat, viewed from a high oblique angle around 57 degrees above the horizontal, with its front petal thickness readable. Keep all eight petals individually readable without overlap. No stems, faces, piping, rug or other objects.",
+    "file": "references/B005/generated/B005-01.png",
+    "note": "按俯拍核对八片花瓣，结合侧视还原花心凹陷与白色短绒。背面缝法和内部填充量为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "bb3035135810aa08c6f6bf0d2791b0cd36aae32de1d9fac1d57acb7f94e7c20c",
+    "inputSHA256": [
+      "52316e95a9e237c4f1da98832bbfea2560210fbf11726bfedc1f343aa7bcdc52",
+      "da3bfc5dfddedca08254fcd75ffd3d6c41906bb8762f9be5349d11e645c30d14",
+      "904af560c3248fdeba837120dec6d9419b8b1b3acd63cdade32d26e604a7fab0"
+    ]
+  },
+  {
+    "id": "B006",
+    "paths": [
+      "references/B006/01m06s.png",
+      "references/B006/00m55s.png",
+      "references/B006/01m23s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Isolate the one small satin matte black square pedestal side table only. Reference 1 shows its shape, 2 the straight-on proportions, 3 the tabletop finish and vertical base grooves. Show the full table from a slightly elevated three-quarter angle, broad face of the column in front, adjacent recessed side visible. A precisely square chunky black slab top with straight edges and a minimal edge break is centered over ONE vertical single column made of boxy black boards, flat to the floor. Column face width is just over half of the tabletop width. The other side has a partially recessed face and two thin vertical grooves near the lower edges. Overall height slightly exceeds one tabletop width. The tabletop thickness is around one tenth of its width. Bare top and no vase, branches, cup, handles, feet, plinth, metal framework or shelves.",
+    "file": "references/B006/generated/B006-01.png",
+    "note": "依据台面与方柱的宽度比例补出空桌面，保留柱侧窄槽，背面的拼板结构与细部为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "ec757b78f247b642a94e9034b55818221c6ad22a555997155777ae3c824a5072",
+    "inputSHA256": [
+      "d830911fa1bc6cfc908ac5d2014cd1254d7c76c354f24e462240fd7e41acf37a",
+      "28ec006068c4699be0a67ed701eb8ebac99e95fddd12378dffd6eab6d90bda59",
+      "9e75ed24343869208245899a84839ac8c38896fc94eebb3161bc35cc1f5cce05"
+    ]
+  },
+  {
+    "id": "B007",
+    "paths": [
+      "references/B007/01m23s.png",
+      "references/B007/01m06s.png",
+      "references/B007/00m55s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Isolate only the clear cylindrical flower vase. Reference 1 shows the bottom thickness and water line, 2 and 3 the upright form. This is one unadorned nearly straight-sided clear colorless glass cylinder about 2.65 times as tall as its outside diameter. Open circular lip with a thin smooth rolled edge, straight walls and a substantially heavier transparent glass foot integral with the cylinder. Water fills the lower half, a subtle elliptical meniscus. Keep it upright, sightline slightly above the rim, no flowers, foliage, sticks or stems in this asset. Use narrow natural reflected bands along both edges, soft optical refraction, much of the glass and water translucent, distinct thick foot clearly visible, genuine transparent alpha around the cutout. No black table or other scene reflections.",
+    "file": "references/B007/generated/B007-01.png",
+    "note": "依据瓶底折射、水线和侧视比例补出直筒清玻璃瓶。瓶口被枝叶遮住，厚度为推定，绿枝随件另配。",
+    "method": "内置 ImageGen",
+    "sha256": "f5c4b6482a451923cae8a866f156c6160450c82202f016fba2542eb55a35b0d8",
+    "inputSHA256": [
+      "04b4949bec3120c00beeea4e805a45f13dff2d6b8c6d9710172cf973b43413b0",
+      "836bf3a3bbf83d253b273f55cb177d065a8fc72278c74fdd7757e4a983db7d62",
+      "7efb49a8523c8d67f8149de8dee9819d994215f2ce16eab1ed94fd1e01f3fb8f"
+    ]
+  },
+  {
+    "id": "B010",
+    "paths": [
+      "references/B010/00m31s.png",
+      "references/B010/00m42s.png",
+      "references/B010/00m44s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Reconstruct the single bent-sheet metal nesting side table unit only. Image 1 is the side by the upholstered arm, image 2 is its front detail and image 3 shows the bend of the base. Show from the open end and slightly above, like image 2. This is a compact sculptural double-level table formed by a thick-looking folded strip of satin brushed silver metal with a subtle warm sheen. The broad, nearly square upper tabletop sweeps round smooth waterfall corners into flat side panels. At the left the sheet curls back along the floor into a short flat U-shaped foot then up into the inset lower level. A low second horizontal shelf under the tabletop leaves an open slot, and a large open void beneath. All return bends have matching generous radii. Keep the negative space transparent and visible. The surfaces are bare, no flowers, books, remotes, sofa, carpet, added legs, ornament or drawers.",
+    "file": "references/B010/generated/B010-01.png",
+    "note": "依据两个方向的弯折边和桌下空隙补齐套几。靠沙发一端与下层板的连接、背部弯折按外露轮廓推定。",
+    "method": "内置 ImageGen",
+    "sha256": "8f6319eb012bfba5fc844cd9b4e7ce9ea8420fbdc309379182e47db7f6af7428",
+    "inputSHA256": [
+      "c87890bdb02c15501e9f395ff432ee111233e6092e8d315ba71b648c251bebb8",
+      "9822055ebcd558d4079b3944068337ad8fcd72479af5446d00c9b1b8f223f982",
+      "d88ffa509a765e1078b58adc8ed16d0f17f558fd2f91f817562198823702414a"
+    ]
+  },
+  {
+    "id": "B011",
+    "paths": [
+      "references/B011/00m42s.png",
+      "references/B011/00m31s.png",
+      "references/B011/00m44s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Show a single arrangement of small pale pink and creamy white carnations in ONE clear narrow waisted glass vase. Ref 1 shows the entire silhouette, ref 2 the overall airy width, ref 3 the glass and flower heads. The transparent bottle has a flat thick round base, slopes gently inward from the bottom to a narrow waist and flares just slightly at the rim. The vase alone is about half the total height, with slender natural green cut stems crossing visibly inside. The floral dome is informal and moderately wide with around 16 small ruffled double blooms at varied heights, some buds leaning outward. Dense but airy, mainly ivory white with a few palest blush pink heads. The arrangement is slightly taller than wide. Render the entire one-piece still life upright from slightly above the rim. No books, side table, sofa, ribbon, other vases or background.",
+    "file": "references/B011/generated/B011-01.png",
+    "note": "按实拍保留收腰玻璃瓶、交错细茎和粉白花头。花头数量、品种和背面的枝叶分布均为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "85ed7652094b3f8c5f532131859c6bdce47d262abd8bde8705a8bc8223ff3fd0",
+    "inputSHA256": [
+      "f1c1643ee00a5a042f04c3a62c1befe2f8383e19aaf0dd700deebc269889bcf8",
+      "8b55dbe852fbac233f947c4a604c72b5e1d449371588fe5b64da8b1771a0abad",
+      "e30a7983013ec85f4c589b5661348ae3844242ccd1e5e3cae488dd65755ec8f2"
+    ]
+  },
+  {
+    "id": "B014",
+    "paths": [
+      "references/B014/00m34s.png",
+      "references/B014/00m31s.png",
+      "references/B014/00m33s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Image 1 is the proportion reference for the long dark console behind a cream sofa, image 2 reveals the front and right side, image 3 confirms the top. Reconstruct only the long narrow sideboard, in mild three quarter perspective slightly above and showing its right end. Low rectilinear solid case about 3.5 times as wide as tall and about half as deep as tall, subtle deep espresso wood grain almost black under neutral light. Thin continuous top with a very modest lip, matching smooth flush fronts divided into four equal full-height slabs by narrow vertical seams. A short recessed matching plinth under the base, consistent with the partially hidden cabinet. No visible hardware, open shelves, knobs, raised legs or extra grooves. Top completely bare, remove lamp, flower vases, sticks, sofa, flowers and all reflections of the room.",
+    "file": "references/B014/generated/B014-01.png",
+    "note": "参考边柜上缘长度和竖向分缝补出遮挡的柜面。四扇分板、柜底内收和深度为暂定。",
+    "method": "内置 ImageGen",
+    "sha256": "980f859e5311d9d049a0dc724107cea1d9743bc4fa896370b7df2c8d239cb4bd",
+    "inputSHA256": [
+      "b3995cd821ae7b2d4c716f4aea6ace194153bdf89a1c5c0312b34cf9f3d3b139",
+      "13f0f8ddf08d23c5b0a1afa7188672e3cb6c4c737a344f15849da6a2adcaffaa",
+      "3ae89d8ae7de2338b8385f5f7f045bf5f59730c6575f7776e5acb145c1744832"
+    ]
+  },
+  {
+    "id": "B015",
+    "paths": [
+      "references/B015/00m33s.png",
+      "references/B015/00m31s.png",
+      "references/B015/00m34s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Reconstruct this single wall art set as one front-elevation cutout of a gallery grid. The first two crops show the middle and right column clearly; the third shows the leftmost photo and arrangement under an overlaid room caption. Exactly SIX identical white square picture frames in TWO rows of THREE, straight, equal narrow gaps, aligned exactly. Each frame has a thin white-painted rim, a generous broad white mat, a small square photo at its center about half the mat's width. Each of the six pictures is distinct, with muted landscape-like abstract color studies following the crops: top row dark umber with a blue horizontal strip, blue sky with trees, and light stone taupe. Bottom row soft rust and grey, warm brown foliage shapes, and a distant dark tree silhouette against a pale coral dusk sky. No faces or text. Individual frames visibly separated by actual transparent spaces with no common backing frame or wall. Keep clean edge definition and daylight whites with subtle inner mat shadows only. Absolutely no Chinese characters, labels, flowers or foreground.",
+    "file": "references/B015/generated/B015-01.png",
+    "note": "用三帧交叉定位两行三列白框。画芯遮挡、分辨率低，按实拍的色块关系补画，内容无法逐张确认。",
+    "method": "内置 ImageGen",
+    "sha256": "d54a4b8f521f249dcdb5c478cadd9bce89e38ce6c3ef7d4a9500e362b459696a",
+    "inputSHA256": [
+      "06221a710cee7212990b18019083f79e85093f9caec7cdd5ed4f235f35b0f4e3",
+      "dff4926a3cd6ec0440711dc7a1eb728b4909abf56e21faa08104a9a844f30c1c",
+      "1c3f7c61be7e1a032b3ef6f7b45a10723f67520040e6cb7d9073f889e29443d4"
+    ]
+  },
+  {
+    "id": "B016",
+    "paths": [
+      "references/B016/00m31s.png",
+      "references/B016/00m33s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. This single decorative arrangement consists of ONE squat angular black bud vase holding sparse asymmetrical bare branches. Use image 1 for the entire frontal silhouette and image 2 for the side view. Match the small very dark charcoal ceramic vessel at bottom center, a compact diamond profile with a tiny round neck, sloped shoulders, widest around the upper middle then tapered down to a short flat foot. Vessel height is around one quarter the whole arrangement. Two or three dark tan branching twigs fan widely, one arches left almost horizontally and one rises diagonally to upper right. Very thin natural branchlets with scattered tiny subdued beige dry seed buds, mostly bare with abundant space between branches. Render sharp hairline branch contours and complete tips with alpha. Straight front view with the faintest downward tilt. No leaves, large flowers, lamps, books, cabinet or framed photos.",
+    "file": "references/B016/generated/B016-01.png",
+    "note": "保留矮扁黑色花器、小口与左右不等高疏枝。原片枝梢与照片墙重叠，分枝位置和苞点密度按相邻帧推定。",
+    "method": "内置 ImageGen",
+    "sha256": "a2da5f458601a2cb67f17c8dff978574bb5e217561b6a1183647a3773d6b182b",
+    "inputSHA256": [
+      "64ddfc6c822970e92d9acba61ec0e71dd4f8c3e153c92430735aaa87dabee73d",
+      "e86ee3edb5168c59dadaa33cae5391b6491d405fb440838cedb1adbb66d7c46e"
+    ]
+  },
+  {
+    "id": "B017",
+    "paths": [
+      "references/B017/00m32s.png",
+      "references/B017/00m31s.png",
+      "references/B017/00m52s.png"
+    ],
+    "prompt": "Use case product-mockup. Make a standalone, photoreal single-object product photograph to guide later 3D modeling of a real residence. Use the attached crops of one object as reference images. Respect the visible proportions and details, infer only missing surfaces conservatively. Keep the entire object visible with an even 8–10% clear margin on all sides, centered in a square composition. Use a long-lens, low distortion studio perspective and broad neutral diffuse lighting with readable material and form. Return one isolated object on genuine transparent alpha, with no studio floor or cast shadow. No labels, added props, surroundings, text, watermarks, multiple views or contact sheet. Image 1 is the primary silhouette. Image 2 supports its shape. Image 3 shows the shade less overexposed. Reconstruct this exact small table lamp, front-facing, in the same orientation, camera just slightly above the lampshade rim. Wide, shallow, ivory micro-pleated fabric conical shade, a tiny flat opening and modest cap at its crown. The lamp is off for this catalogue reference so the pleats can be read, with natural warm off-white fabric and a narrow turned hem. The shade is about 2.25 times as wide as the base. Sculptural asymmetrical matte black carved base, like one solid organic block interrupted by ONE prominent jagged aperture of air through the front. The left wall of the base is wide and convex. The right wall is slender, crooked, with two angular bends, connected to the left at the neck and at a thin bottom bridge. The bottom is wide enough to stand flat. The black base makes up the lower three fifths of the height. Match image 1's aperture contour and compact proportions, keep the hole see-through. No round pedestal, tripod, vase, text, cord, console, background scene or wall decor.",
+    "file": "references/B017/generated/B017-01.png",
+    "note": "补出黑色雕塑底座的不规则镂空与褶罩。原片分辨率较低，孔形、褶数和背面轮廓待核。",
+    "method": "内置 ImageGen",
+    "sha256": "433d4112d0d5a1bf61774f19f5276945bfd29c5303c90ffe5705a02a682942a9",
+    "inputSHA256": [
+      "8ed542144a810ede21dad35ea3ef8be70579c1370a96ad59e8f2c04cc115ff9d",
+      "32a9e84e6de6bb4ffc17f272d1c9f001e2726639cf7fdf349472d4a2fb92e2d8",
+      "cd086f1e87032bd3135fb2da92aea922b8e984b93e79fb8b5b920fabce711be8"
+    ]
+  },
+  {
+    "id": "B020",
+    "paths": [
+      "references/B020/01m06s.png",
+      "references/B020/00m40s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Isolate the BLACK FRONT canvas only, the narrow portrait-format abstract art leaning in both photos. Image 1 is decisive for contour; image 2 confirms the neutral beige color under daylight. Correct the perspective for a straight-on reproduction of the entire upright rectangular stretched canvas, width about 0.60 of height with a slim pale edge. Featureless soft black painted ground, two flat freehand pale sand-beige rounded pebbles STACKED, separated by a tiny diagonal band of black rising toward the right. The top shape is a smaller wide slanted oval, the lower one is larger like a smooth rounded trapezoid. Match the contours, tilt, negative space and off-white fill of the supplied images. Matte canvas, no border, frame, signature, gradients inside shapes, other paintings, window or plant.",
+    "file": "references/B020/generated/B020-01.png",
+    "note": "按近正面和俯拍两张原片校正画板透视，窄侧边、底色及笔触为估计。",
+    "method": "内置 ImageGen",
+    "sha256": "01b553326e87b2ba56d667657f413468ecae621d42c7ee8a8727f52e05dc2f29",
+    "inputSHA256": [
+      "9b97fe7fba205542ea89b7c28dcd8f8b80dae04c26f435180158d5cb0d36093e",
+      "df7b6facd550623a017d8b7d6ad8bce4ccb26542a917cec4147424dbf3b21f6e"
+    ]
+  },
+  {
+    "id": "B021",
+    "paths": [
+      "references/B021/00m40s.png",
+      "references/B021/01m06s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Reconstruct only the WHITE textural relief canvas behind the smaller black picture in image 1, not the black foreground painting. Image 2 confirms the softly visible diagonal white ridges in frontal light. Single vertical portrait rectangular art panel, about 3 to 5 width to height, full outline with very slim white wrapped edge. Almost frontal, minimal rotation, upright. Pure tonal warm-white impasto, very shallow hand-troweled irregular sweeping plaster ridges. Long granular palette-knife marks in gentle diagonal waves with slightly lifted ragged edges, similar spacing and direction to exposed portion of image 1. Use raking soft light from upper left so white-on-white ripples are clearly visible. Continue this same tactile texture across the previously hidden corner. No regular geometric corrugation, illustration, black elements, beige ovals, foreign frame or writing.",
+    "file": "references/B021/generated/B021-01.png",
+    "note": "根据前画后露出的斜向起伏延续白色浮雕纹，遮挡区域的纹路与画板厚度为推测。",
+    "method": "内置 ImageGen",
+    "sha256": "821e03aaef48a66b1eb2fb94ffe25b0a00c02293fd6111df75b02c6618deb180",
+    "inputSHA256": [
+      "7061e6accab4b643a513fa442d00ee5120acffb5de12e235f52eea5fb353d29f",
+      "102ed607f7077aef97f369fb98511652d8b34900f005cd5b8c410fed65b6f373"
+    ]
+  },
+  {
+    "id": "B032",
+    "paths": [
+      "references/B032/00m52s.png",
+      "references/B032/00m33s.png",
+      "references/B032/00m55s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Reconstruct the single compact black console digital piano tucked along the wall in all three references. Reference 1 shows the full size and proportions, 2 another view of the stand and 3 the surface details. Show only the freestanding piano from slightly above, frontal three-quarter angle with its left end closer, both sides and feet fully visible. Long low straight satin black console, shallow top ledge, broad solid dark closed keyboard cover as in image 3, narrow flat front fascia, two thin slab side supports with short feet extending front to back, a dark modesty panel across the lower back only, open gap beneath the keyboard, three small metal pedals centered near the floor. One black low rectangular music rest rising at a slight angle from the center of the top. Preserve domestic lightweight digital proportions, about twice as wide as keyboard height. No upright sound box, exposed keys, bench, sheet music, guitar, plant, cables, lamp, logo, surroundings or lettering.",
+    "file": "references/B032/generated/B032-01.png",
+    "note": "依据琴盖闭合状态、谱板和侧支撑补齐黑色电钢琴。琴凳、绿枝挡住的底板、脚踏和接线部分按常见结构推定，琴凳另列。",
+    "method": "内置 ImageGen",
+    "sha256": "58f4066c11aa51ecbfc9743d57d3a30e58dcb2a331d402a9a544f0c3ed00199a",
+    "inputSHA256": [
+      "97e3e8663401971e391dc242250b2d39a65f80406e3a61cb723042e4dfabbf30",
+      "b6a0412422045dea17f1a6ce6bef84fe6f141fa46e8bf8f16e1475c438bf5548",
+      "83583860ea6fc1ba89c549fb6bd6a4a860e9d9cdc525ab4e1cb73fcad9bf927c"
+    ]
+  },
+  {
+    "id": "B033",
+    "paths": [
+      "references/B033/00m52s.png",
+      "references/B033/00m55s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Isolate the small black piano stool only, the four-legged bench IN FRONT of the keyboard in both reference photos. Image 1 defines its front oblique view, proportions and height. Image 2 shows its seam and front apron. One minimalist single-seat rectangular black piano bench. A flat thin padded black leatherette cushion with gently softened top edges, smooth low sheen, no tufting. A short flat black timber apron immediately below it with a tiny centered metallic pull. Four straight slender square-section vertical black timber legs at the corners, with a large open space underneath and feet terminating evenly. Seat width is around 1.25 times total stool height and depth a little over half the seat width. View slightly above the bench, front three-quarters, all four legs readable. Exclude piano, pedal board, cables, greenery, adjustment wheels, stretchers, lettering, logo and accessories.",
+    "file": "references/B033/generated/B033-01.png",
+    "note": "按两机位还原长方软座、前横板和直方腿。被琴身暗部遮住的后腿形状及坐垫厚度为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "82f7965da7a14058dc3909323d05e34aa9a77378be0d9c86f1cf7d02541d51f7",
+    "inputSHA256": [
+      "b25175afd51d3270e2a305d69a150562e82328c08fd5a86acd144790de7cfb74",
+      "2cf1d333dd94b5090cb3dd42bfb13c21ba6b46c9b4f4ac452bc53c6655be91de"
+    ]
+  },
+  {
+    "id": "B034",
+    "paths": [
+      "references/B034/01m01s.png",
+      "references/B034/00m43s.png",
+      "references/B034/00m55s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. The only asset is the natural golden wood acoustic guitar in the three reference photos. Image 1 is the primary shape and color, image 2 confirms the waist and round hole, image 3 the darker body depth. Render one full length six-string acoustic guitar nearly vertical, neck inclined slightly left, front three-quarter angle close to frontal so the left side of the body is visible. Small rounded symmetrical concert-size body with no cutaway, satin honey-blond fine-grain top and reddish chestnut wood sides, thin dark binding, small round sound hole with simple thin concentric rosette, plain black bridge with six pale pins and light saddle. No pickguard. Slim long dark brown fretboard with fine metal frets, six fine strings leading up to a very dark simple headstock with six bright silver tuner machines, three on each side. Keep both the top of the headstock and bottom of the sound box fully clear of the frame. Omit the guitar stand, music stand, lamp, subtitles, amplifier and accessories.",
+    "file": "references/B034/generated/B034-01.png",
+    "note": "正视照用于定位腰线、音孔和琴桥，侧视照补充深棕色琴箱。背板、琴头细节及琴身厚度有推定，不添加品牌。",
+    "method": "内置 ImageGen",
+    "sha256": "dd8dd0abd0ef09f359f9c42fca7ac4ad50653789d96bd2cf65b643c93f904197",
+    "inputSHA256": [
+      "8c180d0e36dc6cf52402a4d4bdd8569aa1f3c487119b6941f7952f04efecb7eb",
+      "423793b3cc5e0c5a6b566a0598f8e48153a10e7112f80002ee515c8c9e7a22c1",
+      "64cd18ca210c00d7cdab592745012b38ef935697699ec31143e97452da67150c"
+    ]
+  },
+  {
+    "id": "B037",
+    "paths": [
+      "references/B037/00m55s.png",
+      "references/B037/00m33s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Reproduce one tall slim ivory sculptural floor column, the geometric white tower in the two references. Image 1 is the primary source of its angular outline and facet sequence. Image 2 confirms its slim proportions and foot. Very precise folded polygonal ivory white diffuser or decorative object, height around five times widest width. Preserve the EXACT rhythm of four vertically stacked solid diamond-shaped swollen sections, the uppermost and lowermost ends finishing in shorter half sections with a flat wide rim at the top and a similarly wide flat square foot at the bottom. Each full section is two truncated square pyramidal forms joined at their broadest waist, pinching to a slender connection above and below. Large unbroken matte white planes and crisp diagonal folded creases with subtle tonal shading. Single continuous solid object with zigzag silhouette, no holes or detached parts. Render upright, nearly frontal showing just enough side facet to read the folded geometry. No emitted glow, no lampshade, cord, table, flowers or surrounding wall lights.",
+    "file": "references/B037/generated/B037-01.png",
+    "note": "原片左侧被墙面遮住，按右侧四段菱形轮廓补全折面与底部。截面、背面及是否自发光未确认，按无自发光展示。",
+    "method": "内置 ImageGen",
+    "sha256": "a7d1ded4b8b99c040636a456ff77dabf882cf7adc1de52f1edd5ce41512bacd0",
+    "inputSHA256": [
+      "6b3efa139c2afebf3792dffd065eb00117fc2fd43ed12d8c40024b57042e6511",
+      "76c99268e99a54d9c950003aa7107c9dc5b131ab5a952fc360ebcc6d6ddc2644"
+    ]
+  },
+  {
+    "id": "B038",
+    "paths": [
+      "references/B038/00m43s.png",
+      "references/B038/01m01s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. The subject is the small mushroom-shaped table lamp behind the guitar. Image 1 establishes the complete proportions, image 2 the shade and cap. Complete it where the guitar neck overlaps the right side. Show a single upright lamp in a gently elevated front view allowing the tiny top cap to show. A dark near-black satin shallow domed metal canopy with rounded profile and open lower rim. On top is a small centered stepped circular brass-toned button cap. Below the shade is ONE slender honey-yellow translucent column, a tapered truncated cone, narrower near the canopy and widening slightly towards the plain flat circular bottom. Shade diameter about three times the lower column diameter, overall lamp height around 1.3 times shade diameter. Show subtle warm translucence in the amber base without bloom or external glow, edges crisp for 3D reference. Omit guitar, music stand, cables, room and any extra base plate.",
+    "file": "references/B038/generated/B038-01.png",
+    "note": "半球黑罩、顶部圆钮与琥珀色锥形灯柱以实拍为准。琴颈挡住的灯罩边缘按旋转对称补全，灯柱透光度为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "13a3a459eaad94da2232f09380e3393f78f387725906205f51d8af875e4b47ab",
+    "inputSHA256": [
+      "906d2bfa2eaf3d8213f56af8177ee2aff130dab2c6e8a176ab015f396e1dcd6a",
+      "98bcd31f7acd0d67c1f34cee2eef7f7571d5588309692b92ac42db690b4aa8d2"
+    ]
+  },
+  {
+    "id": "B050",
+    "paths": [
+      "references/B050/00m38s.png",
+      "references/B050/00m34s.png",
+      "references/B050/00m52s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Reconstruct the single long study desk visible from below in the three reference crops. Image 1 shows the full underside and two inset clear pedestal supports. Image 2 confirms the brown color and tabletop thickness. Image 3 is a close-up of a transparent support with short crossing top mount. Show it in a normal upright long-lens elevated front three-quarter product view, not the low camera angle from the room. A very long, restrained espresso brown rectangular wood desk for two people, a uniform slab just a few cm thick with straight edges and subtle dark walnut grain, flat bare surface. Overall length around 3.1 times the height and 3.5 times the depth. At each end inset about one fifth of the length stands a clear transparent thick acrylic panel support forming a T in plan with a short intersecting perpendicular brace for stability. Show thin silver cross supports under the top as in ref 3. The panels touch the floor. Open, optically transparent space between the two supports with no rear panel or apron. Make the transparent supports legible with internal refraction and fine highlights. No drawers, shelf risers, screen, chairs, railings, wall, window or indoor objects.",
+    "file": "references/B050/generated/B050-01.png",
+    "note": "长桌下视图能看到深棕桌板和两处透明支撑。视线被夹层下沿挡住，桌面进深、支脚底部及连接结构按可见托件推定。",
+    "method": "内置 ImageGen",
+    "sha256": "fc45c2f70857c23365ce86de7fc0309c6facf207fcdd29e88ea02228e61b8764",
+    "inputSHA256": [
+      "b7b8a347a20fc21ec88c170e571267bd99a77c8435ff7f27a1213e3c2a7491d2",
+      "43870f63d35da8fcc09fe8866dc3f7c8ed3ca2d87f8f1d0916ed07ca16c267cb",
+      "d57ead951f54889c1b12d4c2810fdbbc642b250a1d1b1bb42ae92887044d63bf"
+    ]
+  },
+  {
+    "id": "B051",
+    "paths": [
+      "references/B051/00m38s.png",
+      "references/B051/00m35s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Reconstruct only the single left-hand study chair partially visible beneath the desk in both reference crops. Use the two images as close detail references of the same fan shape. Show this as one complete upright chair, pulled out into clear view, slightly elevated front three-quarter product photo. Most important is its broad shallow semicircular wraparound back, with numerous very slim evenly spaced dark espresso spindles fanning out from the rear middle of the seat into a smooth continuous curved dark top arc. Open air between the thin rods. Small rounded dark brown seat with a modestly padded surface and slightly raised curved front lip. Infer four simple slim dark gently splayed legs with the minimum structure needed to support the seat. Understated contemporary domestic scale, curved fan back distinctly visible over the seat. Preserve transparency through the gaps. No desk, second chair, cane weave, pegboard, extra cushions, elaborate stretchers or extra fixtures.",
+    "file": "references/B051/generated/B051-01.png",
+    "note": "原片仅能辨认扇形细条椅背和深色坐面边缘。上沿弧度、坐面深度与被窗台完全遮住的四腿结构均为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "964326123cb4a655226d616f88135f6fc232071c8de4050dbd283fb3ca123c4a",
+    "inputSHA256": [
+      "52c1482a89d7dd35d98b92d359a9946fac3b978cb71b7ebb298459b54be86447",
+      "28faf90e2a82f27673a6820344f9e4e7d8a78eb4669389c1cd43a2a6abbbbd49"
+    ]
+  },
+  {
+    "id": "B052",
+    "paths": [
+      "references/B052/00m38s.png",
+      "references/B052/00m37s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Show just the single right-hand study chair cropped beneath the table in both references, pulled clear of all obstructions. Reference 1 shows the pale open-weave cane insert in the back with a dark perimeter, reference 2 shows the dark seat and polished tubular support. Render a full armless chair in a slightly elevated front three-quarter product shot. Its gently reclined, slightly rounded rectangular back is warm light natural rattan cane panel with regularly spaced open holes, edged by a slim very dark brown wood frame. The seat is a separate softly rounded slim dark espresso padded rectangle with a subtly curved front edge. Leave a gap between the seat and backrest. Slender chrome tubular supports trace the sides of the seat, curve down at the front and run back along the floor to form a single stable cantilever frame. Precisely show connections and footprints. No tabletop, other chair, wall, railing, slatted back, armrests, decorative props or added logos.",
+    "file": "references/B052/generated/B052-01.png",
+    "note": "实拍可见浅色网孔靠背、深色框和坐垫，座下露出少量亮色弯管。靠背上部、悬臂支架及落地形态为推定，需进一步核对。",
+    "method": "内置 ImageGen",
+    "sha256": "4c3f3cd160e5fe3d0e483cf135acd83a2ea52d95b12d0d33baec4e70f1927e88",
+    "inputSHA256": [
+      "947188044d035cfc0166bd60edbb6a5c80aeb52b430e351b6baf98d1d904565b",
+      "0598de608cd880b0cdc83590e1e008e5d93083a2a230d6d8e919624409919728"
+    ]
+  },
+  {
+    "id": "B058",
+    "paths": [
+      "references/B058/00m32s.png",
+      "references/B058/00m31s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Both crops show the same tall cabinet module at the back of the hall. Preserve the first image's asymmetrical arrangement, seen nearly straight on with a small glimpse of its right edge, no vertical convergence. Width about 0.65 of height. Flat tall warm light beige doors extending down to an ivory fluted band near the bottom. Between the tall plain doors a narrow muted warm chestnut vertical column of cabinetry a little LEFT of center. This column is one flush warm brown upper panel, one tall deep rectangular dark brown niche with a shadowed back, then a warm brown lower panel, all aligned. Below the flush doors ONE continuous band of fine vertical cream flutes across the width of the cabinet, band about one tenth of total height. Under it a deep dark recessed kick space across the right two thirds and a block support on the left. Keep very thin neat gaps, matte finish, no pulls. Remove foreground potted plant, all fittings in the niche, wall, floor and all other objects.",
+    "file": "references/B058/generated/B058-01.png",
+    "note": "按正面轮廓补出端景柜的木色凹格、浅色竖纹底带和下部留空。内部深度、侧向收口与悬挑长度为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "8e556b78ecef5e013454ed307ead9209a7f1bae75f2d26c6df51d36bbe959e7b",
+    "inputSHA256": [
+      "3892dd79c91623367222113a7883aefd279ea8b09fa320f2298e75653f7a0057",
+      "f6bead2e25bd6adf00e8b656cde9c6dd26586003a8fdbf7781df57cf978834ef"
+    ]
+  },
+  {
+    "id": "B059",
+    "paths": [
+      "references/B059/00m32s.png",
+      "references/B059/00m31s.png"
+    ],
+    "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Reconstruct this single tall sparse potted houseplant in its woven basket cachepot. Image 1 defines the highly distinctive sinuous stem and sparse leaves, image 2 confirms its proportions from farther away. Full frontal upright view, as in reference 1. Use one main wiry bare brown stem rising in a loose S-shaped curve from a small floor pot. A sparse cluster of around six elongated oval dark glossy rubber-plant leaves with subtle burgundy undertones at the upper end, leaning right. A second, smaller cluster of leaves on low thin shoots just above the basket. Preserve the wide bare central length, no bushy filler. The plump woven straw basket tapers to a flat round foot, reaches its widest part at a crisp fold around the middle, then cinches at the top. Honey tan below, natural pale straw weave above, with thin curved woven handles. Total plant height around five times the widest part of the basket. No surrounding doorway, cabinetry, walls, floors, lettering, flowers or extra pots.",
+    "file": "references/B059/generated/B059-01.png",
+    "note": "参考过道正侧机位，保留弯曲高茎、上下两簇深叶及双色编织篮。叶片数量、具体植物品种和篮后提环为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "1511c01ce7de3715645b45ce790af96eb3d736367c42c6cfe1b9076d9abbdb00",
+    "inputSHA256": [
+      "1cf74bd75612457367e2547fac37d91d6aeca61dd511d6712e5a42b89028ef3c",
+      "a938a285cfbd7f3bf1e7759e5de21ca281a5103b4157568f3004f5ed9cee6101"
+    ]
+  },
+  {
+    "id": "G003",
+    "paths": [
+      "references/G003/00m01s.png",
+      "references/G003/00m02s.png",
+      "references/G003/02m17s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Images 1 and 2 show the front shape through the overlaid title, image 3 supplies a narrow side face. Reconstruct ONLY the warm off-white hallway tower cabinet without the adjacent black unit. Tall slim full-height freestanding representation of this built-in, about 2.65 times as tall as wide and half as deep as wide. Two full-height columns split by a fine vertical seam, and one full-width horizontal shadow slot crossing both columns approx 62 percent from the top. Exactly four flat doors total, taller two above the slot, shorter two below, all matte ivory, handleless, otherwise completely plain. Thin matching side and tiny recessed toe shadow only. Mostly frontal perspective with very little right side visible, camera level, straight upright edges. No writing whatsoever, absolutely remove original overlay, no lighting fixtures, trees, wall or planks.",
+    "file": "references/G003/generated/G003-01.png",
+    "note": "玄关柜门的横缝和中缝按两帧正面图定位。侧板进深和踢脚细节取近似值，左侧黑矮柜单独记录。",
+    "method": "内置 ImageGen",
+    "sha256": "fff65838cadde1e546a69ff47cb9f05c80d0564d8285226e9f4fabc6e20a0094",
+    "inputSHA256": [
+      "c7e81150393c99e4977a7ab57a2b6dc11625941d6982c1f2baef12e31b6fe977",
+      "f40a21973e4f4a4cac395e78699902de05c3c45cd6abaaef251bffeae2ebca0d",
+      "bd7dc8e5cc2a36ebb7871c23a6fc046e0212de91c0c84b3fada816477c6888b5"
+    ]
+  },
+  {
+    "id": "G005",
+    "paths": [
+      "references/G005/00m01s.png",
+      "references/G005/01m19s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. The subject is the slim black frame with a dark swan print. Image 1 defines the exact art, image 2 shows the deep black side rail through reflections. Render one complete upright framed piece, almost straight on, portrait width/height about 0.80, with very thin black aluminum rim. Inside the glass the entire field is flat deep graphite charcoal grey, no white mat. Match the lone ivory white swan, centered, side-on facing left, short orange-red and black beak dipping left, tall elegant gently curved neck, cream shadows along the lower wing and tucked legs, a feathered point of the tail at right. Swan occupies about 50% width of the art. A faint blurred pale suggestion of its reflection directly underneath, as in image 1, is sufficient. No distinct horizon or landscape, no bars, gym reflections, plants, furniture, wall, extra birds, text, signature or people.",
+    "file": "references/G005/generated/G005-01.png",
+    "note": "参照入户机位的天鹅朝向和健身区侧拍的黑框深度。去除玻璃倒影，羽毛、暗部及画面边缘为补绘。",
+    "method": "内置 ImageGen",
+    "sha256": "74b3eaf752639d9f7a6c3dd5a147dcbadaff22f00029bd2622d3a43b866ee6d8",
+    "inputSHA256": [
+      "69a317249c6a3e42fd88a04c0403f393ab92df491ae206ff9743b3606c6461b7",
+      "75d0dd2d09a88a096e04a2ec36f2613a7e3166e5a4cc3f4c0f6c93b54a21848c"
+    ]
+  },
+  {
+    "id": "G006",
+    "paths": [
+      "references/G006/00m02s.png",
+      "references/G006/00m01s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Recreate one arrangement, the entry console glass bottle with white tulips. Both photos show the same arrangement from the front. The smoky dark plum-purple translucent glass bottle is almost cylindrical with subtly flattened sides, round shoulders, a short straight narrow neck with gently flared lip, and a thick dark glass foot. It occupies a little more than half the total height. A simple, sparse fan of about five ivory cup-shaped tulip heads on individual green stalks, two tilting to the left, two central open blooms, one tilted out right. Few smooth lanceolate green leaves and stems visible within the glass. Match these exact asymmetrical heights. Slight front three-quarter view from just above the neck. Preserve specular edges but no reflected room, black cabinet or thermostat.",
+    "file": "references/G006/generated/G006-01.png",
+    "note": "依两张玄关正面原片保留烟紫色短颈玻璃瓶与白色杯形花冠，瓶背轮廓、花茎交叠和叶片角度为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "3207dbc8cab4bceff8cbe8182bbf921e88ba7ac51d8434911322475faa84a267",
+    "inputSHA256": [
+      "3073f1dcd44d1ebdc501f25daebc296c6dc96a504c6b7b7eda3cfe6cfc9c7c78",
+      "2cc075f6e5aec5217ce8316f2c47a3aae582d6395cda2c7852374a90e11254eb"
+    ]
+  },
+  {
+    "id": "G008",
+    "paths": [
+      "references/G008/00m04s.png",
+      "references/G008/00m03s.png",
+      "references/G008/02m18s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Reconstruct one low cream upholstered shoe stool from the three views. Ignore the extra silhouette in the wall mirror at left. Front three-quarter view, slightly elevated, showing a simple softly domed elongated rectangular body with four stout, softly rounded, downward-tapering legs and arched cut-outs. The cushion flows continuously into all four legs in the same fine off-white boucle, rounded like the soft sculpted stool in the photographs. Keep the inverted U cutout between the near legs rather small and low, the top thickly upholstered, the short end about as wide as the stool is high, and the overall seat approximately 1.6 times as long as it is high. The third distant photo shows the complete seat silhouette. No wood, exposed structure, storage, backrest, loose cushions, mirror reflection or printed caption.",
+    "file": "references/G008/generated/G008-01.png",
+    "note": "按第 4 秒与反向机位还原拱形缺口、圆腿与连续白色软包，避开左侧镜像。后腿、坐面进深及底部结构为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "8b6350d43fdf4750b2b77ce592e9ca0d67f46c58d4e4154e4d1c6bbe994383c7",
+    "inputSHA256": [
+      "37e3f8b641eb9c5a7a1be43df953a58e0219d1c77d3754eb7835e2fcb8da5ca6",
+      "10e2f0511a97754427830056247fe97b97d5a5e49df3b82f9ffece54f350ce1f",
+      "59906e53f92e25f6b450a573d9cd931b3c814bad7604ba929bea1d6d2fc3c1e8"
+    ]
+  },
+  {
+    "id": "G016",
+    "paths": [
+      "references/G016/00m08s.png",
+      "references/G016/02m08s.png",
+      "references/G016/00m10s.png",
+      "references/G016/02m15s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. The sole subject is the minimal matte-white water bar island, without the removable dining table. Image 1 shows flush divided door panels and the edge reveal. Image 2 shows its narrow end and the missing wood table mounting slot, image 3 the power rail, image 4 the small circular sink. Render as a rectangular block about 1.8 times as long as wide and as tall as wide, seen slightly above from the short end at three-quarters, with the near end at left. A thick straight glossy white solid surface slab with a tiny chamfer, panelled warm white handleless base with extremely fine vertical seams. One inset small round white basin near the closer end, with a single curved tall white gooseneck faucet and tiny lever. The short end apron houses an inset horizontal white power strip with four round outlets. Leave a narrow horizontal open table-height recess just below the end of the slab, empty to receive the matching wooden tabletop. Only the island. Omit the connected honey-colored tabletop entirely, chairs, glasses, flowers and all other objects.",
+    "file": "references/G016/generated/G016-01.png",
+    "note": "依据台面厚边、白色弯龙头和餐桌接口补全岛台。柜体背面、槽深及插座排列需实拍复核。",
+    "method": "内置 ImageGen",
+    "sha256": "1a761816287c354861633d3f3dabd0c21e48e4e88cb0dc2b2efce4c486850bb8",
+    "inputSHA256": [
+      "70d50422e1641c9b7f3c33b760164fe91b18961e9048edf1396f1a4ec55e22cf",
+      "411e1a63dc0452f4941170d4bbf39867baa94c1d255f6b019422f1d506924d11",
+      "ff683870d7463458f92b5da42a376c66dee0e770bb01f9ad912baa8b25d1c3bd",
+      "7e2c850563d0cf24f647f44b6b39dc63c1b77a54f9d6b613ca5fdb20dcf0f8ba"
+    ]
+  },
+  {
+    "id": "G019",
+    "paths": [
+      "references/G019/00m08s.png",
+      "references/G019/02m08s.png",
+      "references/G019/02m17s.png",
+      "references/G019/00m10s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Isolate ONLY the honey-colored wooden dining table component without the adjoining white kitchen island. Image 1 identifies which slab continues into the island, image 2 shows the solid single panel support, image 3 the grain and slender edge, image 4 shows the supported end nearly straight on. Render a whole cantilevered table insert viewed at three quarters from slightly above, rotated so the supported end is at the left. A long warm honey blond matte hardwood rectangular slab, a subtle near-uniform fine straight grain, slightly eased corners, about 2.25 times as long as wide. Flat slab approx 5 cm thick. ONE broad vertical flat rectangular solid wood support panel only near the LEFT short end, centered across the width and slightly narrower than the top, set back from both side edges. The right end has no support, it is a suspended insert that will slot into a separately modeled island. Simple upside-down L shape in elevation. No second panel, individual legs, railings, base plate or underside cross-bracing. Empty tabletop. Completely remove kitchen, white island, sink, chairs, flower vases, place settings and text.",
+    "file": "references/G019/generated/G019-01.png",
+    "note": "按整板支腿和桌沿厚度推定木餐桌外形，右端应与 G016 岛台接合，嵌入长度有待校准。",
+    "method": "内置 ImageGen",
+    "sha256": "6979e960e10bfc933f9428c7aa866a2a0a2a79edddc560061185c3cee584eb5f",
+    "inputSHA256": [
+      "8689d0d026a2c5cc0be5e2c7cb64adb6daf293dad50f8006ec11c88e98bb815d",
+      "c9bca8f9c0ddd7767a40a8cacf1fd39bd473b09205733321e7931e195a24daa1",
+      "9e45d4c013e3b2b03f3e1eec165079b04d554db4e27ce9a7ec1b7276dcbf318b",
+      "8abd281a25aa6868a3172a8560e7df5892bbe989bf190465403387aa011052ea"
+    ]
+  },
+  {
+    "id": "G020",
+    "paths": [
+      "references/G020/00m08s.png",
+      "references/G020/02m18s.png",
+      "references/G020/02m09s.png"
+    ],
+    "prompt": "Use case product-mockup. Make a standalone, photoreal single-object product photograph to guide later 3D modeling of a real residence. Use the attached crops of one object as reference images. Respect the visible proportions and details, infer only missing surfaces conservatively. Keep the entire object visible with an even 8–10% clear margin on all sides, centered in a square composition. Use a long-lens, low distortion studio perspective and broad neutral diffuse lighting with readable material and form. Return one isolated object on genuine transparent alpha, with no studio floor or cast shadow. No labels, added props, surroundings, text, watermarks, multiple views or contact sheet. Image 1 is the target chair as seen from its back, image 2 reveals the fabric weave and the wrap of the back, image 3 clarifies the chair legs and under-seat frame. Reconstruct ONE entire dining chair as though it has been pulled out from under the table, viewed from the left front three-quarter angle, slightly elevated so the seat and crescent of the inside of the back are legible. Compact armless dining chair. Keep the shallow cream oatmeal woven padded seat with gently upswept and rounded forward corners. Separate broad curved upholstered back with subtly rounded corners, oval rectangular footprint bending around the back like a crescent. Leave a narrow open horizontal band of air between backrest and seat. Thin taupe painted cylindrical metal frame and four fine slightly splayed legs, tiny black ferrules at floor. The two rear legs continue visibly partway up the OUTSIDE of the back, as in image 1. Fine grey and ivory small-check woven upholstery with a horizontal rib, no tufting. Keep the understated domestic proportions. Omit the surrounding chairs, room, table, accessories and writing. No arms, wood grain on legs, braces or wheels.",
+    "file": "references/G020/generated/G020-01.png",
+    "note": "由椅背与侧面推定餐桌遮挡的座面和前腿。优先核对椅背外侧支杆，织纹密度与管径以原片为准。",
+    "method": "内置 ImageGen",
+    "sha256": "3b08603f266fed0e493abadd92ba0542b5d03a12776ccc4370aaec3a35e4f663",
+    "inputSHA256": [
+      "71e095c9cb85e9b306b10aba8f829e4dcba4b1659a645aa08d26efef3138b67d",
+      "9c72d061bec822e1ef879e12ed4717215bf8d65079df7515003f7c388e017db9",
+      "49ba2bcb77d1ead67c2bc689cca968b3d48f049f9f9f6cb4bcf7ec317754ba04"
+    ]
+  },
+  {
+    "id": "G021",
+    "paths": [
+      "references/G021/00m08s.png",
+      "references/G021/02m16s.png",
+      "references/G021/02m08s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Reconstruct one complete long slim modern dining pendant, including the ceiling canopy. Image 1 shows the complete fixture, image 2 is the detail source for the clear curved shield, slim metal body and fittings, image 3 helps determine the depth. Slightly below and off-center to see one end. A short, clean satin champagne-silver rectangular mounting plate at the top spans about one third the width of a single long horizontal cylindrical polished metal and warm-white luminous tube at the bottom. Exactly two taut, thin, dark vertical suspension cables from opposite ends of the plate, terminating at two shiny silver fittings. A single continuous clear glass-like thin U-section trough curves around and underneath the light tube, with delicate bright edge reflections and open ends. The bar ends are rounded chrome caps. The clear part stays mostly transparent. The complete lamp is approximately as tall as the bar is long, with the hanging wires accounting for most of the height. No ceiling, windows, furniture, wall, extra wire, end finial or additional light bars.",
+    "file": "references/G021/generated/G021-01.png",
+    "note": "以第 8 秒确定双吊线与短顶座，按近景补透明弧罩、灯管和金属端头。罩体截面及背侧连接件为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "84704b9382db034124392b51946cc92a95f9732bfeeb296e06ef502c007e9899",
+    "inputSHA256": [
+      "b8fb327850b730b0f035b39233040400596b1fcd107b850457613b3ff9d7b355",
+      "a59e849cb16987b43166191e633deb8af6c7d923bee2ec8893945747c4415415",
+      "3f3ca175fc3f336f0a36c461b53b134b005bba30fc4b20c4d6b0b5de506a2dff"
+    ]
+  },
+  {
+    "id": "G022",
+    "paths": [
+      "references/G022/02m17s.png",
+      "references/G022/00m10s.png",
+      "references/G022/01m13s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Recreate one arrangement of white cut flowers in the tall clear vase visible on the dining table. Use image 1 for the entire bouquet and its colors including airy, rounded layered ivory ranunculus flowers of different openness, a few buds and delicate branching green leafy sprays. Use images 2 and 3 strictly for the shape of the SAME clear glass vase, ignoring their yellow flowers. In a near-frontal view from slightly above, make the footed glass vase tall and slim with a subtly flared open mouth and gently tapering body, a small clear ball node above a short circular flat glass foot. Thin green stems cross within the water. Vase height including the base just under half the full arrangement height. Sparse individual stems bow wide at left and up at right just like image 1. Fine natural details, realistic transparent glass highlights. Remove the table, other bottles and furnishings.",
+    "file": "references/G022/generated/G022-01.png",
+    "note": "采用第 137 秒的白色切花搭配，依据另外两帧补足透明花器底部球节和细脚。花头朝向、背面枝叶及水线为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "982d25c997a5740be87d5b597938d5674709323b7e466caa121d21bc9922f080",
+    "inputSHA256": [
+      "00a73dece056b7d23fd8a38d19070f45d15a9f1ab598c689cae910e7ba95d415",
+      "7e11aeca15d887d9988dd83a003d3ea91e684dc6a0c7192b61c771b530f12ef4",
+      "dcf0c56dd378a8e13d3b172eacb62062e5ddb7eb25979001558c6961a917e6f1"
+    ]
+  },
+  {
+    "id": "G026",
+    "paths": [
+      "references/G026/00m08s.png",
+      "references/G026/00m09s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Both reference crops show the same fitted cooking-wall cabinetry under amber room lighting. Show only the entire built-in cabinet run, isolated as one complete kitchen system, near-frontal architectural perspective from slightly above counter level, straight verticals, entire height visible. Correct for warm light so the satin cabinet faces are a light warm ivory. Preserve the front composition in image 1: left floor-to-ceiling tower, roughly 44 percent of width, contains one wide seamless black glass fridge next to a narrower column of two stacked glossy black glass oven fronts with horizontal lines, and matching ivory cupboards above. Slender vertical partition, small open spice niche with three shelf levels. To its right a recessed pale stone kitchen counter with two small black burners and very faint grey veins on the warm white backsplash. Two rows of handleless rectangular upper cabinet doors above a simple angled off-white extractor hood. Modest drawers and cabinet fronts underneath the counter with narrow brushed gold horizontal handles. Show the full base and continuous plinth. No countertop objects, jars, pots, table, island, flowers, hanging lights, faucet, adjoining room or sink. No labels or text on appliances.",
+    "file": "references/G026/generated/G026-01.png",
+    "note": "据烹饪墙两帧补全高柜与吊柜，保留厨电开口。操作台下方分板、柜底和画面以外的收口为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "db3d0887f31a7fb6f677a95f26b7cd0bf7fb37bd9dec1d84ddc982d91656bfb7",
+    "inputSHA256": [
+      "e1565f0e4184fe3da7192fd9f1c4f438302d1762dccf0435ce043dedf1dff67a",
+      "a3b7dea8616b75e1fa998b32b21fd95dc2489b6f1c41f6210b974a9ee21ba31f"
+    ]
+  },
+  {
+    "id": "G038",
+    "paths": [
+      "references/G038/02m09s.png",
+      "references/G038/00m10s.png",
+      "references/G038/02m08s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Reconstruct the small vertical botanical print seen in the three reference images. Image 2 gives the best view of the drawn motif, 1 and 3 confirm the framing. Show one complete nearly frontal upright portrait frame with width about .80 times height, a very narrow dark walnut satin rim and a wide warm-white mat. A small muted blush beige rectangular inset with a single very sparse delicate sprig centered slightly left, drawn with hair-thin faded umber lines and a few tiny muted dark leaves and flower heads, stem trailing toward bottom right. Keep the modest scale of the botanical and generous blank space. Subtle paper texture, tiny natural internal shadow in mat. No reflection streak across print, glass glare, lettering, numbers, watermark, label or surroundings.",
+    "file": "references/G038/generated/G038-01.png",
+    "note": "依据近景中留白、粉色底衬和植物细线恢复正视外观。枝叶走势和纸张纹理按可见部分推定。",
+    "method": "内置 ImageGen",
+    "sha256": "570275d71ca4e1700e4189a00ca6a2b30e14fca58ee3a8b3832e22e558c4a43b",
+    "inputSHA256": [
+      "ef0568e79e52638d2dff9ba0129b0d27270c326eaab471535f0dfaf8a23799a6",
+      "ef5bfac6492bbfd2cf92abf0b467e5b7ffa817ad36d58b951423ca3c20e16258",
+      "51c2e715de77186de45eee298bb7cb97c1f6ca891788ab4cd199c8597541e207"
+    ]
+  },
+  {
+    "id": "G039",
+    "paths": [
+      "references/G039/01m20s.png",
+      "references/G039/02m09s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One complete hydroponic arrangement of a few fresh Monstera deliciosa cut stems in the same single clear glass vase. Image 1 is the primary silhouette and material reference, image 2 confirms the asymmetry. Slightly above eye level, nearly frontal view. The clear, modest oval vessel with rounded shoulders, narrower mouth and flat glass bottom sits toward the left half of the assembly. Its height is below half the span of the whole arrangement. Show clear water and a little tangle of thin pale roots at the bottom, several upright natural green petioles, a large deep split heart-shaped dark green glossy leaf front and center, a few smaller leaves above and behind, and one conspicuously long, pale-green drooping leaf out to the right. Strong natural fenestrations through the leaf silhouettes. Preserve the loose asymmetrical form, do not thicken into a potted bush. No cabinet, wall or door.",
+    "file": "references/G039/generated/G039-01.png",
+    "note": "按两处原片保留水培瓶底细根、中央深绿裂叶及右侧下垂浅叶。花器背侧、水线与被叶片遮住的茎秆为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "e0485029acb29c763dc85570db5a85967b087b603732109b949fde22e1796ea2",
+    "inputSHA256": [
+      "a93b91dfc091efdfd49397007bc06604735631579e6beea70e7caa93722a33bb",
+      "ecd93040e96fb7f62c8b6bdb31917c34b04e2cb6a05b86be55c4b048be09d0a7"
+    ]
+  },
+  {
+    "id": "G040",
+    "paths": [
+      "references/G040/02m15s.png",
+      "references/G040/02m17s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Reconstruct only the fitted coffee station cabinetry seen in these two nearly frontal images of the same alcove, viewed with a small amount of left side visible. A full tall architectural module wider than a single door, with clean greige matte faces, a wide completely open recess in the upper half, one thin countertop, a quiet plain back panel and shallow jambs. Under the counter, flush cabinet with three simple equal flat handleless vertical doors and a recessed toe space, no legs. A single slim cantilever shelf toward the upper third of the alcove stops short of the right side by roughly one quarter, as the images show. Thin warm linear lighting extends along the underside of the top and bottom of the suspended shelf with soft gradients on the inner back panel. Use the wall trim only as a slim enclosure for the actual unit. Remove coffee machines and all jars, table, flowers, appliances and surroundings. Empty shelf and counter.",
+    "file": "references/G040/generated/G040-01.png",
+    "note": "依壁龛层板和上下两道灯光推定完整柜体。下柜扇数、退脚及柜深待核，台面小电器不随柜补入。",
+    "method": "内置 ImageGen",
+    "sha256": "2b3636a6a3fb4d87d2d8f329b737255ffc76fdc3ad0bcbc5179c5951afe43fcd",
+    "inputSHA256": [
+      "e70a5367a714f54b60a418f773d8c1dd22b4cf52d8631513e9fb8d9ab15d1985",
+      "677d088351ae89225b9054beb600863ff4f0adbf7387632d2074fe41d42b070e"
+    ]
+  },
+  {
+    "id": "G054",
+    "paths": [
+      "references/G054/00m02s.png",
+      "references/G054/02m18s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. Recreate a single small pendant light, in a tall vertical composition, showing the entire assembly floating on clear alpha. Image 1 defines the shade outline, metal mounting disc and long black cord, image 2 confirms the shape and proportions. Show a single slim polished silver circular ceiling disk viewed just below level, a very fine, taut black vertical suspension wire extending downward around four and a half times the shade's height, then one compact milk-white opal glass diffuser with a distinctive stacked double-wave silhouette. Two gently convex, squashed rounded lobes of equal width narrow into a continuous soft curved waist. The shade as a whole is about as wide as tall, with softly flattened top and bottom surfaces. A narrow short silver pin protrudes straight down at its center, about a fifth of the shade height. Preserve the opal glass contours in restrained lighting as with a softly lit bulb, no blown-out halo. No room or ceiling.",
+    "file": "references/G054/generated/G054-01.png",
+    "note": "依据玄关和餐厨回看机位保留单线、金属圆顶座、乳白双波轮廓与底部短杆。过曝处的灯罩曲面及吊线长度为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "6af7fe6d94b17a8110031e910434e70fa974b88aa4b196f2ebd3ed85512fc88b",
+    "inputSHA256": [
+      "832d5ebca5830bdcb4f4bcec816c91729520073bce1f9be2bf7e1138dda6c455",
+      "98ea3feaa78a155b3f65baef20db8981fe0aae2aa0b3a32e2ba571bdaaf2f88b"
+    ]
+  },
+  {
+    "id": "G055",
+    "paths": [
+      "references/G055/02m20s.png",
+      "references/G055/00m02s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One single very low white soft fabric beanbag lounge chair. Reconstruct the seat shown behind the small black table in image 1. Image 2 is the most important detail reference for its side profile, soft depressed center and very thin dark contrast piping along the perimeter seams. Three-quarter front view slightly above seat height with front pointing toward the right, gently raised triangular back portion toward the left. It is one soft, flattened folded pillow-like wedge with broad, rounded rectangular footprint, lower bulging front edge, loosely gathered pinched upper corners, smooth continuous white matte canvas fabric flowing into the slumped sitting hollow and raised back. Natural relaxed folding and slight compression, approximately twice as wide as its height. Keep it simple and casual. No rigid frame, separate cushion, extra pillow, feet, base, rug, table, bookcase, vase or plants.",
+    "file": "references/G055/generated/G055-01.png",
+    "note": "根据玻璃地面两侧机位还原白色豆袋椅和细滚边。被黑色边几遮住的前角、背面及座面下陷程度为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "fbc244f32051d43d1374eb9fe7d8ed5b66224ce4b543478207d9dc9ec3f3a87a",
+    "inputSHA256": [
+      "b50388a42f8c9badf410da9a48227c12ae9f7f2e8a24de0213b8f2f1a5751ca8",
+      "247ad82da34383f3357a7410541c74214a429cc83afcbd60cfb1fe305b047244"
+    ]
+  },
+  {
+    "id": "G057",
+    "paths": [
+      "references/G057/02m20s.png",
+      "references/G057/02m19s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Images 1 and 2 show the same small open wooden bookcase, partly obscured by a white floor cushion. Reconstruct the bookcase and its books together as one item. Keep exactly four cubbies in two columns and two rows, made of square-edged, pale, subtly grained oak boards. It is slightly wider than tall, with two upper and two lower rectangular openings and a single central vertical and horizontal divider. Flat bottom, no legs, no additional shelf. About 80 percent of the volume contains slim everyday books standing upright and leaning a little in loose groups, in the understated ivory, faded red, navy, brown and black arrangement shown, no legible lettering or logos on the spines. View from slightly above toward the right side, gentle three-quarter angle. Remove the armchair, plant, vase, framed print, device and all items above and in front of the shelf. Upper surface bare.",
+    "file": "references/G057/generated/G057-01.png",
+    "note": "保留两行两列格口和成组书脊，补全豆袋椅遮住的右下格。书本数量、背板和底座为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "77f460458a4a7474f18e742cd86ec67e6403e8e208ba48304aaa6d7cb58bbd84",
+    "inputSHA256": [
+      "c45fb33248822c8142b69dbe79771344232efef2db489a0269b3d5fc3516e4f5",
+      "0ab22165968b06a57601696a895a41faeca2fc81ff8c8d5305a9872bc861e44a"
+    ]
+  },
+  {
+    "id": "G060",
+    "paths": [
+      "references/G060/02m20s.png",
+      "references/G060/00m38s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. A single empty glossy black sculptural small accent table. Image 1 defines the shape and proportions, image 2 viewed from below confirms that this is a continuous solid drum body. Recreate the deep, weighty cylindrical black base, straight sides with a subtle bevel at the bottom, a much shorter recessed round neck abruptly stepped inward at the upper third, and a slightly wider thick circular upper drum with a flat black top and softened undercut. Diameters from bottom to top approximately 0.88, 0.64 and 1.0. Total height about 1.3 times tabletop diameter, with the lower base about 58 percent of the height. A single irregular thin, warm caramel colored vertical streak follows the glossy dark surfaces like the narrow line in image 1. Keep the finish very dark reflective black, with controlled softbox highlights. Frontal, elevated enough to see a thin ellipse of the entire bare top. No flowers, vase, other objects on the table, open storage, legs, handles, fabric or carved ornament.",
+    "file": "references/G060/generated/G060-01.png",
+    "note": "按台面平视及采光井仰视保留黑亮束腰鼓形、上下圆柱比例和细暖色竖线。台面遮挡区、背侧及竖线走向为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "39fc0595cab98cb15acad68a5564ff3e9625724a5019925ddaf40bb5fba414ae",
+    "inputSHA256": [
+      "d4cecd23c9400213de7ef363b2a5d2e49799d9cc0da68d0132b51435cbe61a8b",
+      "467b49c3560bacc8c648e2d17ab88d7af6fb46e331058e6d9ff97ecca0571303"
+    ]
+  },
+  {
+    "id": "G061",
+    "paths": [
+      "references/G061/02m20s.png",
+      "references/G061/00m38s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One petite sunflower arrangement in a sculptural creamy ivory ceramic vase. Use image 1 as primary frontal silhouette and image 2 as help for the flower crowns. The matte vase occupies a little less than half the arrangement height. Its precise profile from top to bottom is a plain narrow vertical cylindrical neck, one rounded bulging donut-like belt at midheight, and a similarly narrow very slightly flared lower foot with flat bottom. A few long green stems branching left and right carry about five small yellow-orange sunflowers with dark ochre centers in a wide loose V, one seen from behind and another drooping to the side as in the original. Sparse medium green leaves. Near-front product view just above the vase rim, show full bottom. Remove the dark table and the room including all other furniture.",
+    "file": "references/G061/generated/G061-01.png",
+    "note": "对照第 140 秒正面和第 38 秒仰视补出米白陶瓶的鼓形腰部及黄色花头。花头数量、背面绿叶和瓶底直径为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "4a350fc23ce586d811ccc97d43f080dfc3059248ffc35e7ffec9ede4a9477a9e",
+    "inputSHA256": [
+      "598e60dcc59b336930ca2edee84b63ba5edb8b14464236e510a48bb3935aa107",
+      "af5e901700d7580a304debaa19d72ea692dab70b020f2cb20108e8faa5432c5d"
+    ]
+  },
+  {
+    "id": "G062",
+    "paths": [
+      "references/G062/02m18s.png",
+      "references/G062/00m07s.png",
+      "references/G062/00m38s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One complete indoor Christmas tree cutout. Images 1 and 2 give its shape and ornamentation, image 3 is a close look from below to identify the darker undersides of the branches. A tall slender irregular cone, width slightly over half its height. Fine, dark forest green needle branches with natural staggered tips. Preserve the slightly right-leaning top twig with a few silvery strands. Tiny restrained warm-white pin lights dotted among the branches and long narrow vertical silver tinsel icicles scattered individually, with a few delicate silver snowflakes. Preserve the dark green texture and open negative spaces between tips. Bottom branches nearly conceal a low, plain dark stand. Product shot from straight ahead, full tip to base. No baubles, stars, red ribbon, presents, decorative pot, furniture, extra garlands, snow, glass floor or surroundings.",
+    "file": "references/G062/generated/G062-01.png",
+    "note": "据两处餐厨回望及井口仰视还原深绿针叶、竖向银饰和暖色灯串。木桌挡住的下层枝梢、树架和灯点数目为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "d9e4df1331f0ba8c4aa166a93f17208b4802e5eb18f33b6a03b3acd926f17cdf",
+    "inputSHA256": [
+      "e6d83175445ae0504ceae2ed7c3df74e0600d8df56738446575a1014a20f8dbb",
+      "aef7d7a136c854683ff3ae2e9ef4a5619dfd6d2472518a0fadf124afd894dc1f",
+      "0646e237087015cb837e9e6cd8df1ef376f392c977f39bf525b5471868555bc4"
+    ]
+  },
+  {
+    "id": "G063",
+    "paths": [
+      "references/G063/00m21s.png",
+      "references/G063/00m15s.png",
+      "references/G063/00m24s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. Reconstruct one free-standing open offset cantilever garden parasol including its support and weighted base. Image 1 supplies the warm sand taupe canopy profile and underside struts. Image 2 supplies the structure from base to top. Image 3 shows fabric and rib detail. A broad shallow square tan fabric canopy with a small raised vent cap, pale grey aluminum ribs radiating from one flush central hub, dark hinge joints. Exactly one aluminum mast stands offset to the far left in a low thick square graphite-grey weighted base with subtle molded panels. A thin support stay and elbowed main arm angle out from the mast to hold the canopy over the completely empty area to the right. Clear view from just below canopy level at a slight angle to see the underside, full base and pivot. Keep all canopy corners within the image. Total span somewhat greater than mast height. No central pole below the canopy, no second support. Remove chairs, table, planting, walls, house and awnings.",
+    "file": "references/G063/generated/G063-01.png",
+    "note": "以第 21 秒确定伞帽与伞骨，第 15 秒确定侧柱及配重。伞面远端角、背部铰链和被遮挡的底座轮廓为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "0f1fdeadf4144ce8f61000b5f8271d6e3ecad1fa8d87c294d32a64e93f0af29b",
+    "inputSHA256": [
+      "8bc8e0dc24fe1a75d93c2e2721b62968cfbcc85a1d9402e012677c3b08c86c77",
+      "47d82f8ef56d4fb17314e1e231f6b167bfdd4890f6a46b9a5fc53a70a102bfcb",
+      "2a5e1328d330b0d9bf24e2636232e85b5beab20a3126e945f81150773d4b1900"
+    ]
+  },
+  {
+    "id": "G064",
+    "paths": [
+      "references/G064/00m15s.png",
+      "references/G064/00m20s.png",
+      "references/G064/00m16s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One compact round black outdoor bistro table shown bare in a three-quarter view a little above the top. All three references are different angles on this same circular table. Preserve its thin, flat, plain satin graphite tabletop with a slim dark rim. A single central open pedestal formed by many evenly spaced thin round vertical black steel rods around two circular metal rings. The pedestal tapers gently in towards its upper end and flares slightly wider at the floor ring, giving the subtle fluted silhouette in the reference. Through the gaps, the opposite rods should be visible and remaining holes transparent. Bottom ring approximately half the diameter of the tabletop, total table height about 0.88 times the diameter. Do not reconstruct any rod belonging to the surrounding chairs. No chairs, planter, fruit, drinks, umbrella, solid plinth, extra legs or decoration.",
+    "file": "references/G064/generated/G064-01.png",
+    "note": "根据三张伞下实拍保留深灰薄圆桌面与黑色细杆底座。移除餐椅和桌面陈设，杆件总数、环口直径及连接方式为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "34017af3b732b9a477bcdf1f447cf005473ff67dea0b46a919d2012e614e829a",
+    "inputSHA256": [
+      "c1192ed17f06923b7f19826f41521f20ef46047c500e25b9a4f6837c893005bb",
+      "9a420b10ef030f5b1e8086acbb46598513be7c90203ad61598a7992ae2899cac",
+      "3b18cbbf85655520b97c1520acf3d6109acdc58deed0ed8c581b41b5e5241bb4"
+    ]
+  },
+  {
+    "id": "G065",
+    "paths": [
+      "references/G065/00m15s.png",
+      "references/G065/00m16s.png",
+      "references/G065/00m24s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. ONE open folding patio sling chair only. Use the rightmost chair in reference 1 for proportions, reference 2 for the frame and upholstery construction, reference 3 for the gently upward bowed top rail and edge binding. The result must depict a single complete identical chair in an unobstructed low front three-quarter catalog view, with the chair facing slightly left. A wide, low, cream canvas seat held in tension between a graphite powder-coated bent tubular frame, a gently reclined, flat rectangular cream canvas back, rounded reinforced edge bindings and a visibly exposed bowed black crossbar extending slightly above the top of the fabric. Slim light honey wood armrest on each side. Show dark tubular folding side frames curving continuously across floor level with small round hinge pins at their joints, just as in reference 2. Clear open space under the seat. No thick padding, loose cushions, throw, extra chairs, printed lettering, number, label, wall, patio, table or parasol.",
+    "file": "references/G065/generated/G065-01.png",
+    "note": "以右侧折椅的后斜视图和椅背近景确定金属弯管、帆布与木扶手。只补一把，坐面前缘、内侧铰链及被桌子挡住的支架为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "60f4c027c37c678a11d4092b8731a5bdef45db306615b7ac485b67eae1c3f6b6",
+    "inputSHA256": [
+      "13acef21721df81b89fed0855294bce3cad479d2fc1052f886e3e5d8791bc049",
+      "a41b7fb84e1c07234beccb7926e052a1a0c95a6f291e9659bd25df9b5ba384c8",
+      "a9b2c6441c5955673fed934e392a0a48c0067dbbdecb8fefa59c6760d4a6cf8c"
+    ]
+  },
+  {
+    "id": "G071",
+    "paths": [
+      "references/G071/00m18s.png",
+      "references/G071/00m16s.png",
+      "references/G071/00m14s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One slender outdoor freestanding accent lantern, unlit, from a slightly elevated front three-quarter angle, matching all three photographs. The overall height is about three times the base width. Thin flat square charcoal-colored metal base plate at the bottom. Four very slender dark metal corner rods rise from the plate at a slight inward incline. The lower quarter is visibly empty air between the rods, then a gently tapering square-frustum lantern shade with closely spaced fine vertical golden tan reed-like lines, wider at the bottom and narrower at the top. Straight, crisp corners all along the four flat faces of the shade. Slender pale upper rim and small flat dark top plate as shown. The frame has almost no visual mass. No round cylinder, bulb on top, handle, pagoda, tree, pavement, background wall or gate.",
+    "file": "references/G071/generated/G071-01.png",
+    "note": "依三张院门机位还原窄长梯形竖纹罩、纤细暗色支架及方底座。灯具用途、顶口、背面和罩材为推定，参考图按未点亮状态表现。",
+    "method": "内置 ImageGen",
+    "sha256": "3e3a514b695ea7a307cf7bba9c405134b43d5ee338de4371ee6062112a094837",
+    "inputSHA256": [
+      "42c772818e00074e0f0c8fde871957528248bacaa26b46c203b1c03082226648",
+      "642db2704ef5b19a212bb877a1ce12318782393c93e95f4dddc56da00616a45f",
+      "0207c880ba4a79508e1dd744e2e9bd8a6ebe7e4849242917b6036ef23f6c9593"
+    ]
+  },
+  {
+    "id": "G074",
+    "paths": [
+      "references/G074/00m17s.png",
+      "references/G074/01m20s.png",
+      "references/G074/00m14s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One complete sculptural topiary tree planted in its own simple square low masonry planter. Reference 1 defines the planter and trunk, 2 the high-resolution foliage silhouette, 3 the overall scale. Reconstruct a thin warm grey-brown woody trunk at the center of a low rectangular off-white smooth stucco planter with a plain flat rim and dark recessed soil showing. Front three-quarter view, enough elevation to see some of the soil. Make the visible tree above the soil about 3.3 times as tall as the front wall of the planter. The trunk separates into multiple elegant open bare branches, supporting roughly eight naturally irregular small, airy, distinctly separated pompon crowns of fine bright yellow-green leaves in a tiered asymmetrical arrangement, highest at top center and upper right. Preserve the gaps between the small tufts rather than making one mass. Planter is simple with vertical sides, broader than high. No gate, back wall, adjacent shrubs, other leaf masses or lights.",
+    "file": "references/G074/generated/G074-01.png",
+    "note": "方池与一株球冠树成组，主枝和树冠分层参考院内视角及餐厅回看。被墙挡住的池体背面、土面、株距与枝叶密度为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "b395188713b30b6974c03f0fe68947dfd17b55328768ccfabab7e2c07986c939",
+    "inputSHA256": [
+      "dc2d0e73289a61ae2639c1bbef5243b30c1df78f4d22cfb5b9d61bf8d6d4a284",
+      "20c9c900dc0fa191ad367612ef0f668454e7960576473f341a4651a9c6754911",
+      "04b430f61724b4a3298029c36810c5789a5c29ce761226e79004856dacf55a36"
+    ]
+  },
+  {
+    "id": "G076",
+    "paths": [
+      "references/G076/00m19s.png",
+      "references/G076/00m18s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One isolated pair of neighboring landscaping trees, as a single planting group from the long planter. Use both reference views for the arrangement and plants. Show only the two taller tree forms, whole and uncropped from ground-level stem bases to highest leaf tips. At left is a taller yucca-like multi-cane woody plant with closely grouped fibrous brown stems of different heights carrying two spiky rosettes of green sword-shaped pointed leaves with lighter margins. At right, separated by a natural narrow gap, a thin tan forked stem with just two round, closely trimmed, fine green foliage tufts on bare branches, large high ball on right and smaller lower ball on left like the photos. Keep their tops at different heights, the tallest yucca blade a little higher than the right clipped ball, bases ending at the same level. Front view from near level. Complete the hidden lower trunks plainly. No separate pots or planted trough, roots, wall, earth slab, fence, low ferns, orange-leaf foreground potted plant, or other vegetation.",
+    "file": "references/G076/generated/G076-01.png",
+    "note": "仅保留长花池中高位剑形叶丛和双球造型树，低矮盆植独立在随件中。两株基部、被盆栽挡住的主干、背面叶序和具体树种为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "2e1414068f53495da01b84a825a27805fa2cde7c41989743d69ebc92bc473ec4",
+    "inputSHA256": [
+      "0a50a5a36de4dc2025b64149778f2da607bafb6ebe53a15311cb788e09a85810",
+      "bbbf87b77f058c2d987023445ea21fb5be2708c40c1e8dff1d158586e2adaa6e"
+    ]
+  },
+  {
+    "id": "G085",
+    "paths": [
+      "references/G085/00m28s.png",
+      "references/G085/01m14s.png",
+      "references/G085/01m07s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One entire compact clump of the giant-leaved tropical planting outside the kitchen window, fully framed from the stem bases at soil level to the tallest leaf tip, no planter or soil required. Image 1 shows the group and lower leaves. Image 2 shows the broad paddle-shaped leaves and strong middle veins. Use image 3 to reproduce their rolling curvature and papery natural edge splits. Many elegant, elongated upright pale green petioles emerging together at the base, bearing broad strelitzia-like banana leaves spreading into a fan at staggered heights. Include olive green and brighter light green leaf surfaces with closely spaced parallel veins, one leaf curving out low to the left and a few mild dry edges. Lower foliage tapers naturally into narrower overlapping leaves. Preserve a believable sparse silhouette with individual leaf gaps and each tip entirely inside the frame. Near-frontal view from just below mid-height. No flowers, additional tree, massive trunk, root ball, pot, planter, pipes, white equipment, window, house, plastic box or wall.",
+    "file": "references/G085/generated/G085-01.png",
+    "note": "比对后院与厨房窗内机位补全一丛大叶植物，保留挺直叶柄、平行叶脉与卷曲裂口。完整冠幅、基部遮挡和叶片数量为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "5b800819b927f449030267f68980f35b2841f7e1c8c516ab57125e72f0b5caf3",
+    "inputSHA256": [
+      "6650012b6346cd0f9e0226be60c8ef5ad116ff050e2d4238def6fed3e700bbfe",
+      "e4e434f6a827c8fcf7a3b09e2a5dff7f2591836d7e5f55a3881b40b40a1f25f8",
+      "d52e548e6defdb1910389b6f9457bd97ecd13f23602314a5434388c1f9c9db7c"
+    ]
+  },
+  {
+    "id": "G086",
+    "paths": [
+      "references/G086/00m25s.png",
+      "references/G086/00m24s.png"
+    ],
+    "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One complete unlit modern outdoor vertical wall sconce only. The first image shows its almost square ends and tightly fluted diffuser, the second image shows it from the opposite side and confirms depth. Present a near-frontal three-quarter view, the narrow right side visible, keeping the vertical axis true. A tall narrow, straight ribbed frosted glass cover, about three times as high as the sconce is wide, with many thin continuous vertical flutes, translucent ivory-grey edges and very gently rounded corners. Behind the diffuser is a narrow rectangular dark charcoal metal backing plate. A pair of thin projecting flat rectangular black horizontal plates form a shallow canopy at the top and a little sill at the bottom, each reaching just beyond the glass. No protruding bulb or lantern handle. Float the entire fixture on alpha without a mounting wall, cables, masonry, scenery, illuminated halo, or second light.",
+    "file": "references/G086/generated/G086-01.png",
+    "note": "依据窗外和洗手台上方同款壁灯校对细竖纹透光罩、上下黑色薄板。原片未点亮，背板深度与固定方式为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "df8bbdb6efdd26d81cda95b789630d342e3e3f8221fdeba44cde0e699e162e6e",
+    "inputSHA256": [
+      "b04f3f4fc24cba43f3450b8d241f9037b1fc8b6ab563718a9600ad12ef3a92aa",
+      "ddddc60128566449022bc74a4feda3e4f7c6e743a27f080cd63090562eef2490"
+    ]
+  },
+  {
+    "id": "U001",
+    "paths": [
+      "references/U001/01m55s.png",
+      "references/U001/01m46s.png",
+      "references/U001/01m58s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the warm ivory double bed from the foot corner, image 2 the bed from the bathroom, image 3 confirms its split base, short dark feet, upholstery and linen details. Make the bed with its matching bedding as one assembled product. Front three-quarter angle from slightly above mattress height, headboard toward upper left of photograph and near foot corner toward lower right. Low twin-box ivory upholstered base with a seam at the foot and short dark cylindrical feet. Wide, unadorned low ivory upholstered rectangular headboard with softly radiused upper corners and a restrained row of faint pressed dimples. Two simple ivory sleeping pillows with thin dark brown edge piping. One smooth warm-white duvet with fine dark piping around the edge and turnover, the top folded back crisply at the pillows, sides hanging naturally with the same few soft folds and partly exposed front base as in image 1. No throws, extra cushions, bedside tables, wall panel, decorative pillows, lamps or colored underglow.",
+    "file": "references/U001/generated/U001-01.png",
+    "note": "据床尾、局部圆角床头与细色滚边补全双人床和床品。被门框挡住的床头宽度、两枕布置、床脚间距属推定。",
+    "method": "内置 ImageGen",
+    "sha256": "8b97e919ca8f20f7f64aaacdb7e953aa4414e20a70a8f833ac1c2ddaa13d9ada",
+    "inputSHA256": [
+      "0bfb7c02a989dd534c6b6e22a84b6a25f1f7a0bd97367cf2a4d1389216119325",
+      "38ecb160765b8bc27faf46434cac267d08174016c9a1d6ad980760f9fc50dcd7",
+      "87c3a54f8e4de60b28d972ea40050dab65c1480394d386f756f3b28e37d00c50"
+    ]
+  },
+  {
+    "id": "U004",
+    "paths": [
+      "references/U004/01m31s.png",
+      "references/U004/01m55s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the front of the suspended bedside drawer and the slight overhang of the thin dark top, image 2 shows another angle of the matching bedside cabinet. Reconstruct a single clean, shallow, wall-hung floating nightstand on its own, horizontal charcoal rectangular slab with one wide handleless flat front drawer, a fine dark horizontal reveal below the thin top, square corners with tiny softened bevels, matte dark graphite finish with subtle broad reflections. Approximate proportions width 55, depth 40, height 22. Camera slightly elevated from front right, revealing top surface, full front panel and one side. The back mounting plane is concealed. Nothing is placed on top. No free-standing legs, no visible bracket, no lower shelf, cables, plugs, flowers, vase, bed or walls.",
+    "file": "references/U004/generated/U004-01.png",
+    "note": "据床两侧柜体露出的台面与悬空下沿还原单只床头柜。柜深、抽屉数量和背部安装方式待核。",
+    "method": "内置 ImageGen",
+    "sha256": "c76bed622141738f1c7699ab997284e7324670e0c6cc7b32ed1bea0da98cd7df",
+    "inputSHA256": [
+      "69b23685600df2d5f836754b1bfce9369a8b7a0ed07a22c2703fe37d72060b5c",
+      "3ec807c7c43e3925a2a99817a6ba454f011454c0646efd0fcffd8efca8526f74"
+    ]
+  },
+  {
+    "id": "U005",
+    "paths": [
+      "references/U005/01m55s.png",
+      "references/U005/01m31s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 is the full drop of a single minimal matte-black bedside pendant, image 2 confirms its fine cable and slim tubular downlight. Straight-on close product portrait of one complete ceiling pendant in its hanging position, from the top of its short black round disk-shaped ceiling canopy to the small open lower end of the matte black tubular light. Very thin straight dark suspension wire perfectly vertical and attached throughout, about four and a half times the length of the lower cylindrical pendant tube. The small cylinder at the bottom is very slender, about ten times as tall as its diameter. The ceiling mounting puck at the top is twice the diameter of the hanging tube. Show legible edges against transparency, realistic metallic highlight along one side. Show just one single pendant with the lamp off. No shade, oversized bulb, glare, ceiling, other fitting or furniture.",
+    "file": "references/U005/generated/U005-01.png",
+    "note": "根据两侧吊线、窗侧圆形吸顶座和细黑灯筒还原一盏床头灯。吊线长度比例取自可见侧，灯筒底部结构推定。",
+    "method": "内置 ImageGen",
+    "sha256": "31b40fb30c908db6edc5efd7e9fe3ce21323797cbaf89911e955951ec7de89a1",
+    "inputSHA256": [
+      "e6c5562e22296a8b94cb6f0c6385b09eed8a0b379a6c1ee1899d731614bb35dd",
+      "10c501e8e7593c5d4674f9c43b98fd4a36a15b14f285f0a30c42b8a7a3728390"
+    ]
+  },
+  {
+    "id": "U006",
+    "paths": [
+      "references/U006/01m55s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. The only image is a partially foreshortened piece of wall art to the side of a bed. Reconstruct this single complete framed work in an undistorted near straight-on upright view, just enough slant to see the narrow black-brown left edge. Tall narrow vertical format, about 0.62 as wide as tall, with a hairline dark metal rail and a generous warm white mat. A single pale, very low-contrast grey-beige fine-line sketch occupies the inner tall rectangular panel. The details are indistinct. Infer quiet, faint organic contour drawings with layered arcs, delicate verticals and a pale diagonal mesh pattern, muted warm grey ink on light cotton paper, similar to the visible fine lines. Restrained, soft and nearly monochrome, no strong central feature. No black graphic motif, people, text, signature, labels, wall or furniture.",
+    "file": "references/U006/generated/U006-01.png",
+    "note": "按实拍的窄竖框、白色衬纸和灰调线稿补全画芯。原画题材不清，画面仅用于比对明暗和比例。",
+    "method": "内置 ImageGen",
+    "sha256": "821ff573ce9edc3ec6050efd2e8d22d559b16d0b2d258d4a17c7e00eef623dfa",
+    "inputSHA256": [
+      "4a0cdc48864d4e62d6c5e8b180371d3f7fa9a6757fc3f928c6254d8d857a0f4c"
+    ]
+  },
+  {
+    "id": "U007",
+    "paths": [
+      "references/U007/01m58s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1, a small crop from a bedside table, is the single reference. Reconstruct only the little ivory ceramic vase WITH its subtle spray of decorative pale off-white flower stems as a single bedside arrangement. Camera at vessel height, very slightly from above and left. This is a minimalist, flattened semi-circular flask silhouette viewed on its broad side. Smooth matte ceramic, quiet warm ivory, wide flat foot with softly curving shoulders which rise into a short narrow tapered neck and a tiny mouth. Height of the vessel is slightly less than its width. A few delicate, sparse warm-white petals on thin gently curving stems come out of the neck, reaching upward and principally toward the left, just as pictured. The vase occupies the lower half of the arrangement. Natural rounded irregular petals, subtle studio highlights and believable ceramic thickness. No tabletop, outlet, dark wall, electronic device or bedding. Do not add foliage in other colors.",
+    "file": "references/U007/generated/U007-01.png",
+    "note": "依照床头柜上的半圆瓶腹和向左散开的浅色花枝补全。花数、花瓣轮廓、瓶颈和侧面厚度根据小幅原片推定。",
+    "method": "内置 ImageGen",
+    "sha256": "e456070250c35cb1bbce64ed0df84e0e5c96380c67474bfa713cc18f813955d3",
+    "inputSHA256": [
+      "031656732c177fa7cf15fc3b4c30afd75ced6480e6ff9832d36a1a67be84efde"
+    ]
+  },
+  {
+    "id": "U008",
+    "paths": [
+      "references/U008/01m55s.png",
+      "references/U008/01m58s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 is the main shape, image 2 clarifies the thin cord. Isolate one floor lamp in full, as seen from the front with a very slight three-quarter turn. A slender, honey-colored natural blond wood staff leans a few degrees to the right as it rises from a modest flat stabilizing base. The lower portion thickens into a rectangular wood sleeve. A compact warm white shallow drum shade is mounted off-center to the right near the top, with the wood staff continuing above its rim by about one shade height. The unlit shade is smooth, with a fine fabric texture. Include the thin black cable that falls from underneath the shade alongside the staff and a small pull cord. Infer a minimal thin low foot in matching timber, centered to balance the cantilever. Avoid the black vertical shape belonging to the window or wardrobe behind the lamp. No tripod, glass, base cabinet, stool, second rod or furniture.",
+    "file": "references/U008/generated/U008-01.png",
+    "note": "还原微斜浅木立杆、向右伸出的米白灯罩和细线。原片床挡住下段，底座、灯罩截面及线缆末端属于推定。",
+    "method": "内置 ImageGen",
+    "sha256": "bc3ff7580ee76e29dcc5610632967db888a2d31fa39cafaac541bff78acef914",
+    "inputSHA256": [
+      "0b4cf7f175c79684a5d14409b977af39c7ed7a1c32a29e84daeff47887256ba6",
+      "415a0f0fc81c13ed1673c1794c584b5294de1a2a7bed8aaf696a5c1abdd275f0"
+    ]
+  },
+  {
+    "id": "U009",
+    "paths": [
+      "references/U009/01m55s.png",
+      "references/U009/01m46s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 is a close view of the translucent white curtain and image 2 shows the full width of the same bedroom window from a distance. Reconstruct one uninterrupted, fully drawn floor-length WHITE sheer gauze curtain hanging in air as a single installed curtain asset, viewed nearly straight on, with evenly spaced long fine vertical folds. Width a little greater than its height. Fine, almost transparent voile, narrow concealed top heading and subtle stitched hem with gently relaxed waves at the lower edge. Soft cool-white cloth with very light gray shading in the folds. Preserve its semi-transparent gauze qualities with variable alpha where light passes through the hanging cloth. The light blue window tint in the photo is environmental, leave the fabric white. No view through to an exterior, no window frame, wall, ceiling, hardware, roller, central opening, drapery swags, lampshade, rod, floor, bench or decor. Show the full uninterrupted hem and top.",
+    "file": "references/U009/generated/U009-01.png",
+    "note": "按窗边白纱帘的连续竖褶和透光感补图。帘头和下摆受吊顶、窗凳遮挡，宽度、褶量及落地高度需按窗洞调整。",
+    "method": "内置 ImageGen",
+    "sha256": "e9cda343825b3b500db2c77f599be39265aaae949140c65fe3a0619a62e86a06",
+    "inputSHA256": [
+      "11d5488e15c78bfaffaa8ca1769347a495b3d8bfbf89826988488329257315df",
+      "2f127aad9744591d3d6e23627fcac66f569cd5ff207bc2c1c33114f278067274"
+    ]
+  },
+  {
+    "id": "U010",
+    "paths": [
+      "references/U010/01m55s.png",
+      "references/U010/01m47s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the left cushion and circular end of a single cylindrical bolster on the window bench, image 2 shows the right side, thin dark frame and end leg of the same bench. Show one full, long, low upholstered bench with no backrest. A subtly elevated front right three-quarter product angle. Slim dark brown-black metal rectangular frame with thin square section horizontal rails and four straight slender legs at its corners, supporting a long, flat, warm ivory padded seat of softly rounded rectangular cross-section. A barely visible joint near one-third of the length, below one matching slender cylindrical cream bolster oriented front to rear, across the depth of the bench, with one round end facing viewer. Bare minimal feet, understated soft fabric. Keep overall length about four times full seat height. No additional pillow, toys, ornaments, rug, curtains, bed, room, tapered wooden legs, arms or tufting.",
+    "file": "references/U010/generated/U010-01.png",
+    "note": "依照两个方向露出的坐垫、横置圆柱枕与黑色细腿还原窗下长凳。圆枕靠一侧，框架背面与腿间距为推定，省去玩偶。",
+    "method": "内置 ImageGen",
+    "sha256": "81416c51867622b6d1aab0e752a22fef1befa440cb4f28d1c6857df363f18c42",
+    "inputSHA256": [
+      "912cd2fe273feac6ef03776e4117ae4f9f7ab77de4b622af73abd54ed95f8e5f",
+      "2f1b2254e18650011abc00276bf2e59a75aea55cb6eb684fc6bb431e83aeb9e4"
+    ]
+  },
+  {
+    "id": "U014",
+    "paths": [
+      "references/U014/01m26s.png",
+      "references/U014/01m27s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Image 1 defines the white panels next to the brown hanging module. Image 2 reveals its height and top cabinet. Reconstruct one complete floor-to-ceiling dressing room wardrobe unit, slightly taller than wide, with the closed warm white slab doors occupying the left 60 percent of the face, and the warm dusty chestnut hanging bay occupying the right 40 percent. On the left: two full height matte white flush handleless doors. On the right: one plain taupe brown top cupboard front, one open tall walnut lined recess with a single slim dark horizontal clothing rod just under the top, exactly three matching flat brown drawer fronts in a single stack with thin shadow pulls below. Omit hangers and clothes to show the interior. Quiet neutral finish and satin veneer. View from slightly left of frontal elevation, showing a hint of the left outer side panel; preserve straight vertical lines. No text overlay, gaps between units, walls, shoe racks, people, floor or other props.",
+    "file": "references/U014/generated/U014-01.png",
+    "note": "根据开放挂衣格、顶部柜门和三层抽屉补齐整体衣柜。白门总宽、挂衣杆位置和内深待复核。",
+    "method": "内置 ImageGen",
+    "sha256": "abb24a13c9517448b163dec9340771e5a9703a4d75e21574a95848c2eba0190c",
+    "inputSHA256": [
+      "15ac8446ad0f62fb71a54c96ed80fe185115ea99368dd5acd30fe521767e9baa",
+      "38ad0eaf3a9baf9a662339aa3928bbeb74833dba97480d11738b702e28c16b29"
+    ]
+  },
+  {
+    "id": "U016",
+    "paths": [
+      "references/U016/01m28s.png",
+      "references/U016/01m27s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Image 1 shows two opposing cabinet runs along a corridor. Isolate the LEFT built-in cabinet run as ONE complete representative wardrobe module. Image 2 shows this module in more detail. Present in nearly straight-on front elevation with a little left side depth. An almost square, slightly taller than wide fitted white closet unit, smooth warm-white satin flat panels with thin near invisible vertical seams. Reproduce the distinctive STAGGERED black pull-reveal slots. A pair of tall panels at left has a continuous narrow black horizontal incision at 60 percent height measured from top, stopping near center. A pair on the right has the black horizontal incision about 42 percent down from top, starting at the center. The two slender inlaid slots are separate, offset vertically, with no slanted segments or handles. Fine hairline at plinth. No corridor, no glass door, reflections, lights, trim, floor, opposing wardrobe, walls or accessories.",
+    "file": "references/U016/generated/U016-01.png",
+    "note": "以通道左侧柜为样式，透视校正后推定两段错位黑槽和柜门分割。对侧柜只做外观参照，长度应随白模调整。",
+    "method": "内置 ImageGen",
+    "sha256": "82adab79aa2b64153176ee98e2e89095090d5cb920e7194c97b44d1dfa2e5f60",
+    "inputSHA256": [
+      "c52cfedf81ba27352000721e08933862862d84b9f6e65a8431a3ac1bfb4bbfe2",
+      "a36e01d66ca3880e7c5e02e9636a1a05bc6e01db8c7a17c34f44920f305f1a93"
+    ]
+  },
+  {
+    "id": "U017",
+    "paths": [
+      "references/U017/01m52s.png",
+      "references/U017/01m29s.png",
+      "references/U017/01m28s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Reconstruct just one freestanding tilting full-length dressing mirror on casters. Image 1 is authoritative for the complete arched silhouette, side supports, pivots and wheel base, images 2 and 3 confirm frame and curvature. Front three-quarter view with the reflective face almost straight-on and a subtle rearward tilt. Tall narrow mirror panel whose height is approximately 3 times its width. Perfect semicircle rounded top, straight sides, square lower corners with a thin satin silver rim. Elegant polished chrome round uprights on either side run from the pedestal to just halfway up the mirror at small pivot bolts. A thin chrome crossbar below the mirror connects two parallel short tubular feet running front-to-back. Four very small dark casters, two per foot. Strong coherent chrome highlights. The mirror surface itself must be opaque clean neutral silvery gray glass with a restrained soft studio reflection taking the place of the reflected room. Empty reflective surface. No reflection of a person, furniture, doors, thermostat, switches or bedside table. No surroundings, ottoman, additional stands or text. All wheels and the arched top in frame.",
+    "file": "references/U017/generated/U017-01.png",
+    "note": "依据拱顶镜轮廓、两侧支杆和底座复原单体，保留极薄银框。右脚及脚轮间距按对称推定，镜面去除原房间倒影。",
+    "method": "内置 ImageGen",
+    "sha256": "b6015f95fdab1310eb7812ba715e11ea96a8f5ca757f5af6aa1e9d1601770f7a",
+    "inputSHA256": [
+      "97a15adeacdfaf7ee6dc9f07b7dd86ddb23f89fdfe27f5471ffcde68e6d75b93",
+      "6ccbf4859c2b7202f790c6f15da23a6a89512f8dfd77b0494ff82ffa13993617",
+      "fdc372a9cd5741470164bd0ebec45febbc87a7e0b0ddd4b159527efbfe392786"
+    ]
+  },
+  {
+    "id": "U018",
+    "paths": [
+      "references/U018/01m29s.png",
+      "references/U018/01m53s.png",
+      "references/U018/01m28s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the low square ivory dressing-room ottoman, image 2 shows its recessed tufts and crossing seams, image 3 confirms the softly rounded lower corners and thin dark bottom plinth. Produce this one complete ottoman in a high front three-quarter view so the square top and two side faces can be compared. Its width and depth are equal, each about 2.1 times the low height. One thick, gently squared, very slightly convex block upholstered continuously in pale warm ivory short velour. Two longitudinal and two transverse very shallow seams; their four intersections have tiny soft pulled-in dimples in a 2 by 2 pattern. No visible buttons. Corners have a generous soft radius and the sides roll downward smoothly into a narrow recessed espresso brown toe plinth. Maintain a simple minimal outline, no legs, no dramatic quilting, no separate pillow, no heavy pleats. Erase subtitles from the reference completely. No mirror, wooden floor or rug.",
+    "file": "references/U018/generated/U018-01.png",
+    "note": "依照软凳的低矮方体和细暗底边补全下沿。坐面的浅收口和分缝可见，拉扣数量与底座后侧结构待核。",
+    "method": "内置 ImageGen",
+    "sha256": "94a786f0b48407ead1ea807af0baa02a0311adce64c4329305b1b7511867a62f",
+    "inputSHA256": [
+      "b936e3efccb3321f2debfd45116b4662e0e53a7642ac0c78492f29ef15bffee2",
+      "dcba0673ccc16a03d450e2015d6b79761d961a76c14393764c9f7e5d9cffbf2c",
+      "7c4206516160273e6278b748bccaf65d97463057e907ccd746e6c5c251bc2510"
+    ]
+  },
+  {
+    "id": "U019",
+    "paths": [
+      "references/U019/01m53s.png",
+      "references/U019/01m45s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 is the main reference for the graphic pattern and full outline of the floor mat. Image 2 confirms the reverse view. Produce one complete rectangular low-pile bath mat. Directly overhead orthographic flat lay, long edge horizontal, width about 1.55 times its height. Four subtly softened corners, black bound edges and subtly fuzzy cotton pile. Replicate the bold irregular black and warm ivory zebra design of image 1 as seen from above, including the asymmetrical sweeping chevrons coming in from each short edge and the curved central band of close parallel wavy streaks. Keep black predominant, with textured off-white markings following the contours. Solid opaque rug including its black portions. Do not introduce paw prints, text, fringe, new borders, room, tile, wood, furniture legs or an animal. Fully isolated single product, ideally suited to reference both shape and texture.",
+    "file": "references/U019/generated/U019-01.png",
+    "note": "原片斑马纹地垫按完整长方形俯视展开，黑底和白色弯纹据实拍。被门框和软凳挡住的角与图案走向为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "a4b4f5e2770dd9a93c120d50cf03a50ba4b791cef732eb1df5f114827879d149",
+    "inputSHA256": [
+      "170118941bfe005b6e762f62b91152af3b08719db73fdb7e4e241eba45a8bfa3",
+      "ffc2e78177c0f98662e19104452bc855afa43d0b0c686e14e11cd42e9004fc96"
+    ]
+  },
+  {
+    "id": "U020",
+    "paths": [
+      "references/U020/01m31s.png",
+      "references/U020/01m30s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Reference images 1 and 2 show two angles of the same warm white two-door wardrobe occupying the center. Reconstruct ONLY that cabinet, a tall plain wardrobe tower about twice as high as the width and half as deep as the width. Keep the slim neutral-white panel edges, a single very fine vertical seam slightly to the right of center dividing two doors, tall full-length flat satin off-white fronts, very minimal recessed plinth just above floor level. No top division, hardware, pulls, feet or decoration. Very shallow three quarter view, show a narrow right side, strong straight parallel edges. Exclude the darker pink open unit to the right, door trim at left, ceiling and floor.",
+    "file": "references/U020/generated/U020-01.png",
+    "note": "白色高柜仅补全遮挡端部，保留两扇通高门和细中缝。两扇门的实际宽度与右侧板深度待量取。",
+    "method": "内置 ImageGen",
+    "sha256": "bd04aa8b7b6904cecac2fb9c0bdc71c5f21ac2f847e650a17a58c8236f848a9e",
+    "inputSHA256": [
+      "25ec85c2f8f257f59342d2b5b908bb1e18d3166cce1d848306737deb2b08f481",
+      "bd0c929126b3d2da0fcbd7821a88eacf48890617d2f19e62ecf9cf972e5a151d"
+    ]
+  },
+  {
+    "id": "U021",
+    "paths": [
+      "references/U021/01m31s.png",
+      "references/U021/01m30s.png"
+    ],
+    "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Recreate the single integrated dressing nook in dusty pinkish brown from these two images with no clutter. Image 1 is the authority for the whole near frontal composition, image 2 shows drawer grooves and lighting. Tall rectangular built-in furniture block, about twice as high as wide, with thin continuous side cheek panels from top to bottom. From top down: exactly two flush handleless wall cupboard doors with center vertical seam occupying the upper 28 percent. Below them, a full-width shallow empty open shelf. A concealed warm LED strip under that shelf washes onto a second taller blush display niche with back panel, containing a slim muted grey socket plate flush at back right. The niche terminates in a simple flat desk surface above four drawer fronts in a precise 2 column by 2 row grid, divided by a dark recessed pull. Open recessed knee-space below all drawers with matching back. Use a warm dusty terracotta-taupe satin lacquer, slight grain. View nearly straight-on from a little above desk height with slight left-side depth. No adjacent white wardrobes, flowers, teddy bear, cosmetics, electrical cables, adapters, floor, lettering or loose props.",
+    "file": "references/U021/generated/U021-01.png",
+    "note": "梳妆柜保留上柜、双层壁龛、四抽及底部空位。去除台面杂物，侧板厚度和灯槽尺寸为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "b3474baf5ca322475bdc272c6ff4d1c9d07501960ff6ce438645829742eef064",
+    "inputSHA256": [
+      "a5a836204a57477c624a043278d6d3bccc51c3f61e241e6079110e7f5efc175d",
+      "e6660037bc24f1816d56e6bf33a8dcd9e526d194deb81b9ac3234771c1de3657"
+    ]
+  },
+  {
+    "id": "U032",
+    "paths": [
+      "references/U032/01m33s.png",
+      "references/U032/01m41s.png",
+      "references/U032/01m32s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 is the primary shape of the freestanding oval bathtub. Image 2 clarifies its thin rim and horizontal overflow slot. Image 3 shows its compact flat contact area. Reconstruct just the bathtub as a single empty satin-white fixture, no tap or external plumbing. Wide frontal product view, only slightly three-quarter, from slightly above rim height to reveal the basin and the small dark horizontal overflow slot centered on the interior rear wall, like image 2. Narrow, evenly horizontal elliptical rim. Symmetrical softly tapered sides with a large radius underbelly merging smoothly into a narrower, flat, slightly elongated base. Length about 2.85 times the height. No external feet or seams. Smooth solid white mineral composite under neutral light, with delicate readable curvature. Remove the turquoise glass line crossing the tub, curtain, chair, cart, water, towel, writing, warm reflected hues and all bathroom surroundings.",
+    "file": "references/U032/generated/U032-01.png",
+    "note": "参考正面与侧前方画面复原水平椭圆缸沿、窄溢水口和圆收底弧。消除前景玻璃线，内腔深度与底部接触面属推定。",
+    "method": "内置 ImageGen",
+    "sha256": "67db53f427eeb379d16ef2bb89a34377379b02fc42280ca9d250d674f64fdf9b",
+    "inputSHA256": [
+      "466d5d694b50fe5f05bf53d202614c826003012f575872c90e564fd7cfbf6755",
+      "e27abe833fb9ea890fc1a2530a9852a275851d69f7a7ad2e1fc5d87968ddae47",
+      "53a2db9c92d4d21a27da38318126763d0dc6b909d34db599a73652d9a930163c"
+    ]
+  },
+  {
+    "id": "U034",
+    "paths": [
+      "references/U034/01m41s.png",
+      "references/U034/01m35s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the slats and center split of the privacy shades behind a bathtub, image 2 reveals the overall proportions. Reconstruct one complete set of closed white VERTICAL window blinds in isolation. Face the slats straight on. Almost square overall silhouette, slightly wider than it is tall. Approximately 28 slim equal-width, evenly spaced, rigid fabric vanes hanging vertically from a very minimal slim straight white headrail. Slightly rotated slats overlap enough to give privacy, with the same repeating soft shading, narrow central separation and perfectly level lower ends. Soft matte milky white translucent finish. Leave all light environmental, no blue or orange color cast. Keep each louver separately defined. No regular curtains or folds, no tiebacks or exposed chains, no window frame, bathroom wall, faucets, bathtub or plant. Center the complete outer rectangle with clear transparent margin on every side.",
+    "file": "references/U034/generated/U034-01.png",
+    "note": "按实拍竖向百叶的细密节距和中央窄缝还原整组帘。原片未露完整轨道和下缘，叶片数量与开合角度为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "21b2eff47f49fd422be4007baa85c298de38c3a7fc17c0aa4c0a712afa21a35c",
+    "inputSHA256": [
+      "5510454f31730432751aa9a7abcbd70ee860863674fc850250884d22a99d8482",
+      "3c58af086e008f501ce31f0b8653f9ed8c698ebd3f58f0b4a7a07e1d179c3cb4"
+    ]
+  },
+  {
+    "id": "U035",
+    "paths": [
+      "references/U035/01m35s.png",
+      "references/U035/01m33s.png",
+      "references/U035/01m41s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the main shape of the slender metal bathroom trolley in perspective, image 2 confirms the narrow side, and image 3 gives a close-up of ribbed shelf surfaces and caster attachment. Reconstruct one small, minimal, bare TWO-tier rectangular chrome cart in a slightly elevated three-quarter view showing its front and right side. Two horizontal, transparent, subtly fluted glass trays of identical width and depth with rounded corners and a bright thin chrome rim each. Delicately thin straight polished silver uprights, a graceful low arched guard rail over the top edge at each end, a high straight thin polished tubular push handle rising at one side as seen in image 1, and four small black caster wheels in chrome forks in contact with a common plane. Retain air between tiers and around every rail. The only subject is the empty lightweight wheeled trolley, with both shelf edges entirely visible. Omit the vase of green branches, all loose items, bathtub, curtain, dark chair, white vanity and subtitles. Avoid chunky tubing, wood, third shelf, opaque metal trays, heavy carts or separate objects.",
+    "file": "references/U035/generated/U035-01.png",
+    "note": "按完整侧影及近景补全双层压纹透明托盘、银色管架和小滚轮。远侧轮组和推把连接方式依据对称性推定，顶层花瓶另列。",
+    "method": "内置 ImageGen",
+    "sha256": "14ef593d4995e677fde1cc69c6aac690eade4bbfc32ecb277b8215968c2fc993",
+    "inputSHA256": [
+      "de4fa2a25ea762faea3ad98f7a256c8c5a48e3770fef61365f0a6522fcc34d84",
+      "6a7b4aba37983da940ff07f1a18cc2c58114bc3c538a7ccf99213a8bedc3f4e1",
+      "69857abda0b7ddff8958463184ecb5007ffb8033b8aea7409b20840dcb91d4a8"
+    ]
+  },
+  {
+    "id": "U036",
+    "paths": [
+      "references/U036/01m41s.png",
+      "references/U036/01m33s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 documents the branch shape, leaf sizes, bottle and stems of a small vase of cut greenery. Image 2 confirms its total proportions. Isolate that one vase WITH greenery, in a straight-on product shot slightly above the rim. Keep one plain water-clear slightly faceted cylindrical glass vase, narrow and elongated with no handles, the glass body just under a third of the arrangement height and about twice as tall as wide. Crisp vertical highlights, a hint of clear water, green-brown stems visible through the glass. From the single opening a few slender branching twigs diverge into an airy, asymmetrical arrangement of small dark olive and forest green pointed oval leaflets, freely spreading toward the left and upward at right. Preserve the open spaces between stems. Nothing else in the frame. Remove the surrounding chrome cart rails and shelves, taps, bathtub, blinds, flowers or other containers. Keep natural restrained scale and silhouette, no potting soil or large broad tropical leaves.",
+    "file": "references/U036/generated/U036-01.png",
+    "note": "以推车花器近景和稍远视角还原细长透明瓶及深绿色分枝。瓶底被围栏遮挡，瓶身棱线、枝叶数量与水位为推定。",
+    "method": "内置 ImageGen",
+    "sha256": "c50126a1041e31b5a44a123b5c2a5a8e25f31e215c14273a1fc994112a9a6dfe",
+    "inputSHA256": [
+      "a26258824cb8a73187e6e75d1850f97868fce46446b63a1d7123929565007d3a",
+      "8a24b31bbba64b48cfff034c48082fca47708eb365269d17f0791c090d4fd3e3"
+    ]
+  },
+  {
+    "id": "U046",
+    "paths": [
+      "references/U046/01m45s.png",
+      "references/U046/01m33s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 is the left end of a wall-mounted white bathroom vanity top over a dark floating base, image 2 shows the opposite end. Reconstruct just this vanity as one complete assembled two-level product, isolated in a slightly elevated three-quarter frontal view with both ends visible. Keep two sharply rectangular horizontal masses as complementary parts of one installed, wall-hung vanity. Top element is an extra-long pure warm-white solid-surface countertop with a deep plain straight square-edged fascia and ONE shallow rectangular white integrated recessed basin slightly to one side, linear clean lines, rounded internal basin corners. Below this a separate, equally long, very dark espresso-charcoal floating drawer cabinet of similar depth to the top, with two broad flat handleless front panels and a slim vertical seam. Leave an open strip of air for shelf storage between white top and dark cabinet, just as in image 1, both pieces horizontally aligned. Slim hidden rear support only. No objects on the top or in the gap. No side panel closing off the gap. Remove the baskets, tap props, mirror, chair, scales, ribbed doors, reflections of room or floor. Overall proportions about 3.5 times wider than the height of this pair, composed as ONE unified cutout.",
+    "file": "references/U046/generated/U046-01.png",
+    "note": "按左右两端露出的厚白台面和悬空深色下柜还原台盆组合。中段、盆口位置和抽面分缝均被遮挡，补图仅示意，省去篮筐与零散用品。",
+    "method": "内置 ImageGen",
+    "sha256": "e9b21bdc5a860a7573e32d579bff7e35659c9f83a5e50479a2991077ac5f846c",
+    "inputSHA256": [
+      "c558a88cfb02e921ed10818eb0167642f71160ff5f9a92ef46519b8f6c956d9e",
+      "a46a0c2c11a02a15b64a4f981cf4776848573162e46458a32a89afeb31423fb2"
+    ]
+  },
+  {
+    "id": "U047",
+    "paths": [
+      "references/U047/01m45s.png",
+      "references/U047/01m33s.png"
+    ],
+    "prompt": "Use case product-mockup. Make a standalone, photoreal single-object product photograph to guide later 3D modeling of a real residence. Use the attached crops of one object as reference images. Respect the visible proportions and details, infer only missing surfaces conservatively. Keep the entire object visible with an even 8–10% clear margin on all sides, centered in a square composition. Use a long-lens, low distortion studio perspective and broad neutral diffuse lighting with readable material and form. Return one isolated object on genuine transparent alpha, with no studio floor or cast shadow. No labels, added props, surroundings, text, watermarks, multiple views or contact sheet. Images 1 and 2 show opposite sides of the SAME black vanity chair, with its nose partially under the counter. Reconstruct that single uninterrupted black S-shaped cantilever chair pulled clear of the counter. Show it at a shallow three-quarter angle, near profile, with its rounded back rising on the LEFT of the image, the seat facing RIGHT as in image 1. Nothing overlaps the chair. The low rolled top curves backward slightly. From there the single satin black molded shell sweeps into the gently concave seat, curls down over the front edge at right as a wide curved support, then sweeps BACK to the left into one wide flared floor foot, with a large open space under the seat as in image 2. Smooth one-piece construction and continuous outer edges. Preserve mild specular highlights on the softly rounded edges, true deep charcoal black matte plastic and domestic proportions. Show the complete floor-contact edge. No separate legs, struts, holes in the shell, metal, padding, logos, bathroom, counter, writing or second chair.",
+    "file": "references/U047/generated/U047-01.png",
+    "note": "参考左右侧影补全被台盆柜遮挡的前弯和底脚。曲面厚度与弯折半径待核。",
+    "method": "内置 ImageGen",
+    "sha256": "1f0f8cb7fa0fc0222bb9f97754dad4624661f11e1bc83484267d30bb58a6b8b7",
+    "inputSHA256": [
+      "3020d7b55cc4f542c15e21b94bd2724c02f9e9b37e5712901ff477388079f5ba",
+      "7f0f190193fa1bc763069119387c021a987cd30b402a8b04f7af41a3d945c432"
+    ]
+  },
+  {
+    "id": "U048",
+    "paths": [
+      "references/U048/01m33s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 is the only cropped reference for a tall built-in linen and vanity storage cabinet at the side of a bathroom counter. Isolate that cabinet as a standalone millwork component in a single front-right three-quarter view, showing the same two different faces as the photo. Tall narrow rectangular cabinet reaching all the way from its very low dark recessed toe kick to a flat top, its height about 3.8 times the width. The face toward camera left has a warm gray-taupe matte stone veneer with extremely fine subtle ivory mineral streaks. At mid height there are two stacked rectangular open cubbies, separated by one thin horizontal shelf with the same finish, dark recessed interior; keep these shelves empty. The side facing right consists of flush light warm gray vertical cabinetry panels with fine shadow seams and one dark recessed rectangular opening at eye level, narrow horizontal reveal below. Keep the same proportions as the crop and restore the unseen bottom with a minimal smooth panel. No hardware, lights, loose toiletries, flowers, compact mirror, neighboring sink counter, chair, floor, walls, room light or any other structure. Product edges sharp, restrained bevels.",
+    "file": "references/U048/generated/U048-01.png",
+    "note": "依据台盆侧一个斜角画面补出石纹端面双龛、浅色柜面和侧开口。整柜宽深、下段门缝和踢脚缺少实拍，按常规柜体推定。",
+    "method": "内置 ImageGen",
+    "sha256": "0cd8669117cc49f96d09d922a69b5fb185ed87266ed0582274c2a90c20f42717",
+    "inputSHA256": [
+      "0b35194a2d0a3b1351c4fd60b5023e54deebaab9c74e91c7475b9b511a7a85d8"
+    ]
+  },
+  {
+    "id": "U052",
+    "paths": [
+      "references/U052/01m46s.png",
+      "references/U052/01m45s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the height and right edge of the slim black metal three-tier storage rack next to a bathroom door. Image 2 supports its shape and vertical spacing. Reconstruct the empty open-frame shelving unit alone, at a lightly elevated right-front three-quarter view. Compact and upright proportions, about 1.65 times as tall as wide, shelf depth roughly two thirds of the width. Precisely THREE flat matte-black thin rectangular solid shelves in total: top board, middle board, bottom board very close to the ground. Two generous open bays of similar height separated by the middle shelf, bottom bay slightly taller. FOUR slender straight black square-section corner posts connect the shelves, flush edges, no protrusions above the top shelf. Very slim black base rail at the bottom, no decorative trim. Keep both sides and the back completely open and transparent. No baskets, handles, flowers, wall or glass door, white blocks, extra shelves, drawer, wire mesh, wheels, X-braces or props.",
+    "file": "references/U052/generated/U052-01.png",
+    "note": "依照门侧三层薄板及右端细黑立柱还原空架，原片左侧和背部被切出画面，宽度与后柱位置属推定，去除收纳篮。",
+    "method": "内置 ImageGen",
+    "sha256": "3f5e8424b6c26a6814800037a811fa30038e56f94f73c889c19da724f036c55f",
+    "inputSHA256": [
+      "df3aa6a81b9df278e653f662453666804c13900f838aad3d52af206ffc1cf321",
+      "85fbea58a64f63a4cb9ad3a7960d28003be3f4937a5e2eb07d14b997ba2eff5a"
+    ]
+  },
+  {
+    "id": "U054",
+    "paths": [
+      "references/U054/01m47s.png",
+      "references/U054/01m46s.png"
+    ],
+    "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the small apothecary bottle arrangement on the black rack. Image 2 confirms the white flowers and leaves. Reconstruct this composition as ONE single vase of flowers. Short cylindrical glossy dark amber-brown glass bottle, near black in parts, slightly rounded shoulders and a short narrow dark neck, thick glass at the flat base. On front, one small rectangular cream paper label, completely blank and free of text. Two delicate ivory-white tulip blooms leaning toward the right, one slightly higher than the other, green stems emerging from the neck and three or four fresh pointed green upright leaves fanning toward the left. Match the proportions of image 1 where the bottle is a little over half the total height. Slightly elevated view facing the blank label, natural translucent petal edges, tiny broad studio highlights in the glass. Exclude the metal rack, wall, other bottles, cords, toiletries or extra blooms. No printing, patterns, logos, labels with text or watermark.",
+    "file": "references/U054/generated/U054-01.png",
+    "note": "按层架上的暗棕色窄口瓶与白花轮廓补全，浅色标签保留留白。花瓣、叶片数量和背面玻璃厚度由小幅参考图推定。",
+    "method": "内置 ImageGen",
+    "sha256": "54e6589cc76c087559d476595749969146abfa4c0fe481c32fe4b990ab64a27b",
+    "inputSHA256": [
+      "0cbafd6f66d0f0c2c1b98dad43720be0be11b5366a50f7fc0a9c3f81d2a3953d",
+      "4d235119143d084d8587f34a53fb75e5fc5f18f8964dec72cda62285109cf64f"
+    ]
+  }
+]

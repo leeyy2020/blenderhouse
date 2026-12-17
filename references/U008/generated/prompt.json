@@ -1,0 +1,16 @@
+{
+  "id": "U008",
+  "paths": [
+    "references/U008/01m55s.png",
+    "references/U008/01m58s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 is the main shape, image 2 clarifies the thin cord. Isolate one floor lamp in full, as seen from the front with a very slight three-quarter turn. A slender, honey-colored natural blond wood staff leans a few degrees to the right as it rises from a modest flat stabilizing base. The lower portion thickens into a rectangular wood sleeve. A compact warm white shallow drum shade is mounted off-center to the right near the top, with the wood staff continuing above its rim by about one shade height. The unlit shade is smooth, with a fine fabric texture. Include the thin black cable that falls from underneath the shade alongside the staff and a small pull cord. Infer a minimal thin low foot in matching timber, centered to balance the cantilever. Avoid the black vertical shape belonging to the window or wardrobe behind the lamp. No tripod, glass, base cabinet, stool, second rod or furniture.",
+  "file": "references/U008/generated/U008-01.png",
+  "note": "还原微斜浅木立杆、向右伸出的米白灯罩和细线。原片床挡住下段，底座、灯罩截面及线缆末端属于推定。",
+  "method": "内置 ImageGen",
+  "sha256": "bc3ff7580ee76e29dcc5610632967db888a2d31fa39cafaac541bff78acef914",
+  "inputSHA256": [
+    "0b4cf7f175c79684a5d14409b977af39c7ed7a1c32a29e84daeff47887256ba6",
+    "415a0f0fc81c13ed1673c1794c584b5294de1a2a7bed8aaf696a5c1abdd275f0"
+  ]
+}

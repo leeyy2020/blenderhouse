@@ -1,0 +1,16 @@
+{
+  "id": "G006",
+  "paths": [
+    "references/G006/00m02s.png",
+    "references/G006/00m01s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Recreate one arrangement, the entry console glass bottle with white tulips. Both photos show the same arrangement from the front. The smoky dark plum-purple translucent glass bottle is almost cylindrical with subtly flattened sides, round shoulders, a short straight narrow neck with gently flared lip, and a thick dark glass foot. It occupies a little more than half the total height. A simple, sparse fan of about five ivory cup-shaped tulip heads on individual green stalks, two tilting to the left, two central open blooms, one tilted out right. Few smooth lanceolate green leaves and stems visible within the glass. Match these exact asymmetrical heights. Slight front three-quarter view from just above the neck. Preserve specular edges but no reflected room, black cabinet or thermostat.",
+  "file": "references/G006/generated/G006-01.png",
+  "note": "依两张玄关正面原片保留烟紫色短颈玻璃瓶与白色杯形花冠，瓶背轮廓、花茎交叠和叶片角度为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "3207dbc8cab4bceff8cbe8182bbf921e88ba7ac51d8434911322475faa84a267",
+  "inputSHA256": [
+    "3073f1dcd44d1ebdc501f25daebc296c6dc96a504c6b7b7eda3cfe6cfc9c7c78",
+    "2cc075f6e5aec5217ce8316f2c47a3aae582d6395cda2c7852374a90e11254eb"
+  ]
+}

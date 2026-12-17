@@ -1,0 +1,16 @@
+{
+  "id": "G005",
+  "paths": [
+    "references/G005/00m01s.png",
+    "references/G005/01m19s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. The subject is the slim black frame with a dark swan print. Image 1 defines the exact art, image 2 shows the deep black side rail through reflections. Render one complete upright framed piece, almost straight on, portrait width/height about 0.80, with very thin black aluminum rim. Inside the glass the entire field is flat deep graphite charcoal grey, no white mat. Match the lone ivory white swan, centered, side-on facing left, short orange-red and black beak dipping left, tall elegant gently curved neck, cream shadows along the lower wing and tucked legs, a feathered point of the tail at right. Swan occupies about 50% width of the art. A faint blurred pale suggestion of its reflection directly underneath, as in image 1, is sufficient. No distinct horizon or landscape, no bars, gym reflections, plants, furniture, wall, extra birds, text, signature or people.",
+  "file": "references/G005/generated/G005-01.png",
+  "note": "参照入户机位的天鹅朝向和健身区侧拍的黑框深度。去除玻璃倒影，羽毛、暗部及画面边缘为补绘。",
+  "method": "内置 ImageGen",
+  "sha256": "74b3eaf752639d9f7a6c3dd5a147dcbadaff22f00029bd2622d3a43b866ee6d8",
+  "inputSHA256": [
+    "69a317249c6a3e42fd88a04c0403f393ab92df491ae206ff9743b3606c6461b7",
+    "75d0dd2d09a88a096e04a2ec36f2613a7e3166e5a4cc3f4c0f6c93b54a21848c"
+  ]
+}

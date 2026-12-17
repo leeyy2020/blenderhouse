@@ -1,0 +1,81 @@
+{
+  "id": "B003",
+  "room": "地下客厅",
+  "name": "黑白斑纹抱枕",
+  "category": "软装",
+  "quantity": "1 只",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "沙发靠窗一端，可见粗弧形斑纹、黑白交界和角部绒球，部分被枝叶挡住。",
+  "material": "黑白高反差绒织面",
+  "scale": "对照同排素色靠枕及左端坐包",
+  "method": "布料模拟，贴图绘制斑纹并补绒毛",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 34,
+      "box": [
+        54,
+        606,
+        246,
+        707
+      ],
+      "crop": "references/B003/00m34s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg",
+      "sha256": "aeae64fded0215ec9b24f7d25a710a48e8de1baf4e06639b5bab34672f724df5",
+      "pixels": [
+        208,
+        195
+      ]
+    },
+    {
+      "t": 40,
+      "box": [
+        819,
+        729,
+        1000,
+        845
+      ],
+      "crop": "references/B003/00m40s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m40s-从高处俯看客厅.jpg",
+      "sha256": "cefc460bd2a0f8ef0745f7d76810d6a3290dba9b8649f527316efb009c743562",
+      "pixels": [
+        196,
+        224
+      ]
+    },
+    {
+      "t": 45,
+      "box": [
+        422,
+        771,
+        730,
+        887
+      ],
+      "crop": "references/B003/00m45s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m45s.webp",
+      "sha256": "bab9272741484fec63ae73f44b093462bc6a2d83968598b919af2d70e0087a58",
+      "pixels": [
+        334,
+        224
+      ]
+    },
+    {
+      "t": 33,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp"
+    },
+    {
+      "t": 46,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m46s.webp"
+    },
+    {
+      "t": 47,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m47s.webp"
+    }
+  ],
+  "parent": "B001",
+  "role": "随件",
+  "brief": "窗侧斑纹抱枕保留粗弧纹及角部绒球，单独控制材质和位置。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "G074",
+  "paths": [
+    "references/G074/00m17s.png",
+    "references/G074/01m20s.png",
+    "references/G074/00m14s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. One complete sculptural topiary tree planted in its own simple square low masonry planter. Reference 1 defines the planter and trunk, 2 the high-resolution foliage silhouette, 3 the overall scale. Reconstruct a thin warm grey-brown woody trunk at the center of a low rectangular off-white smooth stucco planter with a plain flat rim and dark recessed soil showing. Front three-quarter view, enough elevation to see some of the soil. Make the visible tree above the soil about 3.3 times as tall as the front wall of the planter. The trunk separates into multiple elegant open bare branches, supporting roughly eight naturally irregular small, airy, distinctly separated pompon crowns of fine bright yellow-green leaves in a tiered asymmetrical arrangement, highest at top center and upper right. Preserve the gaps between the small tufts rather than making one mass. Planter is simple with vertical sides, broader than high. No gate, back wall, adjacent shrubs, other leaf masses or lights.",
+  "file": "references/G074/generated/G074-01.png",
+  "note": "方池与一株球冠树成组，主枝和树冠分层参考院内视角及餐厅回看。被墙挡住的池体背面、土面、株距与枝叶密度为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "b395188713b30b6974c03f0fe68947dfd17b55328768ccfabab7e2c07986c939",
+  "inputSHA256": [
+    "dc2d0e73289a61ae2639c1bbef5243b30c1df78f4d22cfb5b9d61bf8d6d4a284",
+    "20c9c900dc0fa191ad367612ef0f668454e7960576473f341a4651a9c6754911",
+    "04b430f61724b4a3298029c36810c5789a5c29ce761226e79004856dacf55a36"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "U071",
+  "room": "次卧",
+  "name": "床侧细框画",
+  "category": "装饰",
+  "quantity": "1 幅",
+  "priority": "B",
+  "evidence": "方案补绘",
+  "notes": "补绘内景床侧墙上，浅色画芯配宽白衬和细深色外框",
+  "material": "深色窄边、浅灰画芯",
+  "scale": "结合补绘中背板上沿及顶面余高估算",
+  "method": "复用主卧画框结构，替换画芯",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": "J18",
+      "box": [
+        232,
+        313,
+        336,
+        460
+      ],
+      "crop": "references/U071/design-J18.png",
+      "file": "villa-concept/方案A/原片层级校准稿/18-二层次卧补绘.jpg",
+      "sha256": "1ddb42c2dcffbfd59a33a5f77df89df6f205ed13bc46fa73f11e18879b723941",
+      "pixels": [
+        114,
+        214
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "床侧画仅见于补绘，墙上摆位和画幅待确认。"
+}

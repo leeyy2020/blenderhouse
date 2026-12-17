@@ -1,0 +1,60 @@
+{
+  "id": "G044",
+  "room": "餐厨",
+  "name": "图案门与侧边按键",
+  "category": "建筑",
+  "quantity": "1 樘",
+  "priority": "A",
+  "evidence": "多视角推定",
+  "notes": "餐边柜左侧，黑门套内双扇门带卡通贴饰，右侧窄条按键。疑似电梯层门，竖向位置待与地下两处金属门核对",
+  "material": "黑亮上楣和侧框，白色图案门面",
+  "scale": "以墙面控制板、相邻咖啡柜与地砖缝校核",
+  "method": "参数化门套与中缝门扇，可替换装饰层",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 135,
+      "box": [
+        222,
+        223,
+        493,
+        670
+      ],
+      "crop": "references/G044/02m15s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m15s.webp",
+      "sha256": "dbd1ccb9fa26f0a98f7ef4eaddf91cb8cddf793ba2026f83be55c6493df7fbac",
+      "pixels": [
+        294,
+        859
+      ]
+    },
+    {
+      "t": 136,
+      "box": [
+        33,
+        223,
+        309,
+        681
+      ],
+      "crop": "references/G044/02m16s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m16s.webp",
+      "sha256": "e61c2cb4fa67bf35febb09d6d5dae20835f5b5ca624446a29ffc0c189f3d8ceb",
+      "pixels": [
+        299,
+        880
+      ]
+    },
+    {
+      "t": 6,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m06s.webp"
+    },
+    {
+      "t": 137,
+      "file": "villa-concept/方案A/原片参考/关键视图/02m17s-沿餐桌向内看.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "疑似电梯层门，需与地下及夹层位置核对"
+}

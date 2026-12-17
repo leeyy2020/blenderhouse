@@ -1,0 +1,117 @@
+{
+  "id": "G065",
+  "room": "后院",
+  "name": "帆布折叠休闲椅",
+  "category": "家具",
+  "quantity": "3 把",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "原片中两把位于近侧左右，第三把在圆桌后靠墙处。第 24 秒可见弯弧上横杆和木扶手",
+  "material": "奶油帆布、灰黑管架、暖木扶手",
+  "scale": "以桌径和桌面至扶手高度校验",
+  "method": "曲线弯管配张紧布面，共用模型分别旋转",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 15,
+      "box": [
+        160,
+        564,
+        526,
+        694
+      ],
+      "crop": "references/G065/00m15s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m15s.webp",
+      "sha256": "54b166614af7f73f93672ec70506f0afcd4991fe4cbad46b3598068c737e57dd",
+      "pixels": [
+        397,
+        251
+      ]
+    },
+    {
+      "t": 20,
+      "box": [
+        163,
+        565,
+        593,
+        711
+      ],
+      "crop": "references/G065/00m20s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m20s.webp",
+      "sha256": "7c630a885bf43ca675c15b4dbeda577778d2792bd386956ba3b39517c2c9e339",
+      "pixels": [
+        465,
+        282
+      ]
+    },
+    {
+      "t": 16,
+      "box": [
+        163,
+        593,
+        331,
+        700
+      ],
+      "crop": "references/G065/00m16s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m16s-院门与铺地分界.jpg",
+      "sha256": "47dc86055ab59bc23b7b2af5a08680f44d37f23addbc887fcc9bd69ef8db082c",
+      "pixels": [
+        182,
+        206
+      ]
+    },
+    {
+      "t": 24,
+      "box": [
+        373,
+        839,
+        899,
+        1000
+      ],
+      "crop": "references/G065/00m24s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m24s-洗手台与平台高差.jpg",
+      "sha256": "e7761e7246698675461cf8e78df049dd500b7f498d3d5a22a265c17ac78a7952",
+      "pixels": [
+        569,
+        310
+      ]
+    },
+    {
+      "t": 17,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m17s.webp"
+    },
+    {
+      "t": 21,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m21s-遮阳伞下的座位.jpg"
+    },
+    {
+      "t": 22,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m22s.webp"
+    },
+    {
+      "t": 23,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m23s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "弯管折架、张紧帆布、木扶手，靠墙第三把部分遮挡",
+  "parts": [
+    "G066"
+  ],
+  "generated": {
+    "file": "references/G065/generated/G065-01.png",
+    "note": "以右侧折椅的后斜视图和椅背近景确定金属弯管、帆布与木扶手。只补一把，坐面前缘、内侧铰链及被桌子挡住的支架为推定。",
+    "pixels": [
+      1312,
+      1199
+    ],
+    "inputs": [
+      "references/G065/00m15s.png",
+      "references/G065/00m16s.png",
+      "references/G065/00m24s.png"
+    ]
+  },
+  "model": "assets/后院/G065/asset.json"
+}

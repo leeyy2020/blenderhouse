@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>家具与装饰图册 · A 宅</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script><script src="viewer/library.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="bar wrap">
+    <a href="#items" class="brand" aria-label="A 宅物品图册">
+      <svg width="37" height="40" viewBox="0 0 38 40" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" aria-hidden="true">
+        <path d="M2 11 19 2l17 9v18L19 38 2 29ZM2 11l17 9 17-9M19 20v18M2 20l17 9 17-9M10 15v9m18-8v8M10 7l17 9m-8 13 9-5"/>
+      </svg>
+      <span>A 宅</span><i></i><span class="project">叠墅还原计划</span>
+    </a>
+    <nav class="tabs" aria-label="图册导航">
+      <a href="#items" data-page="items"><i data-icon="grid"></i>物品图册</a>
+      <a href="#frames" data-page="frames"><i data-icon="film"></i>逐秒原片</a>
+      <a href="#notes" data-page="notes"><i data-icon="book"></i>核对笔记</a>
+    </nav>
+    <a class="export" id="export" href="items.csv" download="全屋物品清单.csv"><i data-icon="download"></i><span>导出清单</span></a>
+  </div>
+</header>
+<main class="wrap">
+  <section id="items">
+    <div class="intro">
+      <div><h1>家具与装饰图册</h1><div class="summary" id="total"></div></div>
+      <label class="search"><i data-icon="search"></i><input type="search" id="search" autocomplete="off" aria-label="搜索编号、物品、空间或材质" placeholder="搜索编号、物品、空间或材质"></label>
+    </div>
+    <nav class="modes" aria-label="清单范围" id="modes"></nav>
+    <div class="layout">
+      <aside><div class="rail"><div class="caption">按空间浏览</div><div id="spaces"></div></div></aside>
+      <div class="results">
+        <div class="toolbar">
+          <div class="selects">
+            <select id="area" aria-label="筛选空间"></select>
+            <select id="category" aria-label="筛选类别"></select>
+            <select id="evidence" aria-label="筛选依据"></select>
+            <select id="priority" aria-label="筛选优先级"></select>
+          </div>
+          <div class="tools">
+            <span id="matches" role="status"></span><button id="reset" class="subtle" hidden>清空筛选</button>
+            <div class="switch"><button data-layout="grid" aria-label="图册视图" title="图册视图" aria-pressed="true"><i data-icon="grid"></i></button><button data-layout="list" aria-label="清单视图" title="清单视图" aria-pressed="false"><i data-icon="list"></i></button></div>
+          </div>
+        </div>
+        <div id="cards" class="gallery"></div><div id="empty" hidden>没有符合条件的物品。<button class="subtle" id="clearAll">查看全部</button></div>
+      </div>
+    </div>
+  </section>
+  <section id="frames" hidden>
+    <div class="intro">
+      <div><h1>逐秒原片</h1><div class="summary">00:00 – 02:24　·　145 帧　·　22 个关键视角</div></div>
+      <div class="selects">
+        <select id="kind" aria-label="按画面类型筛选"><option value="all">全部画面</option><option value="key">关键视角</option><option>分屏</option><option>施工</option><option>过渡</option><option>排除</option></select>
+        <select id="segment" aria-label="按时间筛选"><option value="all">全部时段</option></select>
+      </div>
+    </div>
+    <div class="strip-head"><span id="frameTotal"></span><span>数字表示清单中直接引用这一帧的物品项数。</span></div>
+    <div id="filmstrip"></div>
+  </section>
+  <section id="notes" hidden>
+    <div class="intro"><div><h1>核对笔记</h1><div class="summary">跨镜头比对  ·  空间定位与白模待核项</div></div></div>
+    <div id="findings"></div>
+    <article class="guide"><h2>盘点口径</h2>
+      <p>主件独立制作，随件在主件详情中关联。空间参考保留墙体、设备、采光和方案补绘，供白模阶段使用。临时杂物已略去。数字统计的是清单项数，同一件物品跨镜头合并，同款重复件在数量和摆位中说明。</p>
+      <p>AI 补图来自单件物品的局部截图，用于观察缺失轮廓。图中补出的轮廓和纹理不作为实测依据。<a href="source/prompts.json" target="_blank" rel="noopener">查看生成提示词与输入记录 ↗</a></p>
+      <p>原片可见指可核对实物外观。多视角推定表示用途、位置或构造仍需复核。方案补绘仅据已有校准稿，不能作为原宅实测依据。局部图保留原来的字幕、遮挡与环境，供比对用。</p>
+      <p>S 级优先处理近景和辨识度高的物品，A 级覆盖主要陈设，B 级用于次要细节。尺寸栏记录可用于估算的依据。已制作的一层主件可在<a href="models.html">模型库</a>中旋转查看。</p>
+    </article>
+  </section>
+  <noscript>请启用浏览器的 JavaScript，或<a href="items.csv">打开全屋清单 CSV</a>。</noscript>
+</main>
+<footer class="wrap"><span>素材来自 @ni尤珍《270平叠墅｜今天用roomtour看我家》</span><div><a target="_blank" rel="noopener" href="../villa-concept/方案A/原片参考/index.html">原片参考 ↗</a><a target="_blank" rel="noopener" href="../villa-concept/方案A/原片层级校准稿/index.html">层级校准稿 ↗</a><a href="frames.csv" download="逐秒核对.csv">逐秒核对 CSV</a></div></footer>
+<dialog id="viewer" aria-labelledby="detailTitle"><div id="inner"></div></dialog>
+</body>
+</html>

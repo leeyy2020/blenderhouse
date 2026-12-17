@@ -1,0 +1,16 @@
+{
+  "id": "G026",
+  "paths": [
+    "references/G026/00m08s.png",
+    "references/G026/00m09s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Both reference crops show the same fitted cooking-wall cabinetry under amber room lighting. Show only the entire built-in cabinet run, isolated as one complete kitchen system, near-frontal architectural perspective from slightly above counter level, straight verticals, entire height visible. Correct for warm light so the satin cabinet faces are a light warm ivory. Preserve the front composition in image 1: left floor-to-ceiling tower, roughly 44 percent of width, contains one wide seamless black glass fridge next to a narrower column of two stacked glossy black glass oven fronts with horizontal lines, and matching ivory cupboards above. Slender vertical partition, small open spice niche with three shelf levels. To its right a recessed pale stone kitchen counter with two small black burners and very faint grey veins on the warm white backsplash. Two rows of handleless rectangular upper cabinet doors above a simple angled off-white extractor hood. Modest drawers and cabinet fronts underneath the counter with narrow brushed gold horizontal handles. Show the full base and continuous plinth. No countertop objects, jars, pots, table, island, flowers, hanging lights, faucet, adjoining room or sink. No labels or text on appliances.",
+  "file": "references/G026/generated/G026-01.png",
+  "note": "据烹饪墙两帧补全高柜与吊柜，保留厨电开口。操作台下方分板、柜底和画面以外的收口为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "db3d0887f31a7fb6f677a95f26b7cd0bf7fb37bd9dec1d84ddc982d91656bfb7",
+  "inputSHA256": [
+    "e1565f0e4184fe3da7192fd9f1c4f438302d1762dccf0435ce043dedf1dff67a",
+    "a3b7dea8616b75e1fa998b32b21fd95dc2489b6f1c41f6210b974a9ee21ba31f"
+  ]
+}

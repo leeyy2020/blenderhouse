@@ -1,0 +1,102 @@
+{
+  "id": "G062",
+  "room": "阅读角",
+  "name": "悬灯串装饰树",
+  "category": "装饰",
+  "quantity": "1 棵",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "高柜与书架之间，枝梢有下垂饰带和小灯串。地下仰看可见装饰树枝，季节性陈设单独控制显隐",
+  "material": "深绿针叶、银白挂饰与暖白点光",
+  "scale": "按吊顶下沿和玻璃地面分格推算冠幅",
+  "method": "树枝分层实例，曲线散布灯串",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 138,
+      "box": [
+        577,
+        302,
+        943,
+        632
+      ],
+      "crop": "references/G062/02m18s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp",
+      "sha256": "805db52db1147b6789515d1c28a78ddfd578acf62ef83955c67dca50f18affc4",
+      "pixels": [
+        396,
+        635
+      ]
+    },
+    {
+      "t": 7,
+      "box": [
+        650,
+        327,
+        976,
+        634
+      ],
+      "crop": "references/G062/00m07s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m07s.webp",
+      "sha256": "77af180be91533932cce2496be4dfa227e2039daace691284abe9653176b3137",
+      "pixels": [
+        353,
+        591
+      ]
+    },
+    {
+      "t": 38,
+      "box": [
+        689,
+        120,
+        956,
+        320
+      ],
+      "crop": "references/G062/00m38s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m38s-仰看室内采光井.jpg",
+      "sha256": "786d44d10b75838a804ad9be81277f2e59c19cb3ec80c7348f52e1670d988951",
+      "pixels": [
+        289,
+        385
+      ]
+    },
+    {
+      "t": 6,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m06s.webp"
+    },
+    {
+      "t": 136,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m16s.webp"
+    },
+    {
+      "t": 137,
+      "file": "villa-concept/方案A/原片参考/关键视图/02m17s-沿餐桌向内看.jpg"
+    },
+    {
+      "t": 139,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m19s.webp"
+    },
+    {
+      "t": 140,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m20s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "高锥形针叶树、下垂银饰与密集暖灯点",
+  "generated": {
+    "file": "references/G062/generated/G062-01.png",
+    "note": "据两处餐厨回望及井口仰视还原深绿针叶、竖向银饰和暖色灯串。木桌挡住的下层枝梢、树架和灯点数目为推定。",
+    "pixels": [
+      990,
+      1589
+    ],
+    "inputs": [
+      "references/G062/02m18s.png",
+      "references/G062/00m07s.png",
+      "references/G062/00m38s.png"
+    ]
+  },
+  "model": "assets/阅读角/G062/asset.json"
+}

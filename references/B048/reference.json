@@ -1,0 +1,80 @@
+{
+  "id": "B048",
+  "room": "书房夹层",
+  "name": "书房局部楼板与白色窗台",
+  "category": "建筑",
+  "quantity": "1 处",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "只覆盖储物间及柜侧上方，正面开大矩形洞口，厚白色下沿与圆弧平台连成一体。",
+  "material": "哑光白色饰面，边角平直",
+  "scale": "参照地下室标注 5.4 米层高与边柜上方开口位置，区分下沿与实际楼板厚度",
+  "method": "参数化局部楼板与洞口，检查挑空视线",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 34,
+      "box": [
+        0,
+        276,
+        510,
+        420
+      ],
+      "crop": "references/B048/00m34s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg",
+      "sha256": "aeae64fded0215ec9b24f7d25a710a48e8de1baf4e06639b5bab34672f724df5",
+      "pixels": [
+        551,
+        278
+      ]
+    },
+    {
+      "t": 38,
+      "box": [
+        0,
+        838,
+        882,
+        981
+      ],
+      "crop": "references/B048/00m38s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m38s-仰看室内采光井.jpg",
+      "sha256": "786d44d10b75838a804ad9be81277f2e59c19cb3ec80c7348f52e1670d988951",
+      "pixels": [
+        953,
+        276
+      ]
+    },
+    {
+      "t": 33,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp"
+    },
+    {
+      "t": 35,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m35s.webp"
+    },
+    {
+      "t": 36,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m36s.webp"
+    },
+    {
+      "t": 37,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m37s.webp"
+    },
+    {
+      "t": 51,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m51s.webp"
+    },
+    {
+      "t": 52,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg"
+    },
+    {
+      "t": 54,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "局部楼板与白色下沿遮住书椅下部，按实拍保留挑空范围。"
+}

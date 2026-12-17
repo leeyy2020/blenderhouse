@@ -1,0 +1,132 @@
+{
+  "id": "G083",
+  "room": "后院",
+  "name": "威能壁挂炉与排烟管",
+  "category": "设备",
+  "quantity": "1 套",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "厨房窗外侧墙上，前面板下方有黑色显示窗。顶端白色弯管横向伸出，原片标注 turboMAX pure",
+  "material": "白色金属机箱、黑色小面板、白色圆管",
+  "scale": "按外墙分格和厨房窗上沿复核安装标高",
+  "method": "机箱硬表面，曲线弯管和面板分件",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 125,
+      "box": [
+        311,
+        146,
+        1000,
+        648
+      ],
+      "crop": "references/G083/02m05s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m05s.webp",
+      "sha256": "9dcc37d5edcbb20d5c385dd173e29265d8e147ec612991a372784b08b0fe027b",
+      "pixels": [
+        745,
+        965
+      ]
+    },
+    {
+      "t": 67,
+      "box": [
+        260,
+        189,
+        842,
+        506
+      ],
+      "crop": "references/G083/01m07s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m07s.webp",
+      "sha256": "92a26de7069a2e91dc844c7e55c2342d1093bfa3f49f81b524d16919ef6beeb2",
+      "pixels": [
+        630,
+        610
+      ]
+    },
+    {
+      "t": 140,
+      "box": [
+        253,
+        10,
+        933,
+        415
+      ],
+      "crop": "references/G083/02m20s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m20s.webp",
+      "sha256": "59271d885289ea3ac47bee2060a22b9f6b8154b13d353f4a3497550315e8434f",
+      "pixels": [
+        735,
+        778
+      ]
+    },
+    {
+      "t": 26,
+      "box": [
+        537,
+        225,
+        827,
+        413
+      ],
+      "crop": "references/G083/00m26s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m26s-回看外墙与窗.jpg",
+      "sha256": "d97f4a9b7d0d8b8a54ba25420abf0c439dee705d5025ddc863e593d3b5b32fa5",
+      "pixels": [
+        315,
+        361
+      ]
+    },
+    {
+      "t": 27,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m27s.webp"
+    },
+    {
+      "t": 28,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m28s.webp"
+    },
+    {
+      "t": 68,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m08s.webp"
+    },
+    {
+      "t": 119,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m59s.webp"
+    },
+    {
+      "t": 120,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m00s.webp"
+    },
+    {
+      "t": 121,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m01s.webp"
+    },
+    {
+      "t": 122,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m02s.webp"
+    },
+    {
+      "t": 123,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m03s.webp"
+    },
+    {
+      "t": 124,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m04s.webp"
+    },
+    {
+      "t": 126,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m06s.webp"
+    },
+    {
+      "t": 127,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m07s.webp"
+    },
+    {
+      "t": 139,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m19s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "外墙设备位置及遮挡关系用于还原窗外背景"
+}

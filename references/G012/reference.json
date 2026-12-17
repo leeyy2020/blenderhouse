@@ -1,0 +1,72 @@
+{
+  "id": "G012",
+  "room": "健身区",
+  "name": "横向分格窗与双侧帘",
+  "category": "软装",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "跑步机前横向明暗条纹及浅色侧帘，餐厨回看时玻璃窗透出室外绿叶",
+  "material": "白色半透横帘、浅米布帘、深色窗框",
+  "scale": "以窗两边墙柱间距和窗台离地高度为基准",
+  "method": "窗框分格，横帘阵列与布帘褶皱",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 5,
+      "box": [
+        398,
+        379,
+        801,
+        631
+      ],
+      "crop": "references/G012/00m05s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m05s.webp",
+      "sha256": "5a4351810dc165460ba50da58d96bb642fe6a895689c8981fe2fbf1d4c183c2e",
+      "pixels": [
+        437,
+        485
+      ]
+    },
+    {
+      "t": 4,
+      "box": [
+        407,
+        389,
+        786,
+        627
+      ],
+      "crop": "references/G012/00m04s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m04s-健身区与镜墙.jpg",
+      "sha256": "0ac57da81f74672aa1605ba86d154a8e75024a085fc56382e6eb2b17c9a602ce",
+      "pixels": [
+        410,
+        458
+      ]
+    },
+    {
+      "t": 137,
+      "box": [
+        524,
+        352,
+        691,
+        509
+      ],
+      "crop": "references/G012/02m17s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/02m17s-沿餐桌向内看.jpg",
+      "sha256": "a5b42a52d6a0e3448b4edbb69ce2c06cfa61819618736b31e76310ab4edc6d5a",
+      "pixels": [
+        182,
+        303
+      ]
+    },
+    {
+      "t": 138,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "保留健身窗横向透光条纹及两侧帘褶"
+}

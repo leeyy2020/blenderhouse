@@ -1,0 +1,58 @@
+{
+  "id": "G059",
+  "room": "阅读角",
+  "name": "书架深色花瓶",
+  "category": "装饰",
+  "quantity": "1 瓶",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "放在书架左端一叠书上，瓶口有白花，玄关同款另计",
+  "material": "深紫玻璃感、白花",
+  "scale": "参照邻近画框宽与书堆高度",
+  "method": "复用 G006 瓶型并调整枝数",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已随主件制作",
+  "refs": [
+    {
+      "t": 140,
+      "box": [
+        618,
+        462,
+        698,
+        517
+      ],
+      "crop": "references/G059/02m20s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m20s.webp",
+      "sha256": "59271d885289ea3ac47bee2060a22b9f6b8154b13d353f4a3497550315e8434f",
+      "pixels": [
+        87,
+        106
+      ]
+    },
+    {
+      "t": 139,
+      "box": [
+        765,
+        463,
+        858,
+        516
+      ],
+      "crop": "references/G059/02m19s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m19s.webp",
+      "sha256": "d9ab1fc3e774628e755433a2e9b8ac2eae2925658e0695bfc03bb1bac9153d46",
+      "pixels": [
+        101,
+        103
+      ]
+    },
+    {
+      "t": 138,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp"
+    }
+  ],
+  "parent": "G057",
+  "role": "随件",
+  "brief": "顶板左端留白花与深色瓶，复用玄关瓶型",
+  "model": "assets/阅读角/G057/asset.json"
+}

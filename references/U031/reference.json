@@ -1,0 +1,104 @@
+{
+  "id": "U031",
+  "room": "主卫",
+  "name": "黑框长虹玻璃推拉门",
+  "category": "建筑",
+  "quantity": "1 樘",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "门外左侧是拱镜，右侧是衣柜。两扇玻璃向一侧叠合，细黑竖拉手，轨道分隔木地板与瓷砖。开口内可望见床尾",
+  "material": "黑色金属框、竖纹半透玻璃",
+  "scale": "从主卫和衣帽间两边核对单扇宽度、门洞宽度与拉手高度",
+  "method": "Blender 分建双轨门扇，用压纹几何与折射材质表现竖纹",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 112,
+      "box": [
+        353,
+        307,
+        790,
+        736
+      ],
+      "crop": "references/U031/01m52s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m52s.webp",
+      "sha256": "b842997736b9e21e87574ede2ce4edc762715f6a967fc1b0220b16d481769dd3",
+      "pixels": [
+        473,
+        825
+      ]
+    },
+    {
+      "t": 106,
+      "box": [
+        292,
+        238,
+        970,
+        738
+      ],
+      "crop": "references/U031/01m46s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m46s-从浴室回望床区.jpg",
+      "sha256": "15954aba1c2d39f0f10d9d6b42d819d2a2c644271754d40db6c8db96c27c3f2c",
+      "pixels": [
+        733,
+        961
+      ]
+    },
+    {
+      "t": 89,
+      "box": [
+        486,
+        234,
+        933,
+        641
+      ],
+      "crop": "references/U031/01m29s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m29s-衣帽间旁的玻璃门.jpg",
+      "sha256": "60fcf57238b04ef2e02bac71c7b40780ad2299ba0a81b89c01cff1f2d1e82def",
+      "pixels": [
+        484,
+        782
+      ]
+    },
+    {
+      "t": 92,
+      "box": [
+        0,
+        402,
+        277,
+        694
+      ],
+      "crop": "references/U031/01m32s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m32s.webp",
+      "sha256": "fe7c4ed0ce11809cbf426b4b59f3038a2936f81240e7687ea0939446eed9016e",
+      "pixels": [
+        300,
+        562
+      ]
+    },
+    {
+      "t": 90,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m30s.webp"
+    },
+    {
+      "t": 93,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m33s-从门口看浴室.jpg"
+    },
+    {
+      "t": 105,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m45s.webp"
+    },
+    {
+      "t": 107,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m47s.webp"
+    },
+    {
+      "t": 114,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m54s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "黑框长虹玻璃移门和轨道随主卫门洞制作，保留开合空间。"
+}

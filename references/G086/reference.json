@@ -1,0 +1,73 @@
+{
+  "id": "G086",
+  "room": "后院",
+  "name": "后墙竖长壁灯",
+  "category": "灯具",
+  "quantity": "至少 2 盏",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "推拉门两侧分别见竖向灯体，洗手台侧和厨房窗侧同式，隔墙后的同款不计",
+  "material": "黑色端盖与条纹透光罩",
+  "scale": "按窗高和外墙分缝核对灯体长度",
+  "method": "型材挤出与透光灯罩，实例摆位",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 25,
+      "box": [
+        122,
+        287,
+        209,
+        404
+      ],
+      "crop": "references/G086/00m25s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m25s.webp",
+      "sha256": "9b5249bfb5e913b676134ab861482f2f030cef9fb2da38839f082b5fed810b6e",
+      "pixels": [
+        95,
+        225
+      ]
+    },
+    {
+      "t": 24,
+      "box": [
+        588,
+        324,
+        654,
+        409
+      ],
+      "crop": "references/G086/00m24s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m24s-洗手台与平台高差.jpg",
+      "sha256": "e7761e7246698675461cf8e78df049dd500b7f498d3d5a22a265c17ac78a7952",
+      "pixels": [
+        72,
+        164
+      ]
+    },
+    {
+      "t": 22,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m22s.webp"
+    },
+    {
+      "t": 23,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m23s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "竖长纹理灯罩配上下黑色端盖，两侧同款",
+  "generated": {
+    "file": "references/G086/generated/G086-01.png",
+    "note": "依据窗外和洗手台上方同款壁灯校对细竖纹透光罩、上下黑色薄板。原片未点亮，背板深度与固定方式为推定。",
+    "pixels": [
+      820,
+      1918
+    ],
+    "inputs": [
+      "references/G086/00m25s.png",
+      "references/G086/00m24s.png"
+    ]
+  },
+  "model": "assets/后院/G086/asset.json"
+}

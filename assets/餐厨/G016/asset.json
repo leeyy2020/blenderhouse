@@ -1,0 +1,35 @@
+{
+  "id": "G016",
+  "name": "白色水吧岛台",
+  "room": "餐厨",
+  "parts": {
+    "G017": 11,
+    "G018": 26,
+    "G025": 11
+  },
+  "objects": 63,
+  "vertices": 63656,
+  "size": [
+    1.9394,
+    0.9,
+    1.24189
+  ],
+  "minimum": [
+    -0.9794,
+    -0.45,
+    0.0
+  ],
+  "maximum": [
+    0.96,
+    0.45,
+    1.24189
+  ],
+  "azimuth": -44,
+  "elevation": 30,
+  "folder": "assets/餐厨/G016",
+  "model": "G016.glb",
+  "source": "G016.blend",
+  "notes": "白色厚台面与木桌咬合，侧柜下部受遮挡",
+  "ref": "references/G016/generated/G016-01.png",
+  "quantity": "1 组"
+}

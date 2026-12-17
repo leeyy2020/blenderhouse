@@ -1,0 +1,16 @@
+{
+  "id": "G054",
+  "paths": [
+    "references/G054/00m02s.png",
+    "references/G054/02m18s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. Recreate a single small pendant light, in a tall vertical composition, showing the entire assembly floating on clear alpha. Image 1 defines the shade outline, metal mounting disc and long black cord, image 2 confirms the shape and proportions. Show a single slim polished silver circular ceiling disk viewed just below level, a very fine, taut black vertical suspension wire extending downward around four and a half times the shade's height, then one compact milk-white opal glass diffuser with a distinctive stacked double-wave silhouette. Two gently convex, squashed rounded lobes of equal width narrow into a continuous soft curved waist. The shade as a whole is about as wide as tall, with softly flattened top and bottom surfaces. A narrow short silver pin protrudes straight down at its center, about a fifth of the shade height. Preserve the opal glass contours in restrained lighting as with a softly lit bulb, no blown-out halo. No room or ceiling.",
+  "file": "references/G054/generated/G054-01.png",
+  "note": "依据玄关和餐厨回看机位保留单线、金属圆顶座、乳白双波轮廓与底部短杆。过曝处的灯罩曲面及吊线长度为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "6af7fe6d94b17a8110031e910434e70fa974b88aa4b196f2ebd3ed85512fc88b",
+  "inputSHA256": [
+    "832d5ebca5830bdcb4f4bcec816c91729520073bce1f9be2bf7e1138dda6c455",
+    "98ea3feaa78a155b3f65baef20db8981fe0aae2aa0b3a32e2ba571bdaaf2f88b"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "G089",
+  "room": "后院",
+  "name": "院外树冠与邻栋立面",
+  "category": "建筑",
+  "quantity": "1 组背景",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "后墙上方有成片树冠与浅色邻楼，保留遮挡关系和窗框轮廓，树木数量待核",
+  "material": "深绿叶片、灰褐窗套和暖白墙面",
+  "scale": "以院门上沿和邻楼窗线估计视差",
+  "method": "简化邻楼体块配分层树冠资产",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 18,
+      "box": [
+        0,
+        55,
+        1000,
+        481
+      ],
+      "crop": "references/G089/00m18s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m18s.webp",
+      "sha256": "b8c4175c99aa7e05ca7428f5ceccdf048d28484c384054906c79a426756f79e5",
+      "pixels": [
+        1080,
+        819
+      ]
+    },
+    {
+      "t": 16,
+      "box": [
+        0,
+        8,
+        1000,
+        471
+      ],
+      "crop": "references/G089/00m16s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m16s-院门与铺地分界.jpg",
+      "sha256": "47dc86055ab59bc23b7b2af5a08680f44d37f23addbc887fcc9bd69ef8db082c",
+      "pixels": [
+        1080,
+        890
+      ]
+    },
+    {
+      "t": 15,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m15s.webp"
+    },
+    {
+      "t": 17,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m17s.webp"
+    },
+    {
+      "t": 19,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m19s-木平台与长花池.jpg"
+    },
+    {
+      "t": 20,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m20s.webp"
+    },
+    {
+      "t": 21,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m21s-遮阳伞下的座位.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "邻楼体量和院外冠层作为透窗背景"
+}

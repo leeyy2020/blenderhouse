@@ -1,0 +1,18 @@
+{
+  "id": "U032",
+  "paths": [
+    "references/U032/01m33s.png",
+    "references/U032/01m41s.png",
+    "references/U032/01m32s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 is the primary shape of the freestanding oval bathtub. Image 2 clarifies its thin rim and horizontal overflow slot. Image 3 shows its compact flat contact area. Reconstruct just the bathtub as a single empty satin-white fixture, no tap or external plumbing. Wide frontal product view, only slightly three-quarter, from slightly above rim height to reveal the basin and the small dark horizontal overflow slot centered on the interior rear wall, like image 2. Narrow, evenly horizontal elliptical rim. Symmetrical softly tapered sides with a large radius underbelly merging smoothly into a narrower, flat, slightly elongated base. Length about 2.85 times the height. No external feet or seams. Smooth solid white mineral composite under neutral light, with delicate readable curvature. Remove the turquoise glass line crossing the tub, curtain, chair, cart, water, towel, writing, warm reflected hues and all bathroom surroundings.",
+  "file": "references/U032/generated/U032-01.png",
+  "note": "参考正面与侧前方画面复原水平椭圆缸沿、窄溢水口和圆收底弧。消除前景玻璃线，内腔深度与底部接触面属推定。",
+  "method": "内置 ImageGen",
+  "sha256": "67db53f427eeb379d16ef2bb89a34377379b02fc42280ca9d250d674f64fdf9b",
+  "inputSHA256": [
+    "466d5d694b50fe5f05bf53d202614c826003012f575872c90e564fd7cfbf6755",
+    "e27abe833fb9ea890fc1a2530a9852a275851d69f7a7ad2e1fc5d87968ddae47",
+    "53a2db9c92d4d21a27da38318126763d0dc6b909d34db599a73652d9a930163c"
+  ]
+}

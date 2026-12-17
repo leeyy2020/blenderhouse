@@ -1,0 +1,68 @@
+{
+  "id": "G075",
+  "room": "后院",
+  "name": "沿墙长花池",
+  "category": "户外",
+  "quantity": "1 条",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "从院门右侧沿侧墙延伸至洗手台下，窄长低矮，池口平整有贴面缝",
+  "material": "米白瓷砖质感，深色种植土",
+  "scale": "比对洗手台侧面高度和沿墙木板数量",
+  "method": "分段拉伸池壁与池沿，保留台下凹口",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 19,
+      "box": [
+        387,
+        577,
+        836,
+        767
+      ],
+      "crop": "references/G075/00m19s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m19s-木平台与长花池.jpg",
+      "sha256": "1b55f23949b939e53f20bbd4f7d93a2dfa0dafb4304d109594bba7520215de89",
+      "pixels": [
+        486,
+        366
+      ]
+    },
+    {
+      "t": 22,
+      "box": [
+        0,
+        595,
+        602,
+        723
+      ],
+      "crop": "references/G075/00m22s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m22s.webp",
+      "sha256": "318b36be289c8932118a4dfd0b1219415f40339a31141a011f0b471a1cda52fb",
+      "pixels": [
+        651,
+        247
+      ]
+    },
+    {
+      "t": 17,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m17s.webp"
+    },
+    {
+      "t": 18,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m18s.webp"
+    },
+    {
+      "t": 23,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m23s.webp"
+    },
+    {
+      "t": 24,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m24s-洗手台与平台高差.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "固定长池界定沿墙植物范围与洗手台位置"
+}

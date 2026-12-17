@@ -1,0 +1,52 @@
+{
+  "id": "G028",
+  "room": "餐厨",
+  "name": "双层嵌入式厨电",
+  "category": "电器",
+  "quantity": "1 组，共 2 层",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "高柜中上下两层黑色面板，细长横向把手，具体蒸烤功能待核",
+  "material": "黑玻璃、银色金属条",
+  "scale": "按相邻柜门分缝和上下把手间距",
+  "method": "硬表面分别建面板、嵌缝和拉手",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 8,
+      "box": [
+        270,
+        366,
+        402,
+        495
+      ],
+      "crop": "references/G028/00m08s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m08s-岛台与餐桌.jpg",
+      "sha256": "086d54378dc21c4ee4d7210e2b5d08546038cf8a2c83542a742cf3a7736fb919",
+      "pixels": [
+        144,
+        249
+      ]
+    },
+    {
+      "t": 9,
+      "box": [
+        291,
+        363,
+        425,
+        489
+      ],
+      "crop": "references/G028/00m09s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m09s.webp",
+      "sha256": "da3e64e463e246bfd72c29a0e286618001074cccc5e295238b83317a48dc6494",
+      "pixels": [
+        145,
+        243
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "用双层黑面板和把手定位电器槽"
+}

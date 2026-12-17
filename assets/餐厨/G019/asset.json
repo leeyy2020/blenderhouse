@@ -1,0 +1,33 @@
+{
+  "id": "G019",
+  "name": "嵌入岛台的木餐桌",
+  "room": "餐厨",
+  "parts": {
+    "G023": 7
+  },
+  "objects": 10,
+  "vertices": 46186,
+  "size": [
+    2.28,
+    0.9,
+    0.99247
+  ],
+  "minimum": [
+    -1.14,
+    -0.45,
+    0.0
+  ],
+  "maximum": [
+    1.14,
+    0.45,
+    0.99247
+  ],
+  "azimuth": -32,
+  "elevation": 26,
+  "folder": "assets/餐厨/G019",
+  "model": "G019.glb",
+  "source": "G019.blend",
+  "notes": "木桌端部整板落地，另一端嵌入岛台下方",
+  "ref": "references/G019/generated/G019-01.png",
+  "quantity": "1 张"
+}

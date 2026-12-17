@@ -1,0 +1,16 @@
+{
+  "id": "U014",
+  "paths": [
+    "references/U014/01m26s.png",
+    "references/U014/01m27s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Image 1 defines the white panels next to the brown hanging module. Image 2 reveals its height and top cabinet. Reconstruct one complete floor-to-ceiling dressing room wardrobe unit, slightly taller than wide, with the closed warm white slab doors occupying the left 60 percent of the face, and the warm dusty chestnut hanging bay occupying the right 40 percent. On the left: two full height matte white flush handleless doors. On the right: one plain taupe brown top cupboard front, one open tall walnut lined recess with a single slim dark horizontal clothing rod just under the top, exactly three matching flat brown drawer fronts in a single stack with thin shadow pulls below. Omit hangers and clothes to show the interior. Quiet neutral finish and satin veneer. View from slightly left of frontal elevation, showing a hint of the left outer side panel; preserve straight vertical lines. No text overlay, gaps between units, walls, shoe racks, people, floor or other props.",
+  "file": "references/U014/generated/U014-01.png",
+  "note": "根据开放挂衣格、顶部柜门和三层抽屉补齐整体衣柜。白门总宽、挂衣杆位置和内深待复核。",
+  "method": "内置 ImageGen",
+  "sha256": "abb24a13c9517448b163dec9340771e5a9703a4d75e21574a95848c2eba0190c",
+  "inputSHA256": [
+    "15ac8446ad0f62fb71a54c96ed80fe185115ea99368dd5acd30fe521767e9baa",
+    "38ad0eaf3a9baf9a662339aa3928bbeb74833dba97480d11738b702e28c16b29"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "G021",
+  "paths": [
+    "references/G021/00m08s.png",
+    "references/G021/02m16s.png",
+    "references/G021/02m08s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Reconstruct one complete long slim modern dining pendant, including the ceiling canopy. Image 1 shows the complete fixture, image 2 is the detail source for the clear curved shield, slim metal body and fittings, image 3 helps determine the depth. Slightly below and off-center to see one end. A short, clean satin champagne-silver rectangular mounting plate at the top spans about one third the width of a single long horizontal cylindrical polished metal and warm-white luminous tube at the bottom. Exactly two taut, thin, dark vertical suspension cables from opposite ends of the plate, terminating at two shiny silver fittings. A single continuous clear glass-like thin U-section trough curves around and underneath the light tube, with delicate bright edge reflections and open ends. The bar ends are rounded chrome caps. The clear part stays mostly transparent. The complete lamp is approximately as tall as the bar is long, with the hanging wires accounting for most of the height. No ceiling, windows, furniture, wall, extra wire, end finial or additional light bars.",
+  "file": "references/G021/generated/G021-01.png",
+  "note": "以第 8 秒确定双吊线与短顶座，按近景补透明弧罩、灯管和金属端头。罩体截面及背侧连接件为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "84704b9382db034124392b51946cc92a95f9732bfeeb296e06ef502c007e9899",
+  "inputSHA256": [
+    "b8fb327850b730b0f035b39233040400596b1fcd107b850457613b3ff9d7b355",
+    "a59e849cb16987b43166191e633deb8af6c7d923bee2ec8893945747c4415415",
+    "3f3ca175fc3f336f0a36c461b53b134b005bba30fc4b20c4d6b0b5de506a2dff"
+  ]
+}

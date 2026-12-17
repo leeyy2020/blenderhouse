@@ -1,0 +1,84 @@
+{
+  "id": "G076",
+  "room": "后院",
+  "name": "长花池尖叶树与双球树",
+  "category": "植物",
+  "quantity": "2 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "长池靠门一端为高大剑形叶丛，中部两团修剪球冠。树种未确定",
+  "material": "深绿长尖叶、细密黄绿球冠与木质茎",
+  "scale": "按围墙顶面和横板高度比较冠幅",
+  "method": "可授权树模匹配，枝干和冠部独立缩放",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 19,
+      "box": [
+        386,
+        427,
+        709,
+        647
+      ],
+      "crop": "references/G076/00m19s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m19s-木平台与长花池.jpg",
+      "sha256": "1b55f23949b939e53f20bbd4f7d93a2dfa0dafb4304d109594bba7520215de89",
+      "pixels": [
+        350,
+        424
+      ]
+    },
+    {
+      "t": 18,
+      "box": [
+        511,
+        424,
+        843,
+        660
+      ],
+      "crop": "references/G076/00m18s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m18s.webp",
+      "sha256": "b8c4175c99aa7e05ca7428f5ceccdf048d28484c384054906c79a426756f79e5",
+      "pixels": [
+        360,
+        454
+      ]
+    },
+    {
+      "t": 17,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m17s.webp"
+    },
+    {
+      "t": 22,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m22s.webp"
+    },
+    {
+      "t": 23,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m23s.webp"
+    },
+    {
+      "t": 24,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m24s-洗手台与平台高差.jpg"
+    }
+  ],
+  "role": "主件",
+  "brief": "剑形叶丛与双球修剪树的高低组合",
+  "parts": [
+    "G077"
+  ],
+  "generated": {
+    "file": "references/G076/generated/G076-01.png",
+    "note": "仅保留长花池中高位剑形叶丛和双球造型树，低矮盆植独立在随件中。两株基部、被盆栽挡住的主干、背面叶序和具体树种为推定。",
+    "pixels": [
+      1312,
+      1199
+    ],
+    "inputs": [
+      "references/G076/00m19s.png",
+      "references/G076/00m18s.png"
+    ]
+  },
+  "model": "assets/后院/G076/asset.json"
+}

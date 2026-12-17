@@ -1,0 +1,92 @@
+{
+  "id": "B037",
+  "room": "琴角",
+  "name": "折面白色落地饰柱",
+  "category": "装饰",
+  "quantity": "1 件",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "钢琴左侧靠竖向灯槽，轮廓呈连续菱形收放，顶端敞口。是否独立发光待核。",
+  "material": "乳白色低光泽折面，底部有引线",
+  "scale": "与钢琴高和相邻墙上插座的相对位置比对",
+  "method": "多边形截面逐节缩放，灯光与墙灯分开",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 55,
+      "box": [
+        113,
+        501,
+        241,
+        789
+      ],
+      "crop": "references/B037/00m55s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m55s.webp",
+      "sha256": "91a5fbc89e71b46e810991ddb54d41887acd24d017a73c1eb0fb0aa2846b97fd",
+      "pixels": [
+        139,
+        554
+      ]
+    },
+    {
+      "t": 33,
+      "box": [
+        570,
+        467,
+        644,
+        604
+      ],
+      "crop": "references/B037/00m33s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m33s.webp",
+      "sha256": "656fc9740356328e784deb65de59082091eaca47e78a325b1e5a4438e8aaafa2",
+      "pixels": [
+        81,
+        264
+      ]
+    },
+    {
+      "t": 34,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg"
+    },
+    {
+      "t": 52,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg"
+    },
+    {
+      "t": 56,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m56s.webp"
+    },
+    {
+      "t": 57,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m57s.webp"
+    },
+    {
+      "t": 58,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m58s.webp"
+    },
+    {
+      "t": 59,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m59s.webp"
+    },
+    {
+      "t": 60,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m00s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "保留乳白落地饰柱连续收放的折面。独立发光功能待核，先按墙灯照明。",
+  "generated": {
+    "file": "references/B037/generated/B037-01.png",
+    "note": "原片左侧被墙面遮住，按右侧四段菱形轮廓补全折面与底部。截面、背面及是否自发光未确认，按无自发光展示。",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "inputs": [
+      "references/B037/00m55s.png",
+      "references/B037/00m33s.png"
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "G010",
+  "room": "健身区",
+  "name": "窄架跑步机",
+  "category": "设备",
+  "quantity": "1 台",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "窗前实际一台，灰色细扶手接横杆，居中小屏下悬挂安全绳。镜像不另计",
+  "material": "深灰跑带，灰绿金属包边，黑色握把",
+  "scale": "用跑带宽度、扶手间距及地砖接缝校对方向",
+  "method": "Blender 硬表面，扶手曲线、独立跑带与安全绳",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 5,
+      "box": [
+        373,
+        510,
+        615,
+        747
+      ],
+      "crop": "references/G010/00m05s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m05s.webp",
+      "sha256": "5a4351810dc165460ba50da58d96bb642fe6a895689c8981fe2fbf1d4c183c2e",
+      "pixels": [
+        263,
+        456
+      ]
+    },
+    {
+      "t": 4,
+      "box": [
+        384,
+        507,
+        610,
+        725
+      ],
+      "crop": "references/G010/00m04s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m04s-健身区与镜墙.jpg",
+      "sha256": "0ac57da81f74672aa1605ba86d154a8e75024a085fc56382e6eb2b17c9a602ce",
+      "pixels": [
+        245,
+        419
+      ]
+    },
+    {
+      "t": 138,
+      "box": [
+        389,
+        422,
+        529,
+        533
+      ],
+      "crop": "references/G010/02m18s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp",
+      "sha256": "805db52db1147b6789515d1c28a78ddfd578acf62ef83955c67dca50f18affc4",
+      "pixels": [
+        152,
+        214
+      ]
+    },
+    {
+      "t": 3,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m03s.webp"
+    },
+    {
+      "t": 6,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m06s.webp"
+    },
+    {
+      "t": 7,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m07s.webp"
+    },
+    {
+      "t": 137,
+      "file": "villa-concept/方案A/原片参考/关键视图/02m17s-沿餐桌向内看.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "窄扶手接横杆，中央小屏下垂安全绳"
+}

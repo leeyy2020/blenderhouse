@@ -1,0 +1,18 @@
+{
+  "id": "B050",
+  "paths": [
+    "references/B050/00m38s.png",
+    "references/B050/00m34s.png",
+    "references/B050/00m52s.png"
+  ],
+  "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Reconstruct the single long study desk visible from below in the three reference crops. Image 1 shows the full underside and two inset clear pedestal supports. Image 2 confirms the brown color and tabletop thickness. Image 3 is a close-up of a transparent support with short crossing top mount. Show it in a normal upright long-lens elevated front three-quarter product view, not the low camera angle from the room. A very long, restrained espresso brown rectangular wood desk for two people, a uniform slab just a few cm thick with straight edges and subtle dark walnut grain, flat bare surface. Overall length around 3.1 times the height and 3.5 times the depth. At each end inset about one fifth of the length stands a clear transparent thick acrylic panel support forming a T in plan with a short intersecting perpendicular brace for stability. Show thin silver cross supports under the top as in ref 3. The panels touch the floor. Open, optically transparent space between the two supports with no rear panel or apron. Make the transparent supports legible with internal refraction and fine highlights. No drawers, shelf risers, screen, chairs, railings, wall, window or indoor objects.",
+  "file": "references/B050/generated/B050-01.png",
+  "note": "长桌下视图能看到深棕桌板和两处透明支撑。视线被夹层下沿挡住，桌面进深、支脚底部及连接结构按可见托件推定。",
+  "method": "内置 ImageGen",
+  "sha256": "fc45c2f70857c23365ce86de7fc0309c6facf207fcdd29e88ea02228e61b8764",
+  "inputSHA256": [
+    "b7b8a347a20fc21ec88c170e571267bd99a77c8435ff7f27a1213e3c2a7491d2",
+    "43870f63d35da8fcc09fe8866dc3f7c8ed3ca2d87f8f1d0916ed07ca16c267cb",
+    "d57ead951f54889c1b12d4c2810fdbbc642b250a1d1b1bb42ae92887044d63bf"
+  ]
+}

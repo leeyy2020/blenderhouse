@@ -1,0 +1,16 @@
+{
+  "id": "U036",
+  "paths": [
+    "references/U036/01m41s.png",
+    "references/U036/01m33s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 documents the branch shape, leaf sizes, bottle and stems of a small vase of cut greenery. Image 2 confirms its total proportions. Isolate that one vase WITH greenery, in a straight-on product shot slightly above the rim. Keep one plain water-clear slightly faceted cylindrical glass vase, narrow and elongated with no handles, the glass body just under a third of the arrangement height and about twice as tall as wide. Crisp vertical highlights, a hint of clear water, green-brown stems visible through the glass. From the single opening a few slender branching twigs diverge into an airy, asymmetrical arrangement of small dark olive and forest green pointed oval leaflets, freely spreading toward the left and upward at right. Preserve the open spaces between stems. Nothing else in the frame. Remove the surrounding chrome cart rails and shelves, taps, bathtub, blinds, flowers or other containers. Keep natural restrained scale and silhouette, no potting soil or large broad tropical leaves.",
+  "file": "references/U036/generated/U036-01.png",
+  "note": "以推车花器近景和稍远视角还原细长透明瓶及深绿色分枝。瓶底被围栏遮挡，瓶身棱线、枝叶数量与水位为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "c50126a1041e31b5a44a123b5c2a5a8e25f31e215c14273a1fc994112a9a6dfe",
+  "inputSHA256": [
+    "a26258824cb8a73187e6e75d1850f97868fce46446b63a1d7123929565007d3a",
+    "8a24b31bbba64b48cfff034c48082fca47708eb365269d17f0791c090d4fd3e3"
+  ]
+}

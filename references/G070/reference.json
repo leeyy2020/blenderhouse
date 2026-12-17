@@ -1,0 +1,104 @@
+{
+  "id": "G070",
+  "room": "后院",
+  "name": "黑色竖条院门",
+  "category": "建筑",
+  "quantity": "1 樘",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "木平台末端，左邻造型树花池，右侧有深色锁体和横执手，中间分缝位置待核",
+  "material": "近黑竖条金属门板",
+  "scale": "与两侧矮墙顶齐平，按门柱间宽和平台板缝校正",
+  "method": "门板与竖条阵列，单独建执手",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 17,
+      "box": [
+        366,
+        473,
+        643,
+        651
+      ],
+      "crop": "references/G070/00m17s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m17s.webp",
+      "sha256": "4450a8bcc37ebd3b7790042bb3a9e03e3d7805555c8001ce2569e06936e26ae4",
+      "pixels": [
+        300,
+        342
+      ]
+    },
+    {
+      "t": 11,
+      "box": [
+        318,
+        453,
+        530,
+        603
+      ],
+      "crop": "references/G070/00m11s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m11s.webp",
+      "sha256": "602bb15fedf40a55ab72fcc7017b7d672de0ddb491f570f82ed3f02d8cf77440",
+      "pixels": [
+        230,
+        289
+      ]
+    },
+    {
+      "t": 16,
+      "box": [
+        553,
+        472,
+        842,
+        649
+      ],
+      "crop": "references/G070/00m16s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m16s-院门与铺地分界.jpg",
+      "sha256": "47dc86055ab59bc23b7b2af5a08680f44d37f23addbc887fcc9bd69ef8db082c",
+      "pixels": [
+        313,
+        341
+      ]
+    },
+    {
+      "t": 10,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp"
+    },
+    {
+      "t": 12,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m12s-餐桌、院门与楼梯.jpg"
+    },
+    {
+      "t": 13,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m13s.webp"
+    },
+    {
+      "t": 14,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m14s.webp"
+    },
+    {
+      "t": 15,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m15s.webp"
+    },
+    {
+      "t": 18,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m18s.webp"
+    },
+    {
+      "t": 19,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m19s-木平台与长花池.jpg"
+    },
+    {
+      "t": 20,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m20s.webp"
+    },
+    {
+      "t": 21,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m21s-遮阳伞下的座位.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "院门是木平台尽头的定位参照"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "G023",
+  "room": "餐厨",
+  "name": "圆编织垫与扩香瓶",
+  "category": "装饰",
+  "quantity": "1 套",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "餐桌远离岛台一端，圆垫中央置透明罩状瓶，可见两根细棒",
+  "material": "浅色盘绕编织纹、透明玻璃、木色细棒",
+  "scale": "对照同桌高脚花瓶的高度和底径",
+  "method": "旋转瓶体配曲线细棒，生成同心纹",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已随主件制作",
+  "refs": [
+    {
+      "t": 137,
+      "box": [
+        485,
+        544,
+        713,
+        653
+      ],
+      "crop": "references/G023/02m17s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/02m17s-沿餐桌向内看.jpg",
+      "sha256": "a5b42a52d6a0e3448b4edbb69ce2c06cfa61819618736b31e76310ab4edc6d5a",
+      "pixels": [
+        248,
+        210
+      ]
+    },
+    {
+      "t": 7,
+      "box": [
+        357,
+        560,
+        576,
+        665
+      ],
+      "crop": "references/G023/00m07s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m07s.webp",
+      "sha256": "77af180be91533932cce2496be4dfa227e2039daace691284abe9653176b3137",
+      "pixels": [
+        238,
+        202
+      ]
+    },
+    {
+      "t": 8,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m08s-岛台与餐桌.jpg"
+    },
+    {
+      "t": 10,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp"
+    },
+    {
+      "t": 128,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp"
+    },
+    {
+      "t": 135,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m15s.webp"
+    },
+    {
+      "t": 136,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m16s.webp"
+    },
+    {
+      "t": 138,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp"
+    },
+    {
+      "t": 139,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m19s.webp"
+    },
+    {
+      "t": 140,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m20s.webp"
+    }
+  ],
+  "parent": "G019",
+  "role": "随件",
+  "brief": "桌端圆垫与双棒扩香瓶按一组摆放",
+  "model": "assets/餐厨/G019/asset.json"
+}

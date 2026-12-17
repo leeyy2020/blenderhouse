@@ -1,0 +1,33 @@
+{
+  "id": "G076",
+  "name": "长花池尖叶树与双球树",
+  "room": "后院",
+  "parts": {
+    "G077": 9
+  },
+  "objects": 19,
+  "vertices": 88906,
+  "size": [
+    1.95285,
+    0.98853,
+    1.43154
+  ],
+  "minimum": [
+    -0.92604,
+    -0.46165,
+    0.0
+  ],
+  "maximum": [
+    1.02682,
+    0.52688,
+    1.43154
+  ],
+  "azimuth": 12,
+  "elevation": 12,
+  "folder": "assets/后院/G076",
+  "model": "G076.glb",
+  "source": "G076.blend",
+  "notes": "剑形叶丛与双球修剪树的高低组合",
+  "ref": "references/G076/generated/G076-01.png",
+  "quantity": "2 组"
+}

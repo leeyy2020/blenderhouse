@@ -1,0 +1,102 @@
+{
+  "id": "G038",
+  "room": "餐厨",
+  "name": "门窗间小幅植物画",
+  "category": "装饰",
+  "quantity": "1 幅",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "靠近推拉门的石纹墙面上，画芯四周有宽白衬，底部略高于开关",
+  "material": "深木色细框、暖白卡纸与浅粉画芯",
+  "scale": "取画框与下方开关面板的宽度比",
+  "method": "框条倒角，画芯和面玻璃单独制作",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 129,
+      "box": [
+        424,
+        359,
+        571,
+        462
+      ],
+      "crop": "references/G038/02m09s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/02m09s-窗与玻璃门并排.jpg",
+      "sha256": "003af3580e8eb8bb27e3740a7991fcf58c790378a92194ca17ff6de96922b187",
+      "pixels": [
+        160,
+        199
+      ]
+    },
+    {
+      "t": 10,
+      "box": [
+        260,
+        387,
+        385,
+        472
+      ],
+      "crop": "references/G038/00m10s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp",
+      "sha256": "cc66acec2b86fcd9e82ef7d7a87111d4892c0aef90a03185a027b39b73deaa38",
+      "pixels": [
+        136,
+        164
+      ]
+    },
+    {
+      "t": 128,
+      "box": [
+        612,
+        352,
+        766,
+        455
+      ],
+      "crop": "references/G038/02m08s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp",
+      "sha256": "e9afc623734fe558e3318d781f20f0cfba601a3b143ac67ed24008e399bb90cd",
+      "pixels": [
+        168,
+        199
+      ]
+    },
+    {
+      "t": 11,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m11s.webp"
+    },
+    {
+      "t": 13,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m13s.webp"
+    },
+    {
+      "t": 14,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m14s.webp"
+    },
+    {
+      "t": 80,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m20s.webp"
+    },
+    {
+      "t": 141,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m21s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "细深木框、宽白衬与浅色植物画芯",
+  "generated": {
+    "file": "references/G038/generated/G038-01.png",
+    "note": "依据近景中留白、粉色底衬和植物细线恢复正视外观。枝叶走势和纸张纹理按可见部分推定。",
+    "pixels": [
+      1122,
+      1402
+    ],
+    "inputs": [
+      "references/G038/02m09s.png",
+      "references/G038/00m10s.png",
+      "references/G038/02m08s.png"
+    ]
+  },
+  "model": "assets/餐厨/G038/asset.json"
+}

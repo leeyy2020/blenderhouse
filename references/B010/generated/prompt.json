@@ -1,0 +1,18 @@
+{
+  "id": "B010",
+  "paths": [
+    "references/B010/00m31s.png",
+    "references/B010/00m42s.png",
+    "references/B010/00m44s.png"
+  ],
+  "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Reconstruct the single bent-sheet metal nesting side table unit only. Image 1 is the side by the upholstered arm, image 2 is its front detail and image 3 shows the bend of the base. Show from the open end and slightly above, like image 2. This is a compact sculptural double-level table formed by a thick-looking folded strip of satin brushed silver metal with a subtle warm sheen. The broad, nearly square upper tabletop sweeps round smooth waterfall corners into flat side panels. At the left the sheet curls back along the floor into a short flat U-shaped foot then up into the inset lower level. A low second horizontal shelf under the tabletop leaves an open slot, and a large open void beneath. All return bends have matching generous radii. Keep the negative space transparent and visible. The surfaces are bare, no flowers, books, remotes, sofa, carpet, added legs, ornament or drawers.",
+  "file": "references/B010/generated/B010-01.png",
+  "note": "依据两个方向的弯折边和桌下空隙补齐套几。靠沙发一端与下层板的连接、背部弯折按外露轮廓推定。",
+  "method": "内置 ImageGen",
+  "sha256": "8f6319eb012bfba5fc844cd9b4e7ce9ea8420fbdc309379182e47db7f6af7428",
+  "inputSHA256": [
+    "c87890bdb02c15501e9f395ff432ee111233e6092e8d315ba71b648c251bebb8",
+    "9822055ebcd558d4079b3944068337ad8fcd72479af5446d00c9b1b8f223f982",
+    "d88ffa509a765e1078b58adc8ed16d0f17f558fd2f91f817562198823702414a"
+  ]
+}

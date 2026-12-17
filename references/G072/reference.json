@@ -1,0 +1,96 @@
+{
+  "id": "G072",
+  "room": "后院",
+  "name": "围墙与横板隐私屏",
+  "category": "建筑",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "院门两边为平顶浅色墙，侧边长花池上方加木色横板屏与立柱",
+  "material": "奶白抹面、木色横板和端盖",
+  "scale": "沿门柱标高校核，按可见横板排列分段",
+  "method": "参数墙体，横板及端柱实例",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 22,
+      "box": [
+        0,
+        337,
+        734,
+        460
+      ],
+      "crop": "references/G072/00m22s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m22s.webp",
+      "sha256": "318b36be289c8932118a4dfd0b1219415f40339a31141a011f0b471a1cda52fb",
+      "pixels": [
+        793,
+        237
+      ]
+    },
+    {
+      "t": 19,
+      "box": [
+        474,
+        380,
+        1000,
+        557
+      ],
+      "crop": "references/G072/00m19s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m19s-木平台与长花池.jpg",
+      "sha256": "1b55f23949b939e53f20bbd4f7d93a2dfa0dafb4304d109594bba7520215de89",
+      "pixels": [
+        569,
+        341
+      ]
+    },
+    {
+      "t": 15,
+      "box": [
+        182,
+        469,
+        577,
+        613
+      ],
+      "crop": "references/G072/00m15s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m15s.webp",
+      "sha256": "54b166614af7f73f93672ec70506f0afcd4991fe4cbad46b3598068c737e57dd",
+      "pixels": [
+        428,
+        277
+      ]
+    },
+    {
+      "t": 16,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m16s-院门与铺地分界.jpg"
+    },
+    {
+      "t": 17,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m17s.webp"
+    },
+    {
+      "t": 18,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m18s.webp"
+    },
+    {
+      "t": 20,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m20s.webp"
+    },
+    {
+      "t": 21,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m21s-遮阳伞下的座位.jpg"
+    },
+    {
+      "t": 23,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m23s.webp"
+    },
+    {
+      "t": 24,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m24s-洗手台与平台高差.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "围墙顶与木色横板决定庭院围合"
+}

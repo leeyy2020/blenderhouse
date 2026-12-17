@@ -1,0 +1,31 @@
+{
+  "id": "G005",
+  "name": "天鹅装饰画",
+  "room": "玄关",
+  "parts": {},
+  "objects": 8,
+  "vertices": 680,
+  "size": [
+    0.322,
+    0.029,
+    0.41
+  ],
+  "minimum": [
+    -0.161,
+    -0.029,
+    0.0
+  ],
+  "maximum": [
+    0.161,
+    0.0,
+    0.41
+  ],
+  "azimuth": 10,
+  "elevation": 4,
+  "folder": "assets/玄关/G005",
+  "model": "G005.glb",
+  "source": "G005.blend",
+  "notes": "深底白天鹅配窄黑框，画面有玻璃反光",
+  "ref": "references/G005/generated/G005-01.png",
+  "quantity": "1 幅"
+}

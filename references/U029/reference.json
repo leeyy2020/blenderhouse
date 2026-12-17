@@ -1,0 +1,60 @@
+{
+  "id": "U029",
+  "room": "衣帽间",
+  "name": "地暖盘管施工参考",
+  "category": "设备",
+  "quantity": "1 套局部",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "仅在装修前后对照段可见，门洞内外蓝色盘管上覆盖金属网。仅供核对基层与门洞位置，成片隐藏",
+  "material": "蓝色管线、银色反射层、金属网",
+  "scale": "利用施工门洞和完成后主卫门框比对盘管间距",
+  "method": "隐蔽工程另设参考层，按需用曲线绘制",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 109,
+      "box": [
+        432,
+        536,
+        810,
+        656
+      ],
+      "crop": "references/U029/01m49s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m49s.webp",
+      "sha256": "40c63138a3d8910f875923a3477e83143da37fa1ac5c15f49c6b8c9e198ac18c",
+      "pixels": [
+        409,
+        231
+      ]
+    },
+    {
+      "t": 110,
+      "box": [
+        232,
+        676,
+        990,
+        770
+      ],
+      "crop": "references/U029/01m50s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m50s.webp",
+      "sha256": "2ab253632b8f243f2ccfe3973d48ce89709cd7b4f4ba9fe22be6f7895e8e8303",
+      "pixels": [
+        820,
+        182
+      ]
+    },
+    {
+      "t": 108,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m48s.webp"
+    },
+    {
+      "t": 111,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m51s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "只保留施工阶段的门洞与基层参考，完工画面隐藏盘管。"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "G063",
+  "name": "偏心悬臂遮阳伞",
+  "room": "后院",
+  "parts": {},
+  "objects": 39,
+  "vertices": 32684,
+  "size": [
+    3.43169,
+    2.90538,
+    2.676
+  ],
+  "minimum": [
+    -0.399,
+    -1.45269,
+    0.0
+  ],
+  "maximum": [
+    3.03269,
+    1.45269,
+    2.676
+  ],
+  "azimuth": 26,
+  "elevation": 3,
+  "folder": "assets/后院/G063",
+  "model": "G063.glb",
+  "source": "G063.blend",
+  "notes": "悬臂支杆与偏置底座，双层伞面下露出金属骨架",
+  "ref": "references/G063/generated/G063-01.png",
+  "quantity": "1 把"
+}

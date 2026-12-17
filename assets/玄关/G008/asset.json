@@ -1,0 +1,31 @@
+{
+  "id": "G008",
+  "name": "圆拱软包换鞋凳",
+  "room": "玄关",
+  "parts": {},
+  "objects": 1,
+  "vertices": 97618,
+  "size": [
+    0.81493,
+    0.426,
+    0.43548
+  ],
+  "minimum": [
+    -0.40746,
+    -0.213,
+    0.0
+  ],
+  "maximum": [
+    0.40746,
+    0.213,
+    0.43548
+  ],
+  "azimuth": 36,
+  "elevation": 18,
+  "folder": "assets/玄关/G008",
+  "model": "G008.glb",
+  "source": "G008.blend",
+  "notes": "圆拱软包凳与厚圆腿，镜像可辅助判断后侧",
+  "ref": "references/G008/generated/G008-01.png",
+  "quantity": "1 张"
+}

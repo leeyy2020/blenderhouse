@@ -1,0 +1,18 @@
+{
+  "id": "U001",
+  "paths": [
+    "references/U001/01m55s.png",
+    "references/U001/01m46s.png",
+    "references/U001/01m58s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the warm ivory double bed from the foot corner, image 2 the bed from the bathroom, image 3 confirms its split base, short dark feet, upholstery and linen details. Make the bed with its matching bedding as one assembled product. Front three-quarter angle from slightly above mattress height, headboard toward upper left of photograph and near foot corner toward lower right. Low twin-box ivory upholstered base with a seam at the foot and short dark cylindrical feet. Wide, unadorned low ivory upholstered rectangular headboard with softly radiused upper corners and a restrained row of faint pressed dimples. Two simple ivory sleeping pillows with thin dark brown edge piping. One smooth warm-white duvet with fine dark piping around the edge and turnover, the top folded back crisply at the pillows, sides hanging naturally with the same few soft folds and partly exposed front base as in image 1. No throws, extra cushions, bedside tables, wall panel, decorative pillows, lamps or colored underglow.",
+  "file": "references/U001/generated/U001-01.png",
+  "note": "据床尾、局部圆角床头与细色滚边补全双人床和床品。被门框挡住的床头宽度、两枕布置、床脚间距属推定。",
+  "method": "内置 ImageGen",
+  "sha256": "8b97e919ca8f20f7f64aaacdb7e953aa4414e20a70a8f833ac1c2ddaa13d9ada",
+  "inputSHA256": [
+    "0bfb7c02a989dd534c6b6e22a84b6a25f1f7a0bd97367cf2a4d1389216119325",
+    "38ecb160765b8bc27faf46434cac267d08174016c9a1d6ad980760f9fc50dcd7",
+    "87c3a54f8e4de60b28d972ea40050dab65c1480394d386f756f3b28e37d00c50"
+  ]
+}

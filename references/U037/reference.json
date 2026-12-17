@@ -1,0 +1,72 @@
+{
+  "id": "U037",
+  "room": "主卫",
+  "name": "黑色壁挂电热毛巾架",
+  "category": "设备",
+  "quantity": "1 套",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "位于浴缸右侧与竖向壁龛之间，顶部横杆前伸，梯状横杆下接螺旋电源线，墙面有插座",
+  "material": "哑黑框架、深色卷线",
+  "scale": "用横杆间距和下方插座面板尺寸比对",
+  "method": "参数化杆件阵列，螺旋曲线接线",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 103,
+      "box": [
+        420,
+        281,
+        716,
+        549
+      ],
+      "crop": "references/U037/01m43s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m43s.webp",
+      "sha256": "3e77f08305f2b1855f9e1900a38e86ac8e7c42542873e00ca71027ec584fb0f4",
+      "pixels": [
+        321,
+        516
+      ]
+    },
+    {
+      "t": 97,
+      "box": [
+        248,
+        336,
+        429,
+        506
+      ],
+      "crop": "references/U037/01m37s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m37s-淋浴区与浴缸.jpg",
+      "sha256": "ed5471bc63761cfb08c364461c9cd1810622b1d31f38a019a2e4392455724110",
+      "pixels": [
+        197,
+        327
+      ]
+    },
+    {
+      "t": 102,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m42s.webp"
+    },
+    {
+      "t": 95,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m35s.webp"
+    },
+    {
+      "t": 96,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m36s.webp"
+    },
+    {
+      "t": 98,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m38s.webp"
+    },
+    {
+      "t": 124,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m04s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "黑色毛巾架固定在浴缸侧墙，按壁龛和墙面位置设置。"
+}

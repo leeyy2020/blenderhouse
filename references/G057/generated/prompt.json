@@ -1,0 +1,16 @@
+{
+  "id": "G057",
+  "paths": [
+    "references/G057/02m20s.png",
+    "references/G057/02m19s.png"
+  ],
+  "prompt": "Use case: product-mockup. For a real residential room reconstruction, produce ONE clean photorealistic standalone object guide based on the attached reference crops. Match the pictured object with its particular proportions, materials, and details. Complete only the obscured parts conservatively. Complete uncut silhouette, clear 8–10% breathing room on all edges. Neutral studio light for true color, no cast shadow or floor, genuine transparent alpha background. No room, people, animals, captions, watermarks, notes, measures, props or alternate views. Images 1 and 2 show the same small open wooden bookcase, partly obscured by a white floor cushion. Reconstruct the bookcase and its books together as one item. Keep exactly four cubbies in two columns and two rows, made of square-edged, pale, subtly grained oak boards. It is slightly wider than tall, with two upper and two lower rectangular openings and a single central vertical and horizontal divider. Flat bottom, no legs, no additional shelf. About 80 percent of the volume contains slim everyday books standing upright and leaning a little in loose groups, in the understated ivory, faded red, navy, brown and black arrangement shown, no legible lettering or logos on the spines. View from slightly above toward the right side, gentle three-quarter angle. Remove the armchair, plant, vase, framed print, device and all items above and in front of the shelf. Upper surface bare.",
+  "file": "references/G057/generated/G057-01.png",
+  "note": "保留两行两列格口和成组书脊，补全豆袋椅遮住的右下格。书本数量、背板和底座为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "77f460458a4a7474f18e742cd86ec67e6403e8e208ba48304aaa6d7cb58bbd84",
+  "inputSHA256": [
+    "c45fb33248822c8142b69dbe79771344232efef2db489a0269b3d5fc3516e4f5",
+    "0ab22165968b06a57601696a895a41faeca2fc81ff8c8d5305a9872bc861e44a"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "U006",
+  "room": "主卧",
+  "name": "细框床头画",
+  "category": "装饰",
+  "quantity": "1 幅可见",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "挂在窗侧吊灯与床头之间，窄竖幅，留白边衬",
+  "material": "深色薄框、浅灰线描画芯",
+  "scale": "以同墙背板高度和吊灯灯筒长度估算",
+  "method": "分层画框与画芯贴图",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 115,
+      "box": [
+        299,
+        249,
+        396,
+        349
+      ],
+      "crop": "references/U006/01m55s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m55s.webp",
+      "sha256": "3b81c908d3a86e0687373ef1c8240e51f72f9a40da4ed2aaaad5df242a995649",
+      "pixels": [
+        106,
+        193
+      ]
+    },
+    {
+      "t": 116,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m56s.webp"
+    },
+    {
+      "t": 118,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m58s-主卧床区.jpg"
+    }
+  ],
+  "role": "主件",
+  "brief": "保留窄竖幅、细深框和宽白衬，画芯采用浅灰线描。",
+  "generated": {
+    "file": "references/U006/generated/U006-01.png",
+    "note": "按实拍的窄竖框、白色衬纸和灰调线稿补全画芯。原画题材不清，画面仅用于比对明暗和比例。",
+    "pixels": [
+      992,
+      1586
+    ],
+    "inputs": [
+      "references/U006/01m55s.png"
+    ]
+  }
+}

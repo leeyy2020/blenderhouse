@@ -1,0 +1,72 @@
+{
+  "id": "U028",
+  "room": "衣帽间",
+  "name": "套房浅色木地板",
+  "category": "建筑",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "多视角推定",
+  "notes": "衣帽间与床区的近似木色、缝向和门洞处收口支持连续铺设，浴室轨道内改用地砖",
+  "material": "浅木纹、细拼缝、柔和反光",
+  "scale": "从门宽内可见的板缝数量推算板宽",
+  "method": "按房间边界铺板，错缝并变化木纹",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 86,
+      "box": [
+        242,
+        804,
+        981,
+        997
+      ],
+      "crop": "references/U028/01m26s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m26s.webp",
+      "sha256": "5ad14c68a0612ff731d2bdd66edb7b23ddeb5de7f9a60f3c6846905a1d46cef0",
+      "pixels": [
+        799,
+        372
+      ]
+    },
+    {
+      "t": 91,
+      "box": [
+        95,
+        674,
+        938,
+        768
+      ],
+      "crop": "references/U028/01m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m31s.webp",
+      "sha256": "69a586c5dc988ef2655baa1623f4bee932be1592666a250ca90961f2c6740304",
+      "pixels": [
+        912,
+        181
+      ]
+    },
+    {
+      "t": 118,
+      "box": [
+        297,
+        805,
+        963,
+        992
+      ],
+      "crop": "references/U028/01m58s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m58s-主卧床区.jpg",
+      "sha256": "c465a108c31ae04ec57654a4942762c9352910679d865efd23b79d44ba11cca8",
+      "pixels": [
+        721,
+        360
+      ]
+    },
+    {
+      "t": 87,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m27s-套房入口与衣帽间.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "浅木铺面归入衣帽间与床区地面，连续铺设方式仍待核实。"
+}

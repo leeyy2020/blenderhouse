@@ -1,0 +1,68 @@
+{
+  "id": "U020",
+  "room": "衣帽间",
+  "name": "白色双门高柜",
+  "category": "家具",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "主卫门右边与粉色抽屉柜并列，平板到顶，中部仅一道细缝",
+  "material": "暖白哑光板",
+  "scale": "用邻接梳妆柜宽度与吊顶高度比对",
+  "method": "参数化双门板，保留板缝和阴角",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 91,
+      "box": [
+        0,
+        242,
+        437,
+        663
+      ],
+      "crop": "references/U020/01m31s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m31s.webp",
+      "sha256": "69a586c5dc988ef2655baa1623f4bee932be1592666a250ca90961f2c6740304",
+      "pixels": [
+        472,
+        809
+      ]
+    },
+    {
+      "t": 90,
+      "box": [
+        328,
+        218,
+        713,
+        646
+      ],
+      "crop": "references/U020/01m30s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m30s.webp",
+      "sha256": "0ef9607b9647db0290078ca2e523bd75cf705df883853b685879b4bc6c94ebf6",
+      "pixels": [
+        417,
+        823
+      ]
+    },
+    {
+      "t": 114,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m54s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "保留暖白双门的细竖缝，与梳妆柜并排对齐。",
+  "generated": {
+    "file": "references/U020/generated/U020-01.png",
+    "note": "白色高柜仅补全遮挡端部，保留两扇通高门和细中缝。两扇门的实际宽度与右侧板深度待量取。",
+    "pixels": [
+      1018,
+      1545
+    ],
+    "inputs": [
+      "references/U020/01m31s.png",
+      "references/U020/01m30s.png"
+    ]
+  }
+}

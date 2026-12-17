@@ -1,0 +1,126 @@
+{
+  "id": "G021",
+  "room": "餐厨",
+  "name": "双线长条餐吊灯",
+  "category": "灯具",
+  "quantity": "1 盏",
+  "priority": "S",
+  "evidence": "原片可见",
+  "notes": "长方形顶座垂下两根细线，透明弧罩包住横置细长发光管，两端有金属封头",
+  "material": "透明罩、亮银与暖金色灯管",
+  "scale": "以长桌轴线和吊点间距，端视核对罩体厚度",
+  "method": "型材放样，发光管和面光源分离",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 8,
+      "box": [
+        42,
+        96,
+        450,
+        368
+      ],
+      "crop": "references/G021/00m08s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m08s-岛台与餐桌.jpg",
+      "sha256": "086d54378dc21c4ee4d7210e2b5d08546038cf8a2c83542a742cf3a7736fb919",
+      "pixels": [
+        441,
+        523
+      ]
+    },
+    {
+      "t": 136,
+      "box": [
+        301,
+        285,
+        883,
+        367
+      ],
+      "crop": "references/G021/02m16s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m16s.webp",
+      "sha256": "e61c2cb4fa67bf35febb09d6d5dae20835f5b5ca624446a29ffc0c189f3d8ceb",
+      "pixels": [
+        629,
+        158
+      ]
+    },
+    {
+      "t": 10,
+      "box": [
+        181,
+        78,
+        259,
+        430
+      ],
+      "crop": "references/G021/00m10s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp",
+      "sha256": "cc66acec2b86fcd9e82ef7d7a87111d4892c0aef90a03185a027b39b73deaa38",
+      "pixels": [
+        85,
+        677
+      ]
+    },
+    {
+      "t": 128,
+      "box": [
+        66,
+        124,
+        347,
+        412
+      ],
+      "crop": "references/G021/02m08s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp",
+      "sha256": "e9afc623734fe558e3318d781f20f0cfba601a3b143ac67ed24008e399bb90cd",
+      "pixels": [
+        304,
+        554
+      ]
+    },
+    {
+      "t": 6,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m06s.webp"
+    },
+    {
+      "t": 7,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m07s.webp"
+    },
+    {
+      "t": 9,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m09s.webp"
+    },
+    {
+      "t": 11,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m11s.webp"
+    },
+    {
+      "t": 135,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m15s.webp"
+    },
+    {
+      "t": 137,
+      "file": "villa-concept/方案A/原片参考/关键视图/02m17s-沿餐桌向内看.jpg"
+    },
+    {
+      "t": 138,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "双细吊线、透明弧罩与横向暖光管",
+  "generated": {
+    "file": "references/G021/generated/G021-01.png",
+    "note": "以第 8 秒确定双吊线与短顶座，按近景补透明弧罩、灯管和金属端头。罩体截面及背侧连接件为推定。",
+    "pixels": [
+      1312,
+      1199
+    ],
+    "inputs": [
+      "references/G021/00m08s.png",
+      "references/G021/02m16s.png",
+      "references/G021/02m08s.png"
+    ]
+  },
+  "model": "assets/餐厨/G021/asset.json"
+}

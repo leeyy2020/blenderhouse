@@ -1,0 +1,16 @@
+{
+  "id": "U054",
+  "paths": [
+    "references/U054/01m47s.png",
+    "references/U054/01m46s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the small apothecary bottle arrangement on the black rack. Image 2 confirms the white flowers and leaves. Reconstruct this composition as ONE single vase of flowers. Short cylindrical glossy dark amber-brown glass bottle, near black in parts, slightly rounded shoulders and a short narrow dark neck, thick glass at the flat base. On front, one small rectangular cream paper label, completely blank and free of text. Two delicate ivory-white tulip blooms leaning toward the right, one slightly higher than the other, green stems emerging from the neck and three or four fresh pointed green upright leaves fanning toward the left. Match the proportions of image 1 where the bottle is a little over half the total height. Slightly elevated view facing the blank label, natural translucent petal edges, tiny broad studio highlights in the glass. Exclude the metal rack, wall, other bottles, cords, toiletries or extra blooms. No printing, patterns, logos, labels with text or watermark.",
+  "file": "references/U054/generated/U054-01.png",
+  "note": "按层架上的暗棕色窄口瓶与白花轮廓补全，浅色标签保留留白。花瓣、叶片数量和背面玻璃厚度由小幅参考图推定。",
+  "method": "内置 ImageGen",
+  "sha256": "54e6589cc76c087559d476595749969146abfa4c0fe481c32fe4b990ab64a27b",
+  "inputSHA256": [
+    "0cbafd6f66d0f0c2c1b98dad43720be0be11b5366a50f7fc0a9c3f81d2a3953d",
+    "4d235119143d084d8587f34a53fb75e5fc5f18f8964dec72cda62285109cf64f"
+  ]
+}

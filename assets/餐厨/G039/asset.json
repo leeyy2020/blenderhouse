@@ -1,0 +1,33 @@
+{
+  "id": "G039",
+  "name": "门边水培龟背竹",
+  "room": "餐厨",
+  "parts": {
+    "G053": 12
+  },
+  "objects": 24,
+  "vertices": 56956,
+  "size": [
+    0.94303,
+    0.35579,
+    0.47806
+  ],
+  "minimum": [
+    -0.58234,
+    -0.13117,
+    0.0
+  ],
+  "maximum": [
+    0.36069,
+    0.22461,
+    0.47806
+  ],
+  "azimuth": 29,
+  "elevation": 16,
+  "folder": "assets/餐厨/G039",
+  "model": "G039.glb",
+  "source": "G039.blend",
+  "notes": "透明圆腹瓶内露根，龟背竹大叶向门侧下垂",
+  "ref": "references/G039/generated/G039-01.png",
+  "quantity": "1 瓶"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "G060",
+  "name": "黑色束腰边几",
+  "room": "阅读角",
+  "parts": {},
+  "objects": 2,
+  "vertices": 15812,
+  "size": [
+    0.36,
+    0.36,
+    0.46
+  ],
+  "minimum": [
+    -0.18,
+    -0.18,
+    0.0
+  ],
+  "maximum": [
+    0.18,
+    0.18,
+    0.46
+  ],
+  "azimuth": 26,
+  "elevation": 18,
+  "folder": "assets/阅读角/G060",
+  "model": "G060.glb",
+  "source": "G060.blend",
+  "notes": "黑色鼓形束腰边几，竖纹与上下圆面清晰",
+  "ref": "references/G060/generated/G060-01.png",
+  "quantity": "1 张"
+}

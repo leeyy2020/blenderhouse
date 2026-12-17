@@ -1,0 +1,36 @@
+{
+  "id": "B064",
+  "room": "储物间",
+  "name": "浅色小踏凳",
+  "category": "家具",
+  "quantity": "1 只",
+  "priority": "B",
+  "evidence": "方案补绘",
+  "notes": "补绘图靠入口的右墙下，凳脚向外斜撑，右侧部分出画。",
+  "material": "米白色哑光面、圆边凳面",
+  "scale": "依相邻大箱高度和下方净空设定",
+  "method": "镜像凳腿，凳面与横撑分件",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": "J17",
+      "box": [
+        747,
+        748,
+        1000,
+        1000
+      ],
+      "crop": "references/B064/design-J17.png",
+      "file": "villa-concept/方案A/原片层级校准稿/17-夹层下储物间.jpg",
+      "sha256": "dca91ab796055ce10cd33e40f4622983909a308051d42a1dd9b8ca81fd1f623b",
+      "pixels": [
+        275,
+        365
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "踏凳只见于补绘，待确认储物间家具及入口净空。"
+}

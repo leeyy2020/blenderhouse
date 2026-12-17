@@ -1,0 +1,52 @@
+{
+  "id": "G092",
+  "room": "客卫",
+  "name": "细黑框壁镜与毛巾杆",
+  "category": "软装",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "方案补绘",
+  "notes": "台盆上方竖镜，邻墙短杆挂浅色毛巾，按补绘分件",
+  "material": "细黑框、镜面、金属杆与米白织物",
+  "scale": "按补绘台盆宽和侧墙净宽调整",
+  "method": "镜面分框，圆杆与垂挂布料",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": "J19",
+      "box": [
+        683,
+        26,
+        912,
+        489
+      ],
+      "crop": "references/G092/design-J19.png",
+      "file": "villa-concept/方案A/原片层级校准稿/19-一层客卫补绘.jpg",
+      "sha256": "610396157a590514614a2ea5ba777a601fa226f4274c887c1c97860dbfaa5135",
+      "pixels": [
+        250,
+        672
+      ]
+    },
+    {
+      "t": "J19",
+      "box": [
+        541,
+        488,
+        671,
+        648
+      ],
+      "crop": "references/G092/design-J19-2.png",
+      "file": "villa-concept/方案A/原片层级校准稿/19-一层客卫补绘.jpg",
+      "sha256": "610396157a590514614a2ea5ba777a601fa226f4274c887c1c97860dbfaa5135",
+      "pixels": [
+        142,
+        233
+      ]
+    }
+  ],
+  "role": "空间",
+  "brief": "客卫补绘，镜面与侧墙挂杆待确认"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "U046",
+  "room": "主卫",
+  "name": "白色悬浮台盆与深色下柜",
+  "category": "厨卫",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "入门左侧厚白台面，下方深色柜体与台面之间留置物层，盆口及龙头仅局部可见",
+  "material": "白色细哑光台面、黑色柜体",
+  "scale": "以座面至台面间距及台下收纳篮估算净高，台面长度待核",
+  "method": "参数化台盆开槽，吊柜独立分件",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已补单品图",
+  "refs": [
+    {
+      "t": 105,
+      "box": [
+        742,
+        475,
+        1000,
+        734
+      ],
+      "crop": "references/U046/01m45s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m45s.webp",
+      "sha256": "91591b74bdd92b4b0f60415089d24ec6e55fe682a9c6e61200369d14d6dab442",
+      "pixels": [
+        279,
+        498
+      ]
+    },
+    {
+      "t": 93,
+      "box": [
+        213,
+        533,
+        357,
+        789
+      ],
+      "crop": "references/U046/01m33s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m33s-从门口看浴室.jpg",
+      "sha256": "d1bffb50e8c970bf4e5d6981e1d53ad273078b3836c7b2471bb481920df46f14",
+      "pixels": [
+        156,
+        492
+      ]
+    },
+    {
+      "t": 106,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m46s-从浴室回望床区.jpg"
+    },
+    {
+      "t": 107,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m47s.webp"
+    },
+    {
+      "t": 94,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m34s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "厚白悬浮台面与深色下柜中间留空，盆口和台面全长待核。",
+  "parts": [
+    "U049"
+  ],
+  "generated": {
+    "file": "references/U046/generated/U046-01.png",
+    "note": "按左右两端露出的厚白台面和悬空深色下柜还原台盆组合。中段、盆口位置和抽面分缝均被遮挡，补图仅示意，省去篮筐与零散用品。",
+    "pixels": [
+      2172,
+      724
+    ],
+    "inputs": [
+      "references/U046/01m45s.png",
+      "references/U046/01m33s.png"
+    ]
+  }
+}

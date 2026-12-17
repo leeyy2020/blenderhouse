@@ -1,0 +1,81 @@
+{
+  "id": "G057",
+  "room": "阅读角",
+  "name": "木色四格矮书架与藏书",
+  "category": "家具",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "靠墙两行两列开放格，书籍竖插或微斜，左上另有平放书本",
+  "material": "浅色木板，多色书脊",
+  "scale": "比较相邻豆袋椅和四格等分比例",
+  "method": "参数化格架，随机书本实例",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "三维初版",
+  "refs": [
+    {
+      "t": 140,
+      "box": [
+        619,
+        511,
+        826,
+        601
+      ],
+      "crop": "references/G057/02m20s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m20s.webp",
+      "sha256": "59271d885289ea3ac47bee2060a22b9f6b8154b13d353f4a3497550315e8434f",
+      "pixels": [
+        225,
+        173
+      ]
+    },
+    {
+      "t": 139,
+      "box": [
+        769,
+        509,
+        974,
+        603
+      ],
+      "crop": "references/G057/02m19s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m19s.webp",
+      "sha256": "d9ab1fc3e774628e755433a2e9b8ac2eae2925658e0695bfc03bb1bac9153d46",
+      "pixels": [
+        222,
+        181
+      ]
+    },
+    {
+      "t": 1,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m01s-入户第一眼.jpg"
+    },
+    {
+      "t": 2,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m02s.webp"
+    },
+    {
+      "t": 138,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m18s.webp"
+    }
+  ],
+  "role": "主件",
+  "brief": "木色四格开放书架，下部被豆袋椅遮住",
+  "parts": [
+    "G058",
+    "G059"
+  ],
+  "generated": {
+    "file": "references/G057/generated/G057-01.png",
+    "note": "保留两行两列格口和成组书脊，补全豆袋椅遮住的右下格。书本数量、背板和底座为推定。",
+    "pixels": [
+      1448,
+      1086
+    ],
+    "inputs": [
+      "references/G057/02m20s.png",
+      "references/G057/02m19s.png"
+    ]
+  },
+  "model": "assets/阅读角/G057/asset.json"
+}

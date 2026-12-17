@@ -1,0 +1,31 @@
+{
+  "id": "G022",
+  "name": "长桌玻璃花器与切花",
+  "room": "餐厨",
+  "parts": {},
+  "objects": 29,
+  "vertices": 58260,
+  "size": [
+    0.3866,
+    0.26138,
+    0.50536
+  ],
+  "minimum": [
+    -0.19941,
+    -0.1114,
+    0.0
+  ],
+  "maximum": [
+    0.18719,
+    0.14998,
+    0.50536
+  ],
+  "azimuth": 29,
+  "elevation": 16,
+  "folder": "assets/餐厨/G022",
+  "model": "G022.glb",
+  "source": "G022.blend",
+  "notes": "细脚玻璃花器，保留外伸枝条和疏密变化",
+  "ref": "references/G022/generated/G022-01.png",
+  "quantity": "1 组"
+}

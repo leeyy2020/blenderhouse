@@ -1,0 +1,18 @@
+{
+  "id": "B005",
+  "paths": [
+    "references/B005/00m40s.png",
+    "references/B005/00m52s.png",
+    "references/B005/01m06s.png"
+  ],
+  "prompt": "Use case product-mockup. Create one highly photorealistic catalog cutout for 3D modeling of the single specified asset in a real home. All input images are reference crops of the same subject. Follow the visible details closely and infer hidden portions conservatively. Use a square frame with the COMPLETE subject centered, a clear margin of about 8–10% on the limiting axis, long lens perspective with minimal distortion, neutral diffuse studio light and crisp natural materials. Genuine transparent background with alpha. Omit the room, floor, cast shadow, unrelated props, people, pets, subtitles, text, watermarks, diagrams and duplicate views. Isolate the single daisy-shaped plush floor cushion, precisely matching the count and proportions in image 1. Image 2 shows its rounded stuffing and image 3 its low side profile. A soft, squat, one-piece upholstered daisy with EXACTLY EIGHT distinct pillowy ivory white oval petals separated by softly pinched seams. A pale butter yellow circular central cushion spans roughly one quarter of the flower diameter, nestled just below the plump petals. Fine short plush nap and minor natural fabric wrinkles. Show the entire circular bloom, lying flat, viewed from a high oblique angle around 57 degrees above the horizontal, with its front petal thickness readable. Keep all eight petals individually readable without overlap. No stems, faces, piping, rug or other objects.",
+  "file": "references/B005/generated/B005-01.png",
+  "note": "按俯拍核对八片花瓣，结合侧视还原花心凹陷与白色短绒。背面缝法和内部填充量为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "bb3035135810aa08c6f6bf0d2791b0cd36aae32de1d9fac1d57acb7f94e7c20c",
+  "inputSHA256": [
+    "52316e95a9e237c4f1da98832bbfea2560210fbf11726bfedc1f343aa7bcdc52",
+    "da3bfc5dfddedca08254fcd75ffd3d6c41906bb8762f9be5349d11e645c30d14",
+    "904af560c3248fdeba837120dec6d9419b8b1b3acd63cdade32d26e604a7fab0"
+  ]
+}

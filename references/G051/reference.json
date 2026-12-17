@@ -1,0 +1,56 @@
+{
+  "id": "G051",
+  "room": "一层楼梯",
+  "name": "无框玻璃栏板",
+  "category": "建筑",
+  "quantity": "1 组",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "上行踏步侧边与下行洞口可见两段透明板，保留夹具及玻璃薄边，连接处待核",
+  "material": "微青边透明玻璃与金属固定件",
+  "scale": "按首段踏步斜率和洞口边线定轮廓",
+  "method": "曲线轮廓挤出实厚栏板并分片",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 12,
+      "box": [
+        809,
+        354,
+        1000,
+        747
+      ],
+      "crop": "references/G051/00m12s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m12s-餐桌、院门与楼梯.jpg",
+      "sha256": "ddeef240d93d51137a545bf486039397a4251fbd02d9fc12c7707590c0a59d7b",
+      "pixels": [
+        207,
+        756
+      ]
+    },
+    {
+      "t": 14,
+      "box": [
+        894,
+        579,
+        984,
+        835
+      ],
+      "crop": "references/G051/00m14s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m14s.webp",
+      "sha256": "a7010a041af02d8b24fda1b979affada0d7c911f5fc653429fa253b1572335a1",
+      "pixels": [
+        98,
+        493
+      ]
+    },
+    {
+      "t": 11,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m11s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "随梯段及洞口处理玻璃反射和夹具"
+}

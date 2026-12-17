@@ -1,0 +1,18 @@
+{
+  "id": "G065",
+  "paths": [
+    "references/G065/00m15s.png",
+    "references/G065/00m16s.png",
+    "references/G065/00m24s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Keep crisp object edges and fully clear empty space surrounding the silhouette, without glows or blurred borders. ONE open folding patio sling chair only. Use the rightmost chair in reference 1 for proportions, reference 2 for the frame and upholstery construction, reference 3 for the gently upward bowed top rail and edge binding. The result must depict a single complete identical chair in an unobstructed low front three-quarter catalog view, with the chair facing slightly left. A wide, low, cream canvas seat held in tension between a graphite powder-coated bent tubular frame, a gently reclined, flat rectangular cream canvas back, rounded reinforced edge bindings and a visibly exposed bowed black crossbar extending slightly above the top of the fabric. Slim light honey wood armrest on each side. Show dark tubular folding side frames curving continuously across floor level with small round hinge pins at their joints, just as in reference 2. Clear open space under the seat. No thick padding, loose cushions, throw, extra chairs, printed lettering, number, label, wall, patio, table or parasol.",
+  "file": "references/G065/generated/G065-01.png",
+  "note": "以右侧折椅的后斜视图和椅背近景确定金属弯管、帆布与木扶手。只补一把，坐面前缘、内侧铰链及被桌子挡住的支架为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "60f4c027c37c678a11d4092b8731a5bdef45db306615b7ac485b67eae1c3f6b6",
+  "inputSHA256": [
+    "13acef21721df81b89fed0855294bce3cad479d2fc1052f886e3e5d8791bc049",
+    "a41b7fb84e1c07234beccb7926e052a1a0c95a6f291e9659bd25df9b5ba384c8",
+    "a9b2c6441c5955673fed934e392a0a48c0067dbbdecb8fefa59c6760d4a6cf8c"
+  ]
+}

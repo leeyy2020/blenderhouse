@@ -1,0 +1,34 @@
+{
+  "id": "G057",
+  "name": "木色四格矮书架与藏书",
+  "room": "阅读角",
+  "parts": {
+    "G058": 9,
+    "G059": 11
+  },
+  "objects": 76,
+  "vertices": 33759,
+  "size": [
+    0.9,
+    0.31,
+    1.25828
+  ],
+  "minimum": [
+    -0.45,
+    -0.155,
+    0.0
+  ],
+  "maximum": [
+    0.45,
+    0.155,
+    1.25828
+  ],
+  "azimuth": 27,
+  "elevation": 14,
+  "folder": "assets/阅读角/G057",
+  "model": "G057.glb",
+  "source": "G057.blend",
+  "notes": "木色四格开放书架，下部被豆袋椅遮住",
+  "ref": "references/G057/generated/G057-01.png",
+  "quantity": "1 组"
+}

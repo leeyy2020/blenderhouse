@@ -1,0 +1,58 @@
+{
+  "id": "G004",
+  "room": "玄关",
+  "name": "壁龛下黑色矮柜",
+  "category": "家具",
+  "quantity": "1 件",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "紧贴高柜左侧，台面上摆花，后方透出天鹅画与面板",
+  "material": "炭黑平板，深色薄台面",
+  "scale": "对照 G003 横槽与单扇柜门宽",
+  "method": "Blender 柜体分件与薄边倒角",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已随主件制作",
+  "refs": [
+    {
+      "t": 2,
+      "box": [
+        98,
+        513,
+        349,
+        833
+      ],
+      "crop": "references/G004/00m02s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m02s.webp",
+      "sha256": "dfb89b5847e40447e32c79b9ae618188166a528b6cc224a8fedb11d021ddd2f8",
+      "pixels": [
+        272,
+        616
+      ]
+    },
+    {
+      "t": 1,
+      "box": [
+        148,
+        510,
+        393,
+        826
+      ],
+      "crop": "references/G004/00m01s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m01s-入户第一眼.jpg",
+      "sha256": "847f2f95b30456b62341acf4c472d7e414a852d4845b8092109aafd7d8010c49",
+      "pixels": [
+        266,
+        607
+      ]
+    },
+    {
+      "t": 3,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m03s.webp"
+    }
+  ],
+  "parent": "G003",
+  "role": "随件",
+  "brief": "黑色矮柜紧接高柜，薄台面收在同一条横缝",
+  "model": "assets/玄关/G003/asset.json"
+}

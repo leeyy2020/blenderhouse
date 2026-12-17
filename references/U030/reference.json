@@ -1,0 +1,60 @@
+{
+  "id": "U030",
+  "room": "家政间",
+  "name": "走道尽头六格玻璃门",
+  "category": "建筑",
+  "quantity": "1 樘",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "原片字幕指向家政间的通道尽头。上部两列三排透光格，下部深色实板，左侧有方形拉手",
+  "material": "黑色细框、半透明玻璃",
+  "scale": "按门上六格和过道净宽校正",
+  "method": "参数化分格门扇，独立玻璃和门框",
+  "floor": "二层套房",
+  "zone": "U",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 88,
+      "box": [
+        442,
+        330,
+        600,
+        524
+      ],
+      "crop": "references/U030/01m28s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m28s.webp",
+      "sha256": "a0271ced9ac07fbcfda436a320fe895f69f5f08d7aa1708d776ac1b43a159db9",
+      "pixels": [
+        171,
+        374
+      ]
+    },
+    {
+      "t": 87,
+      "box": [
+        617,
+        321,
+        790,
+        517
+      ],
+      "crop": "references/U030/01m27s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/01m27s-套房入口与衣帽间.jpg",
+      "sha256": "1d5b18175bf518d484b27cbe2afbd07248b138a4374f812143faaa20f340749a",
+      "pixels": [
+        188,
+        377
+      ]
+    },
+    {
+      "t": 86,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m26s.webp"
+    },
+    {
+      "t": 89,
+      "file": "villa-concept/方案A/原片参考/关键视图/01m29s-衣帽间旁的玻璃门.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "以实拍六格透光门定位家政通道尽头，门后布局待核。"
+}

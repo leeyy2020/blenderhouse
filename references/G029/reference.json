@@ -1,0 +1,54 @@
+{
+  "id": "G029",
+  "room": "餐厨",
+  "name": "三层调味架与瓶罐",
+  "category": "厨卫",
+  "quantity": "1 组",
+  "priority": "B",
+  "evidence": "原片可见",
+  "notes": "高柜与灶台之间，开放格上两层摆小罐，下层摆高瓶",
+  "material": "白色层板、透明和深色瓶罐",
+  "scale": "利用吊柜下口至台面净距分层",
+  "method": "阵列层板和瓶罐变体",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已随主件制作",
+  "refs": [
+    {
+      "t": 9,
+      "box": [
+        512,
+        369,
+        615,
+        488
+      ],
+      "crop": "references/G029/00m09s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m09s.webp",
+      "sha256": "da3e64e463e246bfd72c29a0e286618001074cccc5e295238b83317a48dc6494",
+      "pixels": [
+        113,
+        229
+      ]
+    },
+    {
+      "t": 8,
+      "box": [
+        484,
+        373,
+        585,
+        490
+      ],
+      "crop": "references/G029/00m08s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m08s-岛台与餐桌.jpg",
+      "sha256": "086d54378dc21c4ee4d7210e2b5d08546038cf8a2c83542a742cf3a7736fb919",
+      "pixels": [
+        110,
+        225
+      ]
+    }
+  ],
+  "parent": "G026",
+  "role": "随件",
+  "brief": "随高柜保留三层开放格，省略细小调料瓶",
+  "model": "assets/餐厨/G026/asset.json"
+}

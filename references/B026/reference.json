@@ -1,0 +1,92 @@
+{
+  "id": "B026",
+  "room": "影音区",
+  "name": "黑色条形音响",
+  "category": "电器",
+  "quantity": "1 台",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "位于投影幕正下方偏右，外壳前倾，背后有线材和黑色扁条。",
+  "material": "黑色细网面、微亮斜边",
+  "scale": "按设备台进深、相邻掌机宽度定长宽",
+  "method": "斜截面拉伸，网孔贴图和曲线电线",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 64,
+      "box": [
+        101,
+        195,
+        491,
+        281
+      ],
+      "crop": "references/B026/01m04s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m04s.webp",
+      "sha256": "b8bdea800cf7958f94109b68a0caf44da1491157b22884770f542850334e4c02",
+      "pixels": [
+        422,
+        166
+      ]
+    },
+    {
+      "t": 40,
+      "box": [
+        0,
+        309,
+        300,
+        390
+      ],
+      "crop": "references/B026/00m40s.png",
+      "file": "villa-concept/方案A/原片参考/关键视图/00m40s-从高处俯看客厅.jpg",
+      "sha256": "cefc460bd2a0f8ef0745f7d76810d6a3290dba9b8649f527316efb009c743562",
+      "pixels": [
+        324,
+        156
+      ]
+    },
+    {
+      "t": 63,
+      "box": [
+        522,
+        145,
+        892,
+        217
+      ],
+      "crop": "references/B026/01m03s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m03s.webp",
+      "sha256": "529b6a85049b67ca7befe139d02406968f953f48a362f363ab602a6f2aeff588",
+      "pixels": [
+        401,
+        139
+      ]
+    },
+    {
+      "t": 39,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m39s.webp"
+    },
+    {
+      "t": 41,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m41s.webp"
+    },
+    {
+      "t": 45,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m45s.webp"
+    },
+    {
+      "t": 46,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m46s.webp"
+    },
+    {
+      "t": 47,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m47s.webp"
+    },
+    {
+      "t": 62,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m02s.webp"
+    }
+  ],
+  "role": "空间",
+  "brief": "影音墙保留条形音响的简化轮廓和长度参照。"
+}

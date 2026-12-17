@@ -1,0 +1,16 @@
+{
+  "id": "U010",
+  "paths": [
+    "references/U010/01m55s.png",
+    "references/U010/01m47s.png"
+  ],
+  "prompt": "Use case product-mockup. Photoreal isolated single object for later 3D reconstruction of an actual home. Treat the attached crops as evidence, match visible shape, proportions, color and finish exactly. Restore only the hidden portions conservatively. Frame the entire object clearly in one square composition with 8–10% margin around its widest extent, neutral softbox light, long lens, low perspective distortion. Genuine transparent alpha cutout, including all surrounding space and gaps. No background, ground plane, cast shadows, text, captions, logos, collage, scale marker, people, reflections of the room, or unrelated props. Image 1 shows the left cushion and circular end of a single cylindrical bolster on the window bench, image 2 shows the right side, thin dark frame and end leg of the same bench. Show one full, long, low upholstered bench with no backrest. A subtly elevated front right three-quarter product angle. Slim dark brown-black metal rectangular frame with thin square section horizontal rails and four straight slender legs at its corners, supporting a long, flat, warm ivory padded seat of softly rounded rectangular cross-section. A barely visible joint near one-third of the length, below one matching slender cylindrical cream bolster oriented front to rear, across the depth of the bench, with one round end facing viewer. Bare minimal feet, understated soft fabric. Keep overall length about four times full seat height. No additional pillow, toys, ornaments, rug, curtains, bed, room, tapered wooden legs, arms or tufting.",
+  "file": "references/U010/generated/U010-01.png",
+  "note": "依照两个方向露出的坐垫、横置圆柱枕与黑色细腿还原窗下长凳。圆枕靠一侧，框架背面与腿间距为推定，省去玩偶。",
+  "method": "内置 ImageGen",
+  "sha256": "81416c51867622b6d1aab0e752a22fef1befa440cb4f28d1c6857df363f18c42",
+  "inputSHA256": [
+    "912cd2fe273feac6ef03776e4117ae4f9f7ab77de4b622af73abd54ed95f8e5f",
+    "2f1b2254e18650011abc00276bf2e59a75aea55cb6eb684fc6bb431e83aeb9e4"
+  ]
+}

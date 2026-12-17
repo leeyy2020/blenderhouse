@@ -1,0 +1,121 @@
+{
+  "id": "B008",
+  "room": "地下客厅",
+  "name": "小叶绿枝插花",
+  "category": "植物",
+  "quantity": "1 束",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "插在独柱方几的直筒瓶内，枝条向外伸展，一侧垂到沙发前沿。",
+  "material": "深浅绿色交替的小椭圆叶，棕色枝条",
+  "scale": "参照瓶口、枝展与桌面宽度",
+  "method": "曲线分枝配叶片实例，保留疏密和弯垂",
+  "floor": "地下与夹层",
+  "zone": "B",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 55,
+      "box": [
+        384,
+        571,
+        848,
+        759
+      ],
+      "crop": "references/B008/00m55s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m55s.webp",
+      "sha256": "91a5fbc89e71b46e810991ddb54d41887acd24d017a73c1eb0fb0aa2846b97fd",
+      "pixels": [
+        502,
+        362
+      ]
+    },
+    {
+      "t": 54,
+      "box": [
+        425,
+        505,
+        617,
+        602
+      ],
+      "crop": "references/B008/00m54s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m54s.webp",
+      "sha256": "6ac11a3cb7ff5d6bee48e99805ff85c273fbc822e9b3a7a698506e38f2a07854",
+      "pixels": [
+        208,
+        187
+      ]
+    },
+    {
+      "t": 84,
+      "box": [
+        283,
+        0,
+        973,
+        240
+      ],
+      "crop": "references/B008/01m24s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m24s.webp",
+      "sha256": "268a17bceb1363194a492f240098813971b98b55ee167a95c42fd7e034805e5d",
+      "pixels": [
+        746,
+        461
+      ]
+    },
+    {
+      "t": 34,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m34s-挑空客厅与夹层.jpg"
+    },
+    {
+      "t": 40,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m40s-从高处俯看客厅.jpg"
+    },
+    {
+      "t": 45,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m45s.webp"
+    },
+    {
+      "t": 46,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m46s.webp"
+    },
+    {
+      "t": 52,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m52s-楼梯如何接到夹层.jpg"
+    },
+    {
+      "t": 56,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m56s.webp"
+    },
+    {
+      "t": 57,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m57s.webp"
+    },
+    {
+      "t": 58,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m58s.webp"
+    },
+    {
+      "t": 59,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m59s.webp"
+    },
+    {
+      "t": 60,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m00s.webp"
+    },
+    {
+      "t": 65,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m05s.webp"
+    },
+    {
+      "t": 66,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m06s.webp"
+    },
+    {
+      "t": 83,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m23s.webp"
+    }
+  ],
+  "parent": "B007",
+  "role": "随件",
+  "brief": "绿枝随花瓶摆放，保留深浅小叶和向沙发一侧垂下的长枝。"
+}

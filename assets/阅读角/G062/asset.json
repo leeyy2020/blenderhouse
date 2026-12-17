@@ -1,0 +1,31 @@
+{
+  "id": "G062",
+  "name": "悬灯串装饰树",
+  "room": "阅读角",
+  "parts": {},
+  "objects": 45,
+  "vertices": 874508,
+  "size": [
+    1.15053,
+    1.1784,
+    2.16021
+  ],
+  "minimum": [
+    -0.59629,
+    -0.58862,
+    0.0
+  ],
+  "maximum": [
+    0.55425,
+    0.58979,
+    2.16021
+  ],
+  "azimuth": 29,
+  "elevation": 16,
+  "folder": "assets/阅读角/G062",
+  "model": "G062.glb",
+  "source": "G062.blend",
+  "notes": "高锥形针叶树、下垂银饰与密集暖灯点",
+  "ref": "references/G062/generated/G062-01.png",
+  "quantity": "1 棵"
+}

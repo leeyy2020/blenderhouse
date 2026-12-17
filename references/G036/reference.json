@@ -1,0 +1,76 @@
+{
+  "id": "G036",
+  "room": "餐厨",
+  "name": "黑框厨房窗",
+  "category": "建筑",
+  "quantity": "1 樘",
+  "priority": "A",
+  "evidence": "原片可见",
+  "notes": "临后院，水槽上方双分格，外侧有大叶植物。与右侧玻璃门之间留挂画墙面",
+  "material": "黑色金属边框、透明玻璃",
+  "scale": "按窗下操作台及窗门间墙宽校准",
+  "method": "型材参数化分格，独立玻璃",
+  "floor": "一层与后院",
+  "zone": "G",
+  "status": "已盘点",
+  "refs": [
+    {
+      "t": 25,
+      "box": [
+        336,
+        194,
+        996,
+        530
+      ],
+      "crop": "references/G036/00m25s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m25s.webp",
+      "sha256": "9b5249bfb5e913b676134ab861482f2f030cef9fb2da38839f082b5fed810b6e",
+      "pixels": [
+        714,
+        646
+      ]
+    },
+    {
+      "t": 128,
+      "box": [
+        47,
+        267,
+        521,
+        524
+      ],
+      "crop": "references/G036/02m08s.png",
+      "file": "villa-concept/方案A/原片参考/逐秒补充/02m08s.webp",
+      "sha256": "e9afc623734fe558e3318d781f20f0cfba601a3b143ac67ed24008e399bb90cd",
+      "pixels": [
+        513,
+        495
+      ]
+    },
+    {
+      "t": 26,
+      "file": "villa-concept/方案A/原片参考/关键视图/00m26s-回看外墙与窗.jpg"
+    },
+    {
+      "t": 10,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/00m10s.webp"
+    },
+    {
+      "t": 74,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m14s.webp"
+    },
+    {
+      "t": 75,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m15s.webp"
+    },
+    {
+      "t": 76,
+      "file": "villa-concept/方案A/原片参考/逐秒补充/01m16s.webp"
+    },
+    {
+      "t": 129,
+      "file": "villa-concept/方案A/原片参考/关键视图/02m09s-窗与玻璃门并排.jpg"
+    }
+  ],
+  "role": "空间",
+  "brief": "保留厨房窗与后院开口关系"
+}

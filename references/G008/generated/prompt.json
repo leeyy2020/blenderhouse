@@ -1,0 +1,18 @@
+{
+  "id": "G008",
+  "paths": [
+    "references/G008/00m04s.png",
+    "references/G008/00m03s.png",
+    "references/G008/02m18s.png"
+  ],
+  "prompt": "Use case product-mockup. Make one photorealistic isolated object reference for detailed Blender modeling of a real home. All attached crops are visual references for the same asset. Match the visible silhouette, proportions, construction, materials and colors closely. Reconstruct only occluded or cut-off areas as conservatively as possible. Show one complete object or the single assembly specified, from one natural low-distortion long-lens studio view. Compose it large, centered, with at least 8 percent clear margin beyond every extremity. Soft neutral diffuse light reveals the form and realistic surface texture. Genuine transparent alpha background with transparent gaps. No text, brands, watermark, people, extra items, scenery, floor, shadows on a surface, frames, duplicates, turnarounds or collage. Reconstruct one low cream upholstered shoe stool from the three views. Ignore the extra silhouette in the wall mirror at left. Front three-quarter view, slightly elevated, showing a simple softly domed elongated rectangular body with four stout, softly rounded, downward-tapering legs and arched cut-outs. The cushion flows continuously into all four legs in the same fine off-white boucle, rounded like the soft sculpted stool in the photographs. Keep the inverted U cutout between the near legs rather small and low, the top thickly upholstered, the short end about as wide as the stool is high, and the overall seat approximately 1.6 times as long as it is high. The third distant photo shows the complete seat silhouette. No wood, exposed structure, storage, backrest, loose cushions, mirror reflection or printed caption.",
+  "file": "references/G008/generated/G008-01.png",
+  "note": "按第 4 秒与反向机位还原拱形缺口、圆腿与连续白色软包，避开左侧镜像。后腿、坐面进深及底部结构为推定。",
+  "method": "内置 ImageGen",
+  "sha256": "8b6350d43fdf4750b2b77ce592e9ca0d67f46c58d4e4154e4d1c6bbe994383c7",
+  "inputSHA256": [
+    "37e3f8b641eb9c5a7a1be43df953a58e0219d1c77d3754eb7835e2fcb8da5ca6",
+    "10e2f0511a97754427830056247fe97b97d5a5e49df3b82f9ffece54f350ce1f",
+    "59906e53f92e25f6b450a573d9cd931b3c814bad7604ba929bea1d6d2fc3c1e8"
+  ]
+}
