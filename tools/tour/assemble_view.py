@@ -3,8 +3,7 @@ from pathlib import Path
 import os,sys,subprocess,json,shutil
 ROOT=Path(__file__).resolve().parents[2]
 os.chdir(ROOT)
-W=Path('work/walk')
-O=Path('renders/ground-walk')
+from walk_paths import W,OUT as O
 source=W/'smooth'
 out=O/'一层-连续运镜-60帧.mp4'
 ff=shutil.which('ffmpeg') or os.getenv('FFMPEG')

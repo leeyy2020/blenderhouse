@@ -9,8 +9,7 @@ import cv2 as cv
 import numpy as np
 cv.setNumThreads(5)
 ROOT=Path(__file__).resolve().parents[2]
-W=ROOT/'work/walk'
-O=ROOT/'renders/ground-walk'
+from walk_paths import W,OUT as O,REV
 
 def gray(a):
     return cv.cvtColor(a,cv.COLOR_BGR2GRAY)

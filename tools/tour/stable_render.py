@@ -2,7 +2,9 @@
 import bpy,os,time,sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
-W=ROOT/'work/walk'
+sys.dont_write_bytecode=True
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from walk_paths import W
 def configure(s,spp=28):
     s.render.engine='CYCLES'
     s.cycles.device='GPU'

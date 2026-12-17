@@ -5,8 +5,9 @@ from pathlib import Path
 import bpy
 from mathutils import Vector, Matrix, Quaternion
 ROOT=Path(__file__).resolve().parents[2]
-W=ROOT/'work/walk'
-OUT=ROOT/'renders/ground-walk'
+sys.dont_write_bytecode=True
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from walk_paths import W,OUT
 W.mkdir(exist_ok=True,parents=True);OUT.mkdir(exist_ok=True,parents=True)
 FPS=30
 DURATION=36

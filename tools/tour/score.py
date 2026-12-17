@@ -4,7 +4,8 @@ import numpy as np, math, wave, sys, json
 from scipy.signal import butter,sosfilt,fftconvolve
 from scipy.io import wavfile
 walk='--walk' in sys.argv
-OUT=Path(__file__).resolve().parents[2]/'work'/('walk' if walk else 'tour')
+from walk_paths import W
+OUT=W if walk else Path(__file__).resolve().parents[2]/'work'/'tour'
 OUT.mkdir(parents=True,exist_ok=True)
 sr=48000
 duration=36 if walk else 29

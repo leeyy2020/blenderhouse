@@ -7,8 +7,7 @@ from numba import njit
 from finish import ROOT,lut,run
 from temporal import ready_png
 
-W=ROOT/'work/walk'
-O=ROOT/'renders/ground-walk'
+from walk_paths import W,OUT as O,REV
 src=W/'stable'; dest=W/'graded'
 dest.mkdir(exist_ok=True,parents=True)
 cv.setNumThreads(3)
@@ -73,6 +72,10 @@ def titles():
       ('玄关旁的健身区','Songti.ttc',50,307,12.95,15.5),
       ('餐厨一体','Songti.ttc',55,310,17.83,20.88),
       ('30 平后院','Songti.ttc',55,310,28.39,31.28)]
+    if REV=='v2':
+        lines[2]=(lines[2][0],lines[2][1],48,303,5.98,7.8)
+        lines.insert(3,('楼梯与电梯','Songti.ttc',48,307,10.68,12.35))
+        lines[4]=('健身房','Songti.ttc',50,307,13.62,15.56)
     filters=[]
     for text,font,size,y,start,end in lines:
         fp=Path('/System/Library/Fonts/Supplemental')/font
@@ -109,8 +112,11 @@ def video(frames=N,final=True):
 def stills():
     out=O/'关键画面'
     out.mkdir(exist_ok=True)
-    for n,name in [(42,'玄关'),(200,'阅读角'),(282,'餐厅与楼梯'),(376,'咖啡柜'),(428,'健身区'),
-                   (552,'餐桌'),(685,'餐岛'),(862,'木平台'),(1018,'后院')]:
+    shots=[(42,'玄关'),(200,'阅读角'),(282,'餐厅与楼梯'),(376,'咖啡柜'),(428,'健身区'),
+                   (552,'餐桌'),(685,'餐岛'),(862,'木平台'),(1018,'后院')]
+    if REV=='v2':
+        shots[1:5]=[(213,'阅读角'),(295,'餐厅'),(339,'楼梯与电梯'),(392,'咖啡柜'),(445,'健身房')]
+    for n,name in shots:
         p=dest/f'{n:04}.png'
         run(['-i',p,'-frames:v',1,'-q:v',1,'-pix_fmt','yuvj444p',out/f'{n:04}-{name}.jpg'])
     audio=O/'音频';audio.mkdir(exist_ok=True)

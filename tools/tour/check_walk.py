@@ -6,8 +6,7 @@ import numpy as np
 import temporal
 cv.setNumThreads(5)
 ROOT=Path(__file__).resolve().parents[2]
-W=ROOT/'work/walk'
-O=ROOT/'renders/ground-walk'
+from walk_paths import W,OUT as O,REV
 N=1080
 def run(cmd):
     return subprocess.run([str(x) for x in cmd],check=True,capture_output=True,text=True)
@@ -73,11 +72,12 @@ def verify():
     for d in ('master','stable','graded'):
         bad=[j for j in range(1,N+1) if not temporal.ready_png(W/f'{d}/{j:04}.png')]
         assert not bad,(d,bad)
-    for n in range(537,603):
-        assert sha(W/f'master/{n:04}.png')==sha(W/f'table/{n:04}.png')
+    if REV=='v1':
+        for n in range(537,603):
+            assert sha(W/f'master/{n:04}.png')==sha(W/f'table/{n:04}.png')
     records=[check_video(O/p) for p in ('一层-RoomTour.mp4','一层-无字幕环境声.mp4')]
     consistency=[check_motion(a,b) for a,b in [(37,48),(181,192),(225,238),(419,430),(538,549),(562,573),(685,696),(839,850),(943,954),(1034,1045)]]
-    check=dict(project='一层连续漫游.blend',engine='Cycles Metal',samples=32,computer='local',reused_frames=[537,602],videos=records,temporal_luma_mae_360x640=consistency)
+    check=dict(project='一层连续漫游.blend',engine='Cycles Metal',samples=32,computer='local',reused_frames=[537,602] if REV=='v1' else [],videos=records,temporal_luma_mae_360x640=consistency)
     (O/'成片检查.json').write_text(json.dumps(check,ensure_ascii=False,indent=2)+'\n')
     print('Video checks complete')
 if __name__=='__main__':
