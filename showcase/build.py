@@ -1,11 +1,10 @@
 """Rebuild the local presentation data. --portable embeds every presentation resource offline."""
 import argparse, base64, json, math, mimetypes, re
 from pathlib import Path
-from concept_route import display_path
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parent
 OUT=ROOT/'面试材料'
-WALK=ROOT/'renders/ground-walk'
+WALK=ROOT/'renders/ground-walk-v2'
 def read(p):return (ROOT/p).read_text(encoding='utf-8')
 def data(p):return json.loads(read(p))
 def jsdata(p):return json.loads(read(p).split('=',1)[1].strip().rstrip(';'))
@@ -13,10 +12,17 @@ def rel(p):return str((ROOT/p).relative_to(ROOT))
 def dump(o):return json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 def texts():
     starts=['0:00','0:30','1:20','2:00','2:43','3:23','4:10','5:00']
-    cues=['静音播放原片。第 8 秒出现餐桌时，按空格暂停。','先看全屋，再点“一层与后院”，然后切到“书房夹层”。','滚动图墙，再点第一张餐椅。看完实拍按 Esc 关图。','点第一张餐椅，拖动旋转。切到“初稿”对照，再按 Esc。','对照餐桌和岛台的接口，再切换到阅读角或后院。','预演自动播放。指向地图上的相机，讲到试渲染时打开对照图。','成片自动播放。边播边讲，走到后院后看向评委收尾。']
+    cues=['静音播放原片。第 8 秒出现餐桌时，按空格暂停。','先看全屋，再点“一层与后院”，然后切到“书房夹层”。','滚动图墙，再点第一张餐椅。看完实拍按 Esc 关图。','点第一张餐椅，拖动旋转。切到“初稿”对照，再按 Esc。','先对照两张俯视图。最后一句点“楼梯与电梯”。','预演自动播放。讲到餐桌时，点“对照灰模与灯光测试帧”。','灰模和成片同步播放。第 14 秒指向右侧镜中的跑步机，走到后院后收尾。']
     notes=[x.strip().split('\n',1) for x in read('showcase/talk.txt').split('# ') if x.strip()]
     assert len(notes)==len(cues)==len(starts)-1
     return [dict(head=h,paragraphs=p.strip().split('\n\n'),cue=cues[i],start=starts[i],end=starts[i+1]) for i,(h,p) in enumerate(notes)]
+def route_svg(plan):
+    overlay='''<polyline id="route" stroke-width=".052" stroke="#728879" stroke-dasharray=".068 .108" fill="none"/>
+<polyline id="progress" fill="none" stroke="#265c49" stroke-width=".068"/>
+<g id="cursor"><path d="M0 0L-1.4 2.45A2.82 2.82 0 0 0 1.4 2.45Z" fill="url(#look)"/><circle r=".177" fill="#d66c37" stroke="white" stroke-width=".053"/><path d="M-.063 .258L0 .35 .063 .258Z" fill="#c95f28" stroke="#c95f28" stroke-width=".04"/></g>'''
+    svg=read(plan).replace('<g id="walkOverlay"></g>',overlay)
+    assert 'id="cursor"' in svg
+    return svg
 def generate():
     files={}
     def add(key,path):
@@ -63,8 +69,8 @@ def generate():
         m.update(img=add(k,fileset/'preview.jpg'),note=m['estimate'],views=views)
         library.append(m)
     assert len(library)==27
-    for r in ['dining','reading','entry','patio']:add(r,'scenes/ground/'+r+'.jpg')
-    add('step18','showcase/media/route/18.jpg')
+    add('assemblyPlan',WALK/'组装/plan.jpg')
+    add('step18',WALK/'餐桌-灰模.jpg')
     add('still',WALK/'餐桌-写实测试.jpg')
     add('poster',WALK/'入户.jpg')
     add('walk',WALK/'一层-连续运镜-60帧.mp4')
@@ -78,31 +84,36 @@ def generate():
     panoramas={}
     for c in space:
         k=c['id']
-        c['img']=add('space-'+k,f'showcase/media/space/{k}.jpg')
+        c['img']=add('space-'+k,WALK/'组装'/f'{k}.jpg')
         pos,to,lens,ev,shift=c.pop('camera')
         c.update(x=pos[0],y=pos[1],heading=math.degrees(math.atan2(to[0]-pos[0],to[1]-pos[1])),lens=lens,shift=shift)
-        panoramas[k]='data:image/jpeg;base64,'+base64.b64encode((HERE/'media/space'/f'{k}-360.jpg').read_bytes()).decode('ascii')
-    route=display_path(jsdata(WALK/'route.js'))
-    assert len(route)==1080
+        panoramas[k]='data:image/jpeg;base64,'+base64.b64encode((WALK/'组装'/f'{k}-360.jpg').read_bytes()).decode('ascii')
+    # The floor diagram and film share one camera. Never re-key the points in the browser.
+    route=jsdata(WALK/'route.js')
+    checks=data(WALK/'path-check.json')
+    assert len(route)==checks['frames']==1080 and checks['nearer_than_255mm']==0
+    length=sum(math.dist(p[:2],u[:2]) for p,u in zip(route,route[1:]))
+    assert abs(length-checks['step_m'])<.001
+    table=min(hit[0] for hit in checks['nearest'] if '桌板' in hit[-1])
+    motion=dict(metres=round(length,1),table_cm=round(100*table))
     plan=concept_dir/'布局示意/一层-修订.svg'
     add('groundDiagram',plan)
-    overlay='''<polyline id="route" stroke-width=".052" stroke="#728879" stroke-dasharray=".068 .108" fill="none"/>
-<polyline id="progress" fill="none" stroke="#265c49" stroke-width=".068"/>
-<g id="cursor"><path d="M0 0L-1.4 2.45A2.82 2.82 0 0 0 1.4 2.45Z" fill="url(#look)"/><circle r=".177" fill="#d66c37" stroke="white" stroke-width=".053"/><path d="M-.063 .258L0 .35 .063 .258Z" fill="#c95f28" stroke="#c95f28" stroke-width=".04"/></g>'''
-    svg=read(plan).replace('<g id="walkOverlay"></g>',overlay)
-    assert 'id="cursor"' in svg
+    svg=route_svg(plan)
     source=re.search('id="catalog">(.+?)</script>',read('villa-concept/方案A/原片参考/index.html'),re.S)
     book=json.loads(source[1])
     for final in (WALK/'RoomTour.mp4', WALK/'一层-RoomTour.mp4'):
         if final.is_file() and final.stat().st_size>0:
             add('final',final)
             break
-    add('finalPoster',WALK/'关键画面/0042-玄关.jpg')
+    if (WALK/'关键画面/0001-入户.jpg').is_file():
+        add('finalPoster',WALK/'关键画面/0001-入户.jpg')
+    else:
+        files['finalPoster']=files['poster']
     model=data('assets/checks.json')['assets']
     chair=next(m for m in model if m['id']=='G020')
     assert len(chair['feet'])==4 and max(map(abs,chair['feet']))<.0002
     notes=texts() if (HERE/'talk.txt').is_file() else []
-    return dict(files=files,concepts=concepts,space=space,panoramas=panoramas,library=library,prompts=prompts,route=route,svg=svg,notes=notes,source=book['link'].split('?')[0],author=book['author'],title=book['title'],portable=False)
+    return dict(files=files,concepts=concepts,space=space,panoramas=panoramas,library=library,prompts=prompts,route=route,motion=motion,svg=svg,notes=notes,source=book['link'].split('?')[0],author=book['author'],title=book['title'],portable=False)
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--portable',action='store_true')
@@ -137,7 +148,8 @@ def main():
     inline='<script type="text/plain" id="modelViewerLicense">'+license_text+'</script>\n<script>'+viewer+'\n</script>'
     left=left.replace('<script src="catalog/viewer/model-viewer.local.js"></script>',inline)
     target=OUT/'走进视频-离线演示.html'
-    with target.open('w',encoding='utf-8') as f:
+    temp=target.with_suffix('.html.tmp')
+    with temp.open('w',encoding='utf-8') as f:
         f.write(left+'<script>window.STORY='+dump(d)+';window.STORY.files={')
         for k,path in sources.items():
             mime=mimetypes.guess_type(path)[0] or 'image/webp'
@@ -147,5 +159,6 @@ def main():
                     f.write(base64.b64encode(buf).decode('ascii'))
             f.write('",')
         f.write('};</script>'+right)
+    temp.replace(target)
     print('Portable',target,target.stat().st_size)
 if __name__=='__main__':main()

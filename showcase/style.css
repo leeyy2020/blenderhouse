@@ -88,7 +88,6 @@ figcaption b{color:var(--ink);font-weight:550}
 #routeJumps button[aria-pressed=true],.movieStops button[aria-pressed=true]{color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:5px}
 .movieStops{display:grid;grid-template-columns:repeat(2,max-content);gap:8px min(3vw,66px);border-top:1px solid var(--line);padding-top:15px}
 .movieStops button{font:500 var(--small)/2 var(--mono),var(--sans);text-align:left}
-.cinema{display:flex;justify-content:center;background:#17231f;border-radius:5px;overflow:hidden}
 video{height:100%;max-width:100%;object-fit:contain}
 footer{border-top:1px solid var(--line);gap:clamp(14px,2vw,32px)}
 #steps{flex:1;display:flex;justify-content:space-between;height:100%;gap:5px}
@@ -170,7 +169,6 @@ dialog.wide{width:min(94vw,1580px)}
  
  .routeArt figure{height:100%}
  .step div,#map{max-height:calc(100% - 42px)}
- .cinema{height:66svh}
  .assembly figure>div{max-height:none}
 
  footer{height:64px;position:sticky;bottom:0;z-index:3;background:var(--paper);padding-bottom:env(safe-area-inset-bottom)}
@@ -211,7 +209,6 @@ dialog.wide{width:min(94vw,1580px)}
  .copy h1,.copy h2{order:-3;margin:8px 0 18px}
  .art{order:-2;margin-bottom:5px}
 
- .art.cinema{height:57svh}
  .filmTitle{font-size:48px}
  #thumbs{gap:5px;flex-wrap:wrap}
  #thumbs button{min-width:42px}
@@ -269,15 +266,15 @@ dialog.wide{width:min(94vw,1580px)}
 }
 #sourceElapsed{color:var(--green)}
 #sourceLength{text-align:right}
-#sourceSeek{
+:is(#sourceSeek,#tourSeek){
  --track:linear-gradient(to right,var(--green) 0 var(--played,0%),var(--line) var(--played,0%) 100%);
  grid-column:1/-1;min-width:0;height:26px;margin:0;padding:0;appearance:none;-webkit-appearance:none;
  background:transparent;touch-action:pan-y;cursor:pointer
 }
-#sourceSeek::-webkit-slider-runnable-track{height:5px;border-radius:4px;background:var(--track)}
-#sourceSeek::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;margin-top:-4.5px;border-radius:50%;background:var(--green)}
-#sourceSeek::-moz-range-track{height:5px;border-radius:4px;background:var(--track)}
-#sourceSeek::-moz-range-thumb{width:14px;height:14px;border:none;border-radius:50%;background:var(--green)}
+:is(#sourceSeek,#tourSeek)::-webkit-slider-runnable-track{height:5px;border-radius:4px;background:var(--track)}
+:is(#sourceSeek,#tourSeek)::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;margin-top:-4.5px;border-radius:50%;background:var(--green)}
+:is(#sourceSeek,#tourSeek)::-moz-range-track{height:5px;border-radius:4px;background:var(--track)}
+:is(#sourceSeek,#tourSeek)::-moz-range-thumb{width:14px;height:14px;border:none;border-radius:50%;background:var(--green)}
 @media(min-width:861px){
  .shell:has(#source.active){min-height:430px}
  #source .copy{width:100%}
@@ -659,3 +656,172 @@ dialog.gallery-detail{width:min(1030px,93vw)}
 
 .concept-full img[src*=".svg"],.concept-full img[src^="data:image/svg"]{height:calc(88svh - 158px);width:auto;aspect-ratio:524/700}
 @media(max-width:360px){#space{gap:8px;padding-top:8px}.concept-overview{height:360px}.concept-detail>.level-plate{height:204px}.level-interiors{height:142px}}
+
+/* Chapter 05. Compare the same north-up crop before opening a room view. */
+#assemblyArt{width:100%;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+#planPair{width:100%;height:100%;min-width:0;min-height:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:clamp(12px,1.45vw,28px);max-width:101svh;justify-self:center}
+#planPair figure{align-items:center}
+#assemblyArt figure button{display:block;width:100%;min-height:0;max-height:calc(100% - 34px);cursor:zoom-in;overflow:hidden;border-radius:5px}
+#planPair figure button{aspect-ratio:1440/2064}
+#assemblyArt figure button img{display:block;object-fit:contain;max-width:100%;max-height:100%;height:100%;width:100%;margin:auto;border-radius:5px}
+#assemblyArt figcaption{width:100%}
+#roomScene{height:100%;width:100%;justify-self:center;max-width:125vh}
+#roomScene figure button{aspect-ratio:16/9}
+#roomScene:has(#thumbs[hidden]){grid-template-rows:minmax(0,1fr)}
+#rooms{display:grid;grid-template-columns:1.25fr repeat(3,minmax(0,1fr))}
+#rooms button{white-space:nowrap;padding:.43em .32em}
+@media(min-width:861px){.shell:has(#assembly.active){min-height:563px}}
+#spots{gap:5px}
+#spots button{padding:.4em .71em;min-height:32px}
+#routeJumps{gap:4px 9px}
+@media(min-width:861px) and (max-height:800px){
+ #assembly .copy>*+*{margin-top:10px}
+ #assembly h2{font-size:clamp(30px,min(3.25vw,5.9vh),46px)}
+ #assembly .copy p{line-height:1.65}
+ #spots button{font-size:12px;padding:.43em .63em}
+}
+@media(min-width:861px) and (max-width:1120px){
+ #assembly .row{gap:4px 10px}
+ #assembly .row button{font-size:12px}
+ #assembly h2{font-size:clamp(28px,3.4vw,38px)}
+ #routeJumps button{font-size:12px}
+}
+@media(min-width:861px) and (max-height:660px){
+ #assembly .copy>*+*{margin-top:7px}
+ #assembly .row button{min-height:27px}
+ #assembly .copy p{line-height:1.55}
+ #rooms button{min-height:32px}
+}
+@media(max-width:860px){
+ #planPair,#roomScene{height:auto}
+ #assemblyArt figure button{max-height:none}
+ #assemblyArt figure button img{width:100%;height:100%}
+ #planPair figcaption span{font-size:11px}
+ #assembly #rooms{order:-1;margin:10px 0 2px}
+ #spots button{padding:.4em .52em;font-size:12px}
+}
+@media(max-width:480px){
+ #rooms{gap:6px}
+ #rooms button{font-size:13px;padding:.4em .18em}
+ #routeJumps button{font-size:12px;min-height:28px}
+ #planPair figcaption{justify-content:center}
+ #planPair figcaption span{display:none}
+}
+
+/* The two portrait frames share one transport. Keep both uncropped and out of intrinsic video sizing. */
+#tour{grid-template-rows:minmax(0,1fr);padding-block:clamp(14px,2.8svh,45px);max-width:max(920px,178svh);margin-inline:auto}
+#tour .filmTitle{white-space:nowrap}
+#tour .copy{width:100%;max-width:29em}
+#tour .copy>*+*{margin-top:clamp(12px,2svh,27px)}
+#tour #movieInfo{margin-top:.5em;max-width:26em}
+#tour #movieLabel{font-weight:600;font-size:1.16em}
+#tour .tour-links{margin-top:9px}
+.portable #tour .tour-links:has(#restoreFinal[hidden]){display:none}
+#tourPair{
+ --gap:clamp(14px,1.6vw,28px);container-type:size;width:100%;height:100%;
+ display:flex;justify-content:center;align-items:center;gap:var(--gap)
+}
+#tourPair figure{width:calc((100% - var(--gap)) / 2);max-width:calc((100cqh - 2.4em)*.5625);min-width:0;flex:none;align-self:center}
+#tourPair.solo figure{width:100%}
+#tourPair figure>div{width:100%;aspect-ratio:9/16;flex:none;border-radius:6px;background:#17231f}
+#tourPair video,.tour-hit{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.tour-hit:focus-visible{outline-offset:-4px}
+#tourPair figcaption{width:100%;min-height:1.45em}
+#tourPair figcaption span{font:400 var(--small)/1.4 var(--sans);letter-spacing:.015em}
+#tourPair figcaption b{font-size:1.04em}
+#renderView figcaption b{color:var(--green)}
+.tour-controls{display:grid;grid-template-columns:max-content auto auto minmax(0,1fr);gap:6px 10px;align-items:center;font-size:var(--small)}
+.tour-controls button{width:37px;height:37px;border:1px solid #a7b6ac;display:inline-flex;justify-content:center;align-items:center;border-radius:32px;color:var(--green)}
+#tourToggle{width:auto;min-width:6em;gap:6px;padding:0 15px;background:var(--green);border-color:var(--green);color:#fff;font-size:inherit;font-weight:550;white-space:nowrap}
+.tour-controls button:hover,#tourToggle:hover{background:var(--accent);color:white;border-color:var(--accent)}
+.tour-controls .route-clock{justify-self:end;color:var(--muted);white-space:nowrap}
+#tourTime{color:var(--accent)}
+#tour #movieStops{border:0;margin-top:1px;padding:0;column-gap:0;grid-template-columns:repeat(2,1fr);row-gap:3px}
+#tour #movieStops button{min-height:30px}
+#tourSeek{grid-column:1/-1}
+@media(min-width:861px) and (max-height:729px){
+ #tour{padding-block:12px}
+ #tour .copy>*+*{margin-top:9px}
+ #tour .filmTitle{font-size:clamp(50px,min(6.4vw,10.7svh),80px)}
+ #tour #movieInfo{line-height:1.56;margin-top:4px}
+ #tour .tour-links{margin-top:4px}
+ #tour #movieStops{row-gap:1px}
+ .tour-controls{row-gap:3px}
+}
+@media(min-width:861px) and (max-width:970px){
+ #tourPair figcaption span{font-size:12px}
+ #tour #movieStops button{font-size:12px}
+ .tour-controls{gap:3px 7px}
+}
+@media(max-width:860px){
+ #tour{padding-block:14px 18px;align-items:stretch;gap:0}
+ #tour .filmTitle{font-size:clamp(35px,6.1svh,52px);margin:0 0 9px}
+ #tour .copy .eyebrow{font-size:12px;margin:0 0 6px}
+ #tourPair{container-type:normal;--gap:clamp(10px,2.6vw,18px);align-self:center;height:auto;max-width:calc(58svh + var(--gap));margin:0}
+ #tourPair figure{max-width:none;gap:6px}
+ #tourPair.solo figure{max-width:min(27svh,100%)}
+ #tourPair figcaption{font-size:13px;min-height:19px}
+ #tourPair figcaption span{font-size:11px}
+ #tour .tour-controls{order:-1;margin:14px 0 0;row-gap:3px}
+ #tour .copy #movieLabel{display:none}
+ #tour .copy #movieInfo{margin:6px 0 10px;font-size:14px;line-height:1.55;max-width:none}
+ #tour .copy #movieStops{grid-template-columns:repeat(3,1fr);margin:0;gap:2px 6px}
+ #tour #movieStops button{font-size:13px}
+}
+@media(max-width:540px){
+ #tourPair figcaption span{display:none}
+ #tour .copy #movieStops{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #tour #movieStops button{min-height:27px;white-space:nowrap}
+}
+@media(max-width:385px){
+ .tour-controls{column-gap:7px}
+ .tour-controls .route-clock{font-size:12px}
+ #tourToggle{min-width:auto;padding:0 12px}
+ #tour #movieStops button{font-size:12px}
+}
+@media(max-width:860px) and (max-height:790px){
+ #tour{padding:8px 0}
+ #tour .copy #movieInfo{display:none}
+ #tour .tour-controls{margin-top:8px;row-gap:0}
+ #tour #movieStops{row-gap:0}
+ #tour .tour-links{margin-top:0}
+ #tourPair{max-width:calc(100svh * .52 + var(--gap))}
+}
+@media(max-width:540px) and (max-height:750px){
+ #tourPair{max-width:calc(max(190px,100svh - 426px) * 1.125 + var(--gap))}
+ #tour .filmTitle{font-size:34px;line-height:1;margin-bottom:8px}
+ #tour .copy .eyebrow{margin-bottom:2px}
+}
+@media(min-width:540px) and (max-width:860px) and (max-height:605px){
+ .shell:has(#tour.active){display:grid;grid-template-rows:52px minmax(0,1fr) 53px;height:100svh;min-height:365px;padding-inline:3vw}
+ .shell:has(#tour.active) :is(header,footer){height:auto}
+ #tour{display:grid;grid-template-columns:minmax(262px,42fr) minmax(0,54fr);gap:4%;align-items:center;height:100%;padding-block:9px}
+ #tour .copy{display:block;margin:0}
+ #tour .filmTitle{font-size:clamp(30px,5.4vw,41px)}
+ #tour .copy .eyebrow{font-size:11px}
+ #tourPair{container-type:size;max-width:none;height:100%;--gap:10px;order:0}
+ #tourPair figure{max-width:calc((100cqh - 27px)*.5625)}
+ #tourPair figcaption span{display:none}
+ #tour .copy #movieStops{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:0}
+ #tour #movieStops button{min-height:24px;font-size:11px;white-space:nowrap}
+ #tour .tour-links button{min-height:23px;font-size:12px}
+ #tour .tour-controls{margin-top:5px;font-size:12px;column-gap:6px}
+ #tour .tour-controls button{height:32px;width:32px}
+ #tour #tourToggle{width:auto;min-width:66px;padding:0 9px}
+}
+@media(min-width:540px) and (max-width:860px) and (max-height:364px){
+ .shell:has(#tour.active){min-height:315px;grid-template-rows:44px minmax(0,1fr) 46px}
+ #tour{padding-block:5px}
+ #tour .copy .eyebrow{margin-bottom:2px}
+ #tour .filmTitle{font-size:30px;margin:0}
+ #tour #movieStops button{min-height:22px}
+ #tour .tour-links{margin:0}
+}
+@media(min-width:861px) and (max-height:554px){
+ .shell:has(#tour.active){min-height:410px;grid-template-rows:50px minmax(0,1fr) 53px}
+ #tour .filmTitle{font-size:42px}
+ #tour .copy>*+*{margin-top:5px}
+ #tour #movieLabel{display:none}
+ #tour #movieStops button{min-height:25px}
+ #tourPair figcaption span{display:none}
+}

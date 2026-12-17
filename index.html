@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f8f7f2">
-<title>走进视频，再拍一遍 — A 宅的 AI 三维创作手记</title>
+<title>走进视频，再拍一遍 — 叠墅漫游 · AI 三维创作手记</title>
 <link rel="stylesheet" href="showcase/style.css">
 </head>
 <body>
 <div class="shell">
 <header>
-<button class="logo" id="home" aria-label="回到开场">
+<button class="logo" id="home" aria-label="叠墅漫游，回到开场">
 <svg viewBox="0 0 42 44" width="38" height="40" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M2 12 21 2l19 10v20L21 42 2 32Z M2 12l19 10 19-10M21 22v20M11 37V17L30 7M30 37V27l10-5"/></svg>
-<b>A 宅</b><span>AI 三维创作手记</span></button>
+<b>叠墅漫游</b><span>AI 三维创作手记</span></button>
 <div class="toolbar">
 <button id="directions">指令与复核</button>
 <button id="resources" class="local">项目资料</button>
@@ -95,23 +95,29 @@
 </section>
 <section id="assembly" data-name="组装" hidden>
 <div class="copy">
-<div class="eyebrow">05　分件制作与场景组装</div>
-<h2>一层和后院，<br>27 件模型怎么做？</h2>
-<p>3 件软包家具用 AI 生成三维初稿，再做修整。其余 24 件用 Blender 脚本分件制作，柜门的间距和桌板的厚度都能单独调。</p>
-<div class="choice" id="rooms"><button data-room="餐厨" aria-pressed="true">餐厨</button><button data-room="玄关">玄关</button><button data-room="阅读角">阅读角</button><button data-room="后院">后院</button></div>
+<div class="eyebrow">05　组装一层与后院</div>
+<h2>把 27 件模型<br>放回同一个家</h2>
+<p>我用 AI 做出餐椅、换鞋凳和豆袋椅的初稿，再用 Blender 修整。其余 24 件用脚本逐件搭建。</p>
+<div class="choice" id="rooms" role="group" aria-label="查看组装效果"><button data-room="俯视对照" aria-pressed="true">俯视对照</button><button data-room="玄关">玄关</button><button data-room="阅读角">阅读角</button><button data-room="餐厨">餐厨</button><button data-room="楼梯与电梯">楼梯与电梯</button><button data-room="过厅">过厅</button><button data-room="健身房">健身房</button><button data-room="后院">后院</button></div>
 <p class="note" id="roomNote"></p>
 <div class="row"><button class="textlink" id="openPanorama">环看一层场景 ↗</button><button class="textlink" id="allModels">全部 27 件 ↗</button><button class="textlink local" data-page="models">打开三维模型库 ↗</button></div>
 </div>
-<div class="art assembly">
-<figure><div><img id="roomImage" alt="分区模型试排"></div><figcaption><b id="roomCaption">餐厨</b><span>分组试排</span></figcaption></figure>
-<div id="thumbs"></div>
+<div class="art" id="assemblyArt">
+ <div id="planPair">
+  <figure><button id="compareConcept" aria-label="放大一层概念图"><img data-img="concept-plan-0" alt="一层与后院的俯视概念图"></button><figcaption><b>一层概念图</b><span>AI</span></figcaption></figure>
+  <figure><button id="compareRender" aria-label="放大 Blender 俯视渲染"><img data-img="assemblyPlan" alt="组装后的 Blender 俯视渲染，电梯紧邻楼梯，入户居中，健身房在右下角"></button><figcaption><b>组装后俯视</b><span>Blender</span></figcaption></figure>
+ </div>
+ <div id="roomScene" class="art assembly" hidden>
+  <figure><button id="enlargeRoom" aria-label="放大组装效果"><img id="roomImage" alt="一层组装效果"></button><figcaption><b id="roomCaption"></b><span id="roomDetail"></span></figcaption></figure>
+  <div id="thumbs"></div>
+ </div>
 </div>
 </section>
 <section id="camera" data-name="运镜" hidden>
 <div class="copy">
 <div class="eyebrow">06　相机路线与渲染测试</div>
 <h2>先转头，<br>脚步再跟上</h2>
-<p>我把相机的位置和注视方向分开调，让视线先转向餐桌，再沿过道绕行。从玄关出发，经过阅读角、餐厨区，最后走到后院。</p>
+<p>我把相机的位置和注视方向分开调，让视线先转向餐桌，再沿过道绕行。从玄关出发，经过阅读角和电梯厅，在健身房门口回身，走到后院。</p>
 <div class="route-controls">
  <button id="routeToggle" aria-controls="walkframe" aria-label="播放运镜" title="播放或暂停（空格）">
   <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path id="routeGlyph" d="M6 3L21 12 6 21Z"/></svg><span id="routeAction">播放</span>
@@ -123,12 +129,12 @@
  <span id="routeName">入户玄关</span>
 </div>
 <input type="range" min="0" max="36" step="0.01" value="0" id="pathTime" aria-label="运镜预演播放进度" aria-controls="walkframe">
-<div id="routeJumps" class="row"><button data-t="0">玄关</button><button data-t="6">阅读角</button><button data-t="18">餐桌</button><button data-t="32">后院</button></div>
-<p class="small">路线图按修订后的概念布局示意。灰模和成片沿用原工程，实际运镜长约 19.4 米。</p>
+<div id="routeJumps" class="row"><button data-t="0">玄关</button><button data-t="6">阅读角</button><button data-t="11">楼梯与电梯</button><button data-t="14">健身房</button><button data-t="18">餐桌</button><button data-t="32">后院</button></div>
+<p class="small">路线直接读取 Blender 相机坐标。全程约 <span id="routeLength"></span> 米，路径中心离餐桌最近约 <span id="tableGap"></span> 厘米。</p>
 <button class="textlink" id="lighting">对照灰模与灯光测试帧 ↗</button>
 </div>
 <div class="art routeArt">
-<figure class="mapFig"><div id="map"></div><figcaption><b>位置与朝向</b><span>动线示意</span></figcaption></figure>
+<figure class="mapFig"><div id="map"></div><figcaption><b>位置与朝向</b><span>相机轨迹</span></figcaption></figure>
 <figure class="step">
  <div class="route-frame">
   <video id="walkframe" muted playsinline loop preload="none" aria-label="与俯视图同步的一层灰模运镜预演"></video>
@@ -142,14 +148,38 @@
 <div class="copy">
 <div class="eyebrow">07　从玄关到后院</div>
 <h2 class="filmTitle">Room Tour</h2>
-<div class="choice" id="moviePick" hidden><button data-movie="walk">灰模预演</button><button data-movie="final">正式成片</button></div>
-<p class="lead" id="movieLabel">一层与后院的正式成片</p>
-<p id="movieInfo">沿刚才的相机路线，用 Blender 渲染灯光、材质和反射。全程 36 秒，一镜到底。</p>
-<div id="movieStops" class="movieStops"><button data-seek="0">00:00　玄关</button><button data-seek="6">00:06　阅读角</button><button data-seek="18">00:18　餐桌</button><button data-seek="28">00:28　后院</button></div>
-<div class="row"><button class="textlink" id="again">从头播放 ↻</button><button class="textlink local" data-page="walk">原工程运镜复核 ↗</button></div>
+<p class="lead" id="movieLabel">同一条运镜，渲染前后</p>
+<p id="movieInfo">我在 Blender 里给场景加上材质和灯光，用同一台相机渲染了 1,080 帧。</p>
+<div class="tour-controls" role="group" aria-label="同步播放控制">
+ <button id="tourToggle" aria-controls="filmClay film" title="同步播放或暂停（空格）">
+  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path id="tourGlyph" d="M6 3L21 12 6 21Z"/></svg>
+  <span id="tourAction">播放</span>
+ </button>
+ <button id="again" aria-controls="filmClay film" aria-label="从头播放" title="从头播放">
+  <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v6h6M3.6 9.5a9 9 0 1 1 .1 5.5"/></svg>
+ </button>
+ <button id="tourSound" aria-label="开启成片声音" aria-controls="film" title="开启成片声音">
+  <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path id="tourSoundGlyph" d="m16 10 5 5m0-5-5 5"/></svg>
+ </button>
+ <span class="route-clock"><strong id="tourTime">00:00</strong> / <span id="tourLength">00:36</span></span>
+ <input type="range" min="0" max="36" step="0.01" value="0" id="tourSeek" aria-label="灰模与成片的同步播放进度" aria-controls="filmClay film">
+</div>
+<div id="movieStops" class="movieStops"><button data-seek="0">00:00　玄关</button><button data-seek="6">00:06　阅读角</button><button data-seek="11">00:11　楼梯与电梯</button><button data-seek="14">00:14　健身房</button><button data-seek="18">00:18　餐桌</button><button data-seek="28">00:28　后院</button></div>
+<div class="row tour-links"><button class="textlink local" data-page="walk">运镜复核 ↗</button><button class="textlink" id="restoreFinal" hidden>恢复项目成片 ↺</button></div>
 <p class="small" id="videoError" hidden></p>
 </div>
-<div class="art cinema"><video id="film" playsinline muted controls preload="none" aria-label="Room Tour 视频"></video></div>
+<div class="art cinema" id="tourPair" role="group" aria-label="同机位渲染对照">
+ <figure id="clayView">
+  <div><video id="filmClay" playsinline muted preload="none" disablepictureinpicture aria-label="一层与后院灰模预演"></video>
+   <button class="tour-hit" aria-controls="filmClay film" aria-label="同步播放"></button></div>
+  <figcaption><b>灰模预演</b><span>Workbench</span></figcaption>
+ </figure>
+ <figure id="renderView">
+  <div><video id="film" playsinline muted preload="none" disablepictureinpicture aria-label="一层与后院 Room Tour 渲染成片"></video>
+   <button class="tour-hit" aria-controls="filmClay film" aria-label="同步播放"></button></div>
+  <figcaption><b>渲染成片</b><span id="engineName">Cycles</span></figcaption>
+ </figure>
+</div>
 </section>
 </main>
 <footer>
@@ -158,7 +188,7 @@
 </footer>
 </div>
 <dialog id="assemblyPano" aria-label="一层组装全景">
- <div class="popBar"><b>一层组装全景（原工程）</b><button id="endPano">关闭 ×</button></div>
+ <div class="popBar"><b>一层与后院 · 环视</b><button id="endPano">关闭 ×</button></div>
  <div class="pano-body">
   <div id="spots" class="choice" role="group" aria-label="切换组装机位"></div>
   <div class="space-result" id="spaceResult">

@@ -116,9 +116,12 @@ def stills():
                    (552,'餐桌'),(685,'餐岛'),(862,'木平台'),(1018,'后院')]
     if REV=='v2':
         shots[1:5]=[(213,'阅读角'),(295,'餐厅'),(339,'楼梯与电梯'),(392,'咖啡柜'),(445,'健身房')]
+        shots.insert(0,(1,'入户'))
     for n,name in shots:
         p=dest/f'{n:04}.png'
         run(['-i',p,'-frames:v',1,'-q:v',1,'-pix_fmt','yuvj444p',out/f'{n:04}-{name}.jpg'])
+    if REV=='v2':
+        run(['-i',W/'master/0541.png','-frames:v',1,'-q:v',1,'-pix_fmt','yuvj444p',O/'餐桌-写实测试.jpg'])
     audio=O/'音频';audio.mkdir(exist_ok=True)
     for eng,chs in [('instrumental','配乐'),('ambience','环境声'),('mix','混音')]:
         shutil.copyfile(W/(eng+'.wav'),audio/(chs+'.wav'))

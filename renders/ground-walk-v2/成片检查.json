@@ -1,0 +1,119 @@
+{
+  "project": "一层连续漫游.blend",
+  "engine": "Cycles Metal",
+  "samples": 32,
+  "computer": "local",
+  "reused_frames": [],
+  "videos": [
+    {
+      "name": "一层-RoomTour.mp4",
+      "bytes": 61721151,
+      "sha256": "9c8c86af70f2e7b8d0a55c5e201a6b86b83b92b470048218a86c6ef90352f924",
+      "codec": "H.264 · yuv420p · Rec.709",
+      "resolution": [
+        1080,
+        1920
+      ],
+      "fps": 30,
+      "decoded": 1080,
+      "seconds": 36,
+      "audio": "AAC stereo 48000 Hz",
+      "lufs": -17.0,
+      "true_peak_dBTP": -2.2,
+      "duplicate_pairs": 0,
+      "luma_range": [
+        94.29,
+        196.25
+      ],
+      "max_delta": 20.65,
+      "peak_delta_frame": 789,
+      "alignment_mae_max": 2.966
+    },
+    {
+      "name": "一层-无字幕环境声.mp4",
+      "bytes": 61457490,
+      "sha256": "ae8d10fcdb104fbf5191584b95650343fbdd10b38461d2df005dac21b8a24429",
+      "codec": "H.264 · yuv420p · Rec.709",
+      "resolution": [
+        1080,
+        1920
+      ],
+      "fps": 30,
+      "decoded": 1080,
+      "seconds": 36,
+      "audio": "AAC stereo 48000 Hz",
+      "lufs": -32.8,
+      "true_peak_dBTP": -9.9,
+      "duplicate_pairs": 0,
+      "luma_range": [
+        94.38,
+        196.28
+      ],
+      "max_delta": 20.65,
+      "peak_delta_frame": 789,
+      "alignment_mae_max": 2.966
+    }
+  ],
+  "temporal_luma_mae_360x640": [
+    {
+      "first": 37,
+      "last": 48,
+      "raw": 0.6439,
+      "filtered": 0.597
+    },
+    {
+      "first": 181,
+      "last": 192,
+      "raw": 2.996,
+      "filtered": 2.4533
+    },
+    {
+      "first": 225,
+      "last": 238,
+      "raw": 1.3805,
+      "filtered": 0.8858
+    },
+    {
+      "first": 419,
+      "last": 430,
+      "raw": 1.5272,
+      "filtered": 1.3555
+    },
+    {
+      "first": 538,
+      "last": 549,
+      "raw": 1.1566,
+      "filtered": 1.0014
+    },
+    {
+      "first": 562,
+      "last": 573,
+      "raw": 1.0749,
+      "filtered": 0.9434
+    },
+    {
+      "first": 685,
+      "last": 696,
+      "raw": 1.0163,
+      "filtered": 0.8951
+    },
+    {
+      "first": 839,
+      "last": 850,
+      "raw": 2.027,
+      "filtered": 1.6905
+    },
+    {
+      "first": 943,
+      "last": 954,
+      "raw": 2.8345,
+      "filtered": 2.3111
+    },
+    {
+      "first": 1034,
+      "last": 1045,
+      "raw": 2.2497,
+      "filtered": 1.8581
+    }
+  ]
+}

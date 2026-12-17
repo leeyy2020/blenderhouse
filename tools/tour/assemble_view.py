@@ -3,7 +3,7 @@ from pathlib import Path
 import os,sys,subprocess,json,shutil
 ROOT=Path(__file__).resolve().parents[2]
 os.chdir(ROOT)
-from walk_paths import W,OUT as O
+from walk_paths import W,OUT as O,REV
 source=W/'smooth'
 out=O/'一层-连续运镜-60帧.mp4'
 ff=shutil.which('ffmpeg') or os.getenv('FFMPEG')
@@ -27,4 +27,8 @@ if __name__=='__main__':
     else:
         encode(7,8646,W/'smooth.mp4')
         (W/'smooth.mp4').replace(out)
+        if REV=='v2':
+            for t,label in [(0,'入户'),(11.3,'楼梯与电梯-灰模'),(14.67,'健身房-灰模'),(18,'餐桌-灰模')]:
+                subprocess.run([ff,'-loglevel','error','-nostdin','-y','-ss',str(t),'-i',out,
+                                '-frames:v','1','-q:v','1',O/(label+'.jpg')],check=True)
 

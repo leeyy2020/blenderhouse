@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一层渲染进度 · 叠墅漫游</title>
+<style>
+*{box-sizing:border-box}body,h1,p,figure,dl,dd{margin:0}
+body{--bg:#f7f6f0;--fg:#20332c;--dim:#61716a;--rule:#d5dbd3;--ink:#205544;--fire:#a54c2f;background:var(--bg);color:var(--fg);font:15px/1.5 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+@media(prefers-color-scheme:dark){body{--bg:#272722;--fg:#e1ece7;--rule:#4c534c;--ink:#afe0d1;--dim:#aec1b7;--fire:#e99572}}
+main{min-height:100svh;width:min(93vw,952px);margin:auto;display:grid;align-items:center;justify-content:center;grid-template-columns:minmax(0,515px) auto;gap:clamp(24px,7vw,90px);padding:22px 0}
+header,footer,figcaption,.bar,.meter,dl,label{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{color:var(--dim);border-bottom:1px solid var(--rule);padding-bottom:13px;font-size:14px}
+#live{color:var(--ink);font-weight:600}#live:before{content:"";display:inline-block;height:8px;width:8px;border-radius:50%;background:currentColor;margin-right:8px}
+h1{font:600 clamp(26px,3.4vw,43px)/1.2 "Songti SC","STSong",serif;margin:25px 0 15px;letter-spacing:.01em}
+.bar{align-items:baseline;flex-wrap:wrap;gap:4px}#percent{color:var(--ink);font:500 clamp(48px,min(9vw,10.2vh),95px)/1.12 Georgia,serif;letter-spacing:-.045em}#count{color:var(--dim);font-size:16px}
+.meter{height:9px;border-radius:10px;overflow:hidden;background:var(--rule);margin:8px 0 18px}#fill{height:100%;background:var(--ink);transition:width .6s;width:0}
+dl{margin-bottom:21px;gap:10px}dt,footer,figcaption,small{color:var(--dim);font-size:13px}dd{font-size:clamp(18px,2vw,24px);font-weight:520;color:var(--fg);margin-top:2px}
+#steps{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0}label{padding:5px 0}label span{font-size:14px;color:var(--ink)}
+footer{margin-top:13px;gap:3px;flex-wrap:wrap}
+a{text-decoration:none;color:var(--ink)}a:hover{text-decoration:underline}#open{display:inline-block;margin-top:14px;font-weight:550}
+figure{justify-self:center}img{display:block;width:min(38vw,46svh,370px);aspect-ratio:9/16;object-fit:contain;background:var(--rule);border-radius:8px}figcaption{margin-top:9px}b{color:var(--fire)}
+@media(max-height:650px){h1{margin:16px 0 6px}label{padding:3px 0}#steps{padding:8px 0}dl{margin-bottom:14px}#open{margin-top:9px}}
+@media(max-width:680px){main{width:92%;display:flex;flex-direction:column;gap:14px;justify-content:flex-start;padding:14px 0}section{width:100%}h1{font-size:24px;margin:13px 0 3px}#percent{font-size:50px}#count{font-size:14px}header{padding-bottom:8px}.meter{margin:6px 0 10px}dl{margin-bottom:11px}#steps{padding:5px 0}label{padding:2px 0;font-size:14px}label span{font-size:13px}img{width:min(90vw,30svh,255px)}#open,footer{margin-top:8px}figcaption{gap:7px;font-size:12px}}
+</style>
+<main>
+<section>
+<header><span>叠墅漫游　/　一层与后院</span><span id="live" role="status">读取进度</span></header>
+<h1>Room Tour 渲染进度</h1>
+<div class="bar"><strong id="percent">—</strong><span id="count"></span></div>
+<div class="meter" id="meter" role="progressbar" aria-label="写实渲染" aria-valuemin="0" aria-valuemax="1080"><div id="fill"></div></div>
+<dl><div><dt>近 60 帧速度</dt><dd id="speed">—</dd></div><div><dt>渲染剩余</dt><dd id="remain">—</dd></div><div><dt>预计渲完</dt><dd id="eta">—</dd></div></dl>
+<div id="steps">
+<label>Cycles 写实渲染<span id="render"></span></label>
+<label>运动对齐与去闪<span id="clean"></span></label>
+<label>调色<span id="grade"></span></label>
+<label>音画合成与检查<span id="mix"></span></label>
+</div>
+<footer><span id="stamp">每 2 秒更新</span><span>1080 × 1920　30 fps</span></footer>
+<a id="open" href="../../renders/ground-walk-v2/index.html" target="_blank" rel="noopener">查看运镜预演 ↗</a>
+</section>
+<figure><img id="shot" alt="最近一帧的调色预览"><figcaption><b id="where"></b><span id="frame"></span></figcaption></figure>
+</main>
+<script>
+const id=k=>document.getElementById(k),put=(k,v)=>id(k).textContent=v;
+let last=-1;
+function paint(s){
+ const {total,master,stable,graded,spf,updated,seconds,done,stage}=s;
+ const stale=!done&&(Date.now()/1000-s.clock>14||stage==='等待新帧'),pct=master*100/total;
+ put('live',stale?'等待更新':stage);put('percent',pct.toFixed(1)+'%');put('count',master+' / '+total+' 帧');
+ document.title=(done?'已完成':pct.toFixed(1)+'%')+' · 一层渲染进度';id('fill').style.width=pct+'%';id('meter').setAttribute('aria-valuenow',master);
+ put('speed',spf?spf.toFixed(2)+' 秒/帧':'—');put('remain',master===total?'已渲完':stale||!spf?'—':seconds>=60?'约 '+Math.ceil(seconds/60)+' 分钟':seconds+' 秒');
+ put('eta',done?'已完成':master===total?'已渲完':stale||!spf?'—':s.eta);
+ for(const [k,n] of [['render',master],['clean',stable],['grade',graded]])put(k,n+' / '+total+' 帧');
+ put('mix',done?'两版成片已验证':s.movies===2?'正在验证':s.encoding||s.movies?'正在合成':'等待调色完成');
+ put('stamp',updated+(done?'　制作完成':stale?'　上次更新':'　每 2 秒更新'));
+ if(s.preview&&last!==s.preview){
+  const num=s.preview,t=(num-1)/s.fps,img=new Image();last=num;
+  img.onload=()=>{if(last!==num)return;id('shot').src=img.src;put('frame','第 '+num+' 帧 · '+t.toFixed(1)+' 秒');
+   put('where',[[0,'入户玄关'],[5.3,'阅读角'],[9.3,'餐桌旁'],[10.7,'楼梯与电梯'],[12.5,'过厅'],[13.8,'健身房'],[16.6,'转向餐桌'],[18,'餐桌'],[23.3,'岛台'],[27.1,'玻璃门'],[28.4,'后院']].filter(([a])=>t>=a).pop()[1])};
+  img.onerror=()=>{last=-1};img.src='latest.jpg?n='+num
+ }
+ if(done){put('open','播放新版 Room Tour ↗');id('open').href='../../renders/ground-walk-v2/一层-RoomTour.mp4'}
+}
+function poll(){
+ const script=document.createElement('script');script.src='progress.js?t='+Date.now();
+ script.onload=()=>{script.remove();const s=window.walkStatus;paint(s);if(!s.done)setTimeout(poll,2000)};
+ script.onerror=()=>{script.remove();put('live','等待更新');setTimeout(poll,2000)};
+ document.body.append(script)
+}
+poll()
+</script></html>

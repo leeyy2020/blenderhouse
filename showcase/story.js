@@ -21,7 +21,7 @@ const pages={
  generated:['AI 补图与实拍对照','74 项主件','catalog/generated.html'],
  models:['一层模型库','27 件主件和四组试排','catalog/models.html'],
  chair:['G020 弧背餐椅','可实时旋转的三维模型','catalog/models.html#G020'],
- walk:['原工程运镜复核','查看渲染时的坐标和视频','renders/ground-walk/index.html']
+ walk:['运镜复核','对照相机坐标、灰模和成片','renders/ground-walk-v2/index.html']
 };
 const lastPage=sections.length-1;
 let page=0,example='G020';
@@ -29,6 +29,7 @@ document.body.classList.toggle('portable',d.portable);
 all('[data-img]').forEach(img=>{img.src=url(img.dataset.img)});
 function pop(title,wide=false){
  if(page===routePage&&!dialog.open){resumeOnClose=!walk.paused;walk.pause()}
+ if(page===lastPage&&!dialog.open){continueTour=!clockFilm.paused;pauseTour()}
  releaseLayer();set('popTitle',title);dialog.classList.remove('gallery-detail','mesh-detail','concept-lightbox');content.replaceChildren();dialog.classList.toggle('wide',wide);
  if(!dialog.open)dialog.showModal();
  dialog.scrollTop=0;
@@ -213,7 +214,10 @@ function buildSpots(){
   const tab=btn(c.name,()=>selectSpot(i));tab.dataset.spot=i;el('spots').append(tab)
  })
 }
-el('openPanorama').onclick=()=>{panoDialog.showModal();selectSpot(0)};
+el('openPanorama').onclick=()=>{
+ const i=cameras.findIndex(c=>c.name===activeRoom);
+ panoDialog.showModal();selectSpot(i<0?0:i)
+};
 el('endPano').onclick=()=>panoDialog.close();
 panoDialog.addEventListener('close',()=>{requestId++;panDrag=null});
 function createProjection(){
@@ -285,11 +289,11 @@ function selectSpot(i){
  chosen=i;panDrag=null;
  const c=cameras[i];
  pic('roomStill',c.img);
- el('roomStill').alt=c.view+'的空间拼接效果图';
+ el('roomStill').alt=c.view;
  set('viewLabel',c.view);
  all('[data-spot]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.spot===String(i))));
  fixedView();
- if(!panoDialog.open)return;
+ if(!panoDialog.open||!d.panoramas[c.id])return;
  try{renderer=renderer||createProjection()}catch(e){renderer=null}
  if(!renderer)return;
  const image=new Image();
@@ -653,7 +657,7 @@ function showModel(m,sequence=models){
  }
  const links=make('div','row mesh-links');
  const ref=btn('实拍与补图',()=>showReference(m.id));ref.className='textlink';links.append(ref);
- const scene=btn('查看组合',()=>{close();room(m.room);go(4)});scene.className='textlink';links.append(scene);
+ const scene=btn('查看组合',()=>{close();go(4);room(m.room)});scene.className='textlink';links.append(scene);
  if(!d.portable){
   for(const [label,file] of [['Blender ↓',m.source],['GLB ↓',m.model]]){
    const link=make('a','textlink',label);link.download=file;link.href=encodeURI(m.folder+'/'+file);links.append(link)
@@ -671,12 +675,31 @@ function stepModel(delta){
  const next=currentModel?.[currentIndex+delta];
  if(next)showModel(next,currentModel)
 }
-const rooms={
- '餐厨':['dining','木餐桌的一端嵌进岛台，另一端由木板支撑。桌面和岛台有高差，四把椅子共用同一个模型。'],
- '玄关':['entry','先用柜门的横缝对齐黑色矮柜，再对照镜墙，把换鞋凳和倒影分开。'],
- '阅读角':['reading','用地面的玻璃分格校准位置。黑色小边几、花瓶和豆袋椅独立摆放，留出通道。'],
- '后院':['patio','用偏心伞的底座定位，伞下同款折椅共用模型。三把折椅中，只有左边的一把带披毯。']
+const roomNotes={
+ '俯视对照':'从上方对照两张图。电梯紧挨楼梯，入户门在底边中央，健身房占满右下角。',
+ '过厅':'从楼梯旁回头看。图案门是电梯，咖啡柜旁是健身房入口。再往右，沿着换鞋凳就能看到入户门。',
+ '玄关':'入户门移到中间，玄关柜随墙转了 90°。进门右侧的镜子里，能看见换鞋凳的倒影。',
+ '阅读角':'原来左下角的入口并入阅读角。豆袋椅和装饰树摆上玻璃地面，矮书架靠外墙。',
+ '楼梯与电梯':'我把电梯移到折返楼梯旁，保留原片里的图案门和呼梯面板。门朝向餐厅，前面留出通道。',
+ '健身房':'我把力量器械和跑步机移进右下角的房间，让窗户沿外墙排开。画面最左边那台跑步机是镜中倒影。',
+ '餐厨':'木餐桌的一端嵌入岛台，另一端由木板支撑。桌面和岛台有高差，四把椅子共用同一个模型。',
+ '后院':'穿过餐桌旁的玻璃门就到了木平台。伞下三把折椅共用同一个模型，只有左边的一把带披毯。'
 };
+let activeRoom='俯视对照';
+const plates=[{img:'concept-plan-0',view:'一层概念图'},{img:'assemblyPlan',view:'Blender 俯视渲染'},...cameras];
+function showAssemblyPlate(i){
+ const c=plates[i];
+ pop(c.view,true);dialog.classList.add('concept-lightbox');
+ const full=make('div','concept-full');
+ full.append(photo(c.img,c.view));content.append(full);
+ const row=make('div','gallery-pager'),step=n=>showAssemblyPlate((i+n+plates.length)%plates.length);
+ const prev=btn('← 上一张',()=>step(-1)),next=btn('下一张 →',()=>step(1));
+ prev.id='conceptPrev';next.id='conceptNext';
+ row.append(prev,make('span','small',(i+1)+' / '+plates.length),next);content.append(row)
+}
+el('compareConcept').onclick=()=>showAssemblyPlate(0);
+el('compareRender').onclick=()=>showAssemblyPlate(1);
+el('enlargeRoom').onclick=()=>showAssemblyPlate(plates.findIndex(c=>c.name===activeRoom));
 function thumb(m,caption){
  const b=btn('',()=>showModel(m));b.append(photo(m.img,m.name));b.setAttribute('aria-label','查看'+m.name);b.title=m.name;
  if(caption){const name=document.createElement('b'),n=document.createElement('small');name.textContent=m.name;n.textContent=m.id+'　'+m.room;b.append(name,n)}
@@ -688,13 +711,20 @@ function library(){
 }
 el('allModels').onclick=library;
 function room(name){
- mark('rooms','room',name);pic('roomImage',rooms[name][0]);el('roomImage').alt=name+'分组试排';
- set('roomNote',rooms[name][1]);const ms=d.library.filter(m=>m.room===name);
- set('roomCaption',name+'　'+ms.length+' 件主件');el('thumbs').replaceChildren(...ms.map(m=>thumb(m,false)));
+ const camera=cameras.find(c=>c.name===name);
+ activeRoom=name;mark('rooms','room',name);
+ el('planPair').hidden=!!camera;el('roomScene').hidden=!camera;
+ set('roomNote',roomNotes[name]);
+ if(!camera)return;
+ pic('roomImage',camera.img);el('roomImage').alt=camera.view;
+ const ms=d.library.filter(m=>m.room===name);
+ set('roomCaption',camera.view);set('roomDetail',ms.length?ms.length+' 件主件':'Blender 渲染');
+ el('thumbs').hidden=!ms.length;el('thumbs').replaceChildren(...ms.map(m=>thumb(m,false)));
 }
 listen('[data-room]','room',room);
 function initMap(){
  el('map').innerHTML=d.svg;
+ set('routeLength',d.motion.metres);set('tableGap',d.motion.table_cm);
  // Draw the track once. Vary its stroke offset using distance travelled, not elapsed time.
  const poly=d.route.map(p=>p[0]+','+p[1]).join(' ');
  el('route').setAttribute('points',poly);el('progress').setAttribute('points',poly);
@@ -708,7 +738,7 @@ for(let i=1;i<trackTimes.length;i++){
  distances.push(distances[i-1]+Math.hypot(b[0]-a[0],b[1]-a[1]))
 }
 const trackLength=distances.at(-1);
-const landmarks=[[0,'入户玄关',0],[6,'阅读角',6],[9.3,'绕过桌尾',6],[12.4,'咖啡柜',6],[14.1,'健身区',6],[18,'餐桌与花束',18],[23.3,'岛台与窗景',18],[27.1,'走向后院',18],[28.4,'穿过玻璃门',32],[29.8,'后院',32]];
+const landmarks=[[0,'入户玄关',0],[6,'阅读角',6],[9.3,'绕过桌尾',6],[10.7,'楼梯与电梯',11],[12.5,'咖啡柜',11],[13.8,'健身房',14],[16.6,'转向餐桌',14],[18,'餐桌与花束',18],[23.3,'岛台与窗景',18],[27.1,'走向后院',18],[28.4,'穿过玻璃门',32],[29.8,'后院',32]];
 let routeRAF=0,lastStamp='',activeLandmark=-1,routeDragging=false,wasRunning=false,resumeOnClose=false;
 walk.muted=true;walk.poster=url('poster');routeSeek.max=walkSeconds;
 function path(time){
@@ -791,7 +821,7 @@ dialog.addEventListener('close',()=>{
 });
 el('lighting').onclick=()=>{
  pop('餐桌机位的渲染测试');
- content.innerHTML='<div class="art pair low"><figure><div><img id="base" alt="灰模分镜"></div><figcaption>灰模预演</figcaption></figure><figure><div><img id="lit" alt="餐桌局部写实测试"></div><figcaption>Cycles 写实测试帧</figcaption></figure></div><p class="small" style="margin-top:16px">相机走到餐桌附近时，先用灰模看构图，再做短段渲染，检查灯管、玻璃和花瓣边缘的闪烁。两张画面取自同一路线的相近时刻。</p>';
+ content.innerHTML='<div class="art pair low"><figure><div><img id="base" alt="灰模分镜"></div><figcaption>灰模预演</figcaption></figure><figure><div><img id="lit" alt="餐桌局部写实测试"></div><figcaption>Cycles 写实测试帧</figcaption></figure></div><p class="small" style="margin-top:16px">相机走到餐桌附近时，先用灰模看构图，再做短段渲染，检查灯管、玻璃和花瓣边缘的闪烁。左右两张都是新路线第 18 秒的画面。</p>';
  pic('base','step18');pic('lit','still');
 };
 // These instructions summarize the working files. Only the original ImageGen prompts are verbatim.
@@ -800,9 +830,9 @@ const decisions=[
  ['先画清楼层和房间的关系','把 145 张截图按空间整理，选取 22 个关键视角。把画面中反复出现的门窗、楼梯和餐岛标出来，分别画出一层、地下客厅、书房夹层和二层的俯视图与室内概念图。','一层以楼梯和电梯相邻为准，玄关和健身房整体右移。入户门在底边中间，健身房占据右下角。地下层和夹层则用挑空客厅、栏板和楼梯的位置相互核对。','这是 AI 辅助绘制的概念方案。原片未拍全的墙线、尺寸和房间内部仍有推定。',''],
  ['先规定每张图负责什么','', '', '人物、宠物和临时杂物不进主件清单。全屋保留 74 项独立主件，25 项配套随件随主件处理。','generated'],
  ['把参考图做成能独立使用的模型','对换鞋凳、餐椅和豆袋椅，用 Pixal3D 生成三维初稿。其余 24 件在 Blender 中分件制作，逐件保留模型和材质。','我对照背面和侧面，检查轮廓、支点和连接关系。以餐椅为例，我保留软包的弧度，重做腿架，并用脚本验证四个脚套是否落在同一平面。','共 27 项独立模型和 13 项随件。页面里的宽、深、高是模型外包尺寸，根据画面估算。','models'],
- ['让每一件都可以单独改','按玄关、餐厨、阅读角、后院分别组装。每件家具保留独立定位点，同款椅子共用模型。','对照原片确认餐桌有一端由岛台承托。给两件模型分别定位，再对齐桌板和岛台的接口。复查落地、穿插和材质文件。','一层和后院有 27 项主件和 13 项配套随件。分区试排使用示意背景。','models'],
- ['让视线先于脚步转动','按真实步行顺序，从玄关绕过餐桌走到后院。固定焦距，相机的位置和看向的方向分开设置，过门和转身时保持连续。','先看灰模的转弯和过门。每 3 帧从 7 个高度向 24 个方向抽测距离。对桌花、玻璃和装饰树，再用带材质的小样检查闪烁。','灰模预演为 60 帧每秒，全长 36 秒。平面图随概念布局调整，入户至餐桌这一段重新标示了位置和方向。实际拍摄路径和穿模数据见原工程运镜复核页。','walk'],
- ['把预演和成片分开','先导出静音灰模预演，检查整条路线。确认运镜后，再沿同一路线渲染材质、灯光和反射。','先对照餐桌附近的测试帧，检查花瓣、花瓶和灯线。再沿原路线完成一层和后院的写实渲染、去闪、调色和声音设计。','一层与后院成片为 1080 × 1920，30 帧每秒，共 1080 帧。可在灰模预演和正式成片之间切换。','walk']
+ ['让每一件都可以单独改','按俯视图重新组装。入户门居中，右侧是健身房，左侧是阅读角。电梯紧挨楼梯，门朝向公共过道。每件家具保留独立定位点。','对照原片确认餐桌有一端由岛台承托。给两件模型分别定位，再对齐桌板和岛台的接口。复查落地、穿插和材质文件。','俯视渲染、各房间预览、全景和运镜都来自同一个 Blender 场景。墙线和尺寸由视频推定。','models'],
+ ['让视线先于脚步转动','按真实步行顺序，从玄关绕过餐桌走到后院。固定焦距，相机的位置和看向的方向分开设置，过门和转身时保持连续。','先看灰模的转弯和过门。每 3 帧从 7 个高度向 24 个方向抽测距离。对桌花、玻璃和装饰树，再用带材质的小样检查闪烁。','灰模预演为 60 帧每秒，全长 36 秒。平面图每秒读取 30 组相机位置和朝向，在相邻两帧之间插值。','walk'],
+ ['按同一机位对照灰模和渲染','先导出静音灰模预演，检查整条路线。确认运镜后，再沿同一路线渲染材质、灯光和反射。','先对照餐桌附近的测试帧，检查花瓣、花瓶和灯线。再沿原路线完成一层和后院的写实渲染、去闪、调色和声音设计。','一层与后院成片为 1080 × 1920，30 帧每秒，共 1080 帧。左侧是 Workbench 灰模，右侧是 Cycles 成片。两段视频按同一时间轴同步播放。','walk']
 ];
 el('directions').onclick=()=>{
  const [title,task,review,result,deep]=decisions[page];
@@ -819,19 +849,16 @@ el('directions').onclick=()=>{
   const boxFile=document.createElement('div');boxFile.className='chooseFile';
   const input=document.createElement('input');input.type='file';input.accept='video/mp4,video/webm,video/quicktime';input.hidden=true;
   const preview=btn('试播本地成片',()=>input.click());preview.className='textlink';
-  const help=document.createElement('span');help.className='small';help.textContent='仅本次打开有效，文件留在设备上。';
+  const help=document.createElement('span');help.className='small';help.textContent='选择同一运镜的 36 秒成片进行对照。文件仅在本机试播。';
   input.onchange=()=>{
    const f=input.files[0];if(!f)return;
-   if(previewURL)URL.revokeObjectURL(previewURL);
-   previewURL=URL.createObjectURL(f);d.files.final=previewURL;film.dataset.key='';
-   close();chooseFilm('final');
+   continueTour=false;close();replaceTour(f);
   };
   boxFile.append(preview,input,help);box.append(boxFile);
  }
 };
 
 const film=el('film');
-let currentMovie=d.files.final?'final':'walk';
 const mediaCache={};
 let previewURL=null;
 function filmSrc(k){
@@ -846,37 +873,183 @@ function filmSrc(k){
  }
  return mediaCache[k]
 }
-function play(){
- if(page!==lastPage)return;
- film.play().catch(err=>{if(err.name!=='AbortError'&&err.name!=='NotSupportedError'){el('videoError').hidden=false;set('videoError','点击视频上的播放按钮即可开始。')}})
+// Chapter 07. Drive the 60 fps Workbench preview with the render's media time.
+const clay=el('filmClay'),tourSeek=el('tourSeek'),tourHits=all('.tour-hit');
+const filmTitle=el('movieLabel').textContent,filmCopy=el('movieInfo').textContent;
+const stopTimes=all('[data-seek]').map(b=>Number(b.dataset.seek));
+let clockFilm=film,paired=false,failedGray=false,failedRender=false;
+let tourRAF=0,tourToken=0,tourDragging=false,resumeTour=false,continueTour=false;
+let lastTourSecond=-1;
+function tourMessage(text=''){
+ set('videoError',text);el('videoError').hidden=!text
 }
-function chooseFilm(key){
- currentMovie=key;el('moviePick').hidden=!d.files.final;mark('moviePick','movie',key);
- el('movieStops').hidden=key!=='walk'&&!!previewURL;el('videoError').hidden=true;
- set('movieLabel',key==='walk'?'一层与后院的灰模预演':'一层与后院的正式成片');
- set('movieInfo',key==='walk'?'用灰模检查整条路线，观察转身、绕桌和穿过玻璃门时的节奏。':'沿刚才的相机路线，用 Blender 渲染灯光、材质和反射。全程 36 秒，一镜到底。');
- if(!panel.hidden)notes();
- if(film.dataset.key!==key){film.dataset.key=key;film.poster=url(key==='walk'?'poster':'finalPoster');film.src=filmSrc(key)}
- film.currentTime=0;play();
+function paintTour(time=clockFilm.currentTime){
+ const len=Number.isFinite(clockFilm.duration)?clockFilm.duration:walkSeconds;
+ const t=Math.min(len,Math.max(time,0));
+ tourSeek.max=len;
+ if(!tourDragging)tourSeek.value=t;
+ tourSeek.style.setProperty('--played',100*t/len+'%');
+ if(Math.floor(t)===lastTourSecond)return;
+ lastTourSecond=Math.floor(t);
+ const stamp=mediaTime(t),end=mediaTime(Math.round(len));
+ set('tourTime',stamp);set('tourLength',end);
+ tourSeek.setAttribute('aria-valuetext',stamp+' / '+end);
+ mark('movieStops','seek',stopTimes.findLast(x=>x<=t))
 }
-film.addEventListener('error',()=>{
- if(currentMovie==='final'){chooseFilm('walk');set('videoError','成片无法解码，已切回灰模预演。')}
- else set('videoError','当前浏览器无法播放这段视频，请在支持 MP4 的浏览器中打开。');
- el('videoError').hidden=false
+function tourButtons(){
+ const paused=clockFilm.paused||clockFilm.ended;
+ const label=paused?(clockFilm.ended?'重播':'播放'):'暂停',action=(paired?'同步':'')+label;
+ set('tourAction',label);
+ for(const node of [el('tourToggle'),...tourHits])node.setAttribute('aria-label',action);
+ el('tourGlyph').setAttribute('d',paused?'M6 3L21 12 6 21Z':'M5 4H10V20H5Z M14 4H19V20H14Z');
+ const muted=film.muted,txt=muted?'开启成片声音':'关闭成片声音';
+ el('tourSound').title=txt;el('tourSound').setAttribute('aria-label',txt);
+ el('tourSoundGlyph').setAttribute('d',muted?'m16 10 5 5m0-5-5 5':'M16 9a4.3 4.3 0 0 1 0 6M19 5.5a9 9 0 0 1 0 13')
+}
+function alignClay(exact=false){
+ if(!paired||clay.seeking||!clay.readyState||!film.readyState)return;
+ const diff=film.currentTime-clay.currentTime;
+ // Exact alignment on a pause or seek. Correct small clock drift without stuttering.
+ if(Math.abs(diff)>(exact ? .008 : .085))clay.currentTime=film.currentTime;
+ const rate=exact||Math.abs(diff)<.022?1:diff>0?1.045:.955;
+ if(Math.abs(clay.playbackRate-rate)>.001)clay.playbackRate=rate
+}
+function tickTour(){
+ tourRAF=0;
+ if(page!==lastPage||clockFilm.paused||clockFilm.ended)return;
+ if(!tourDragging&&!clockFilm.seeking){alignClay();paintTour()}
+ tourRAF=requestAnimationFrame(tickTour)
+}
+function pauseTour(){
+ tourToken++;cancelAnimationFrame(tourRAF);tourRAF=0;
+ film.pause();clay.pause();alignClay(true);paintTour();tourButtons()
+}
+function seekTour(t){
+ const time=Math.min(Number(t),Number(tourSeek.max));
+ clockFilm.currentTime=time;
+ if(paired){clay.playbackRate=1;clay.currentTime=time}
+ paintTour(time)
+}
+function playTour(t){
+ if(page!==lastPage||dialog.open)return;
+ if(t!==undefined||clockFilm.ended)seekTour(t??0);
+ const token=++tourToken;
+ const starts=[clockFilm.play()];
+ if(paired)starts.push(clay.play());
+ tourButtons();
+ Promise.all(starts).then(()=>{
+  if(token!==tourToken||page!==lastPage)return;
+  alignClay(true);tourMessage()
+ }).catch(err=>{
+  if(token!==tourToken||err.name==='AbortError'||err.name==='NotSupportedError')return;
+  pauseTour();tourMessage('点击任一画面继续播放。')
+ })
+}
+function toggleTour(){
+ if(clockFilm.paused||clockFilm.ended)playTour();else pauseTour()
+}
+function showTour(){
+ pauseTour();tourMessage();
+ const render=!!(previewURL||d.files.final)&&!failedRender;
+ clockFilm=render?film:clay;
+ paired=render&&!failedGray;
+ el('renderView').hidden=!render;el('clayView').hidden=failedGray;
+ el('tourPair').classList.toggle('solo',!paired);
+ el('movieStops').hidden=!!previewURL;el('restoreFinal').hidden=!previewURL;
+ el('tourSound').hidden=!render;
+ set('engineName',previewURL?'本地试播':'Cycles');
+ set('movieLabel',paired?filmTitle:render?'一层与后院的渲染成片':'一层与后院的灰模预演');
+ set('movieInfo',paired&&!previewURL?filmCopy:render?'从玄关到后院，沿着同一条路线观察材质和光影。':'沿着相机路线，检查转身、绕桌和过门的节奏。');
+ if(!failedGray&&!clay.hasAttribute('src')){
+  clay.poster=url('poster');clay.src=filmSrc('walk');clay.preload='auto'
+ }
+ if(render){
+  const src=previewURL||filmSrc('final');
+  if(film.getAttribute('src')!==src){
+   film.poster=previewURL?'':url('finalPoster');film.preload='auto';film.src=src;film.load()
+  }
+ }
+ lastTourSecond=-1;
+ if(failedGray&&!render){tourMessage('视频无法解码，请使用支持 MP4 的浏览器。');return}
+ playTour(0)
+}
+function replaceTour(file){
+ const previous=previewURL;
+ previewURL=file?URL.createObjectURL(file):null;
+ failedRender=false;showTour();
+ if(previous)URL.revokeObjectURL(previous)
+}
+function leaveTour(){
+ continueTour=tourDragging=resumeTour=false;
+ pauseTour()
+}
+for(const v of [film,clay]){
+ v.addEventListener('playing',()=>{
+  if(page!==lastPage||dialog.open){v.pause();return}
+  if(v!==clockFilm)return;
+  if(paired&&clay.paused&&!clay.ended)clay.play().catch(()=>{});
+  cancelAnimationFrame(tourRAF);tickTour();tourButtons()
+ });
+ v.addEventListener('waiting',()=>{if(v===film&&paired&&!film.seeking)clay.pause()});
+ v.addEventListener('pause',()=>{
+  if(v!==clockFilm||!v.paused||page!==lastPage)return;
+  if(paired)clay.pause();
+  if(!tourDragging)alignClay(true);
+  paintTour();tourButtons()
+ });
+ v.addEventListener('ended',()=>{if(v===clockFilm&&v.ended)pauseTour()});
+ v.addEventListener('seeked',()=>{
+  if(page!==lastPage||tourDragging)return;
+  if(v===clockFilm){alignClay(true);paintTour()}
+ });
+ v.addEventListener('loadedmetadata',()=>{
+  if(v!==clockFilm||page!==lastPage)return;
+  if(previewURL&&paired&&Math.abs(v.duration-walkSeconds)>.12){
+   paired=false;clay.pause();el('clayView').hidden=true;el('tourPair').classList.add('solo');
+   set('movieLabel','本地成片试播');set('movieInfo','这段视频与灰模时长不同，已单独播放。')
+  }
+  lastTourSecond=-1;paintTour()
+ });
+ v.addEventListener('error',()=>{
+  if(v===film)failedRender=true;else failedGray=true;
+  if(page===lastPage){showTour();if(!failedGray||!failedRender)tourMessage(v===film?'成片暂时无法播放，已显示灰模。':'灰模暂时无法播放，已显示成片。')}
+ })
+}
+film.addEventListener('volumechange',tourButtons);
+el('tourToggle').onclick=toggleTour;
+tourHits.forEach(hit=>hit.onclick=toggleTour);
+el('tourSound').onclick=()=>{film.muted=!film.muted;tourButtons();el('tourSound').blur()};
+el('again').onclick=()=>{playTour(0);el('again').blur()};
+el('restoreFinal').onclick=()=>replaceTour(null);
+listen('[data-seek]','seek',t=>playTour(Number(t)));
+tourSeek.addEventListener('pointerdown',e=>{
+ if(!e.isPrimary||e.button!==0)return;
+ tourDragging=true;resumeTour=!clockFilm.paused;pauseTour()
 });
-film.onplaying=()=>el('videoError').hidden=true;
-film.ontimeupdate=()=>{const t=film.currentTime;mark('movieStops','seek',t<6?0:t<18?6:t<28?18:28)};
-listen('[data-movie]','movie',chooseFilm);
-listen('[data-seek]','seek',t=>{film.currentTime=Number(t);play()});
-el('again').onclick=()=>{film.currentTime=0;play()};
+tourSeek.oninput=()=>seekTour(tourSeek.valueAsNumber);
+function releaseTourSeek(){
+ if(!tourDragging)return;
+ tourDragging=false;
+ if(resumeTour&&clockFilm.currentTime<Number(tourSeek.max))playTour();
+ resumeTour=false
+}
+for(const e of ['pointerup','pointercancel','blur'])window.addEventListener(e,releaseTourSeek);
+dialog.addEventListener('close',()=>{
+ if(page===lastPage&&!dialog.open){
+  if(continueTour)playTour();
+  // Space should control the comparison again after inspecting the project notes.
+  el('tourToggle').focus({preventScroll:true})
+ }
+ continueTour=false
+});
 function notes(){
  const n=d.notes[page],out=el('speechText');out.replaceChildren();
  const time=document.createElement('small');time.textContent=n.start+' – '+n.end;
  const h=document.createElement('h3');h.textContent=n.head;
- const c=document.createElement('p');c.className='cue';c.textContent=page===lastPage&&currentMovie==='walk'?'正在播放灰模预演。可切换到正式成片。':n.cue;
+ const c=document.createElement('p');c.className='cue';c.textContent=page===lastPage&&clockFilm===clay?'正在播放新版灰模预演。':n.cue;
  out.append(time,h,c);
  for(let [i,s] of n.paragraphs.entries()){
-  const p=document.createElement('p');p.textContent=page===lastPage&&i===0&&currentMovie==='walk'?'这里是同一条路线的灰模预演，全程三十六秒。':s;
+  const p=document.createElement('p');p.textContent=page===lastPage&&i===0&&clockFilm===clay?'这里是同一条路线的灰模预演，全程三十六秒。':s;
   out.append(p)
  }
  const f=document.createElement('div');f.className='foot';const prev=btn('← 上一段',()=>go(page-1));prev.disabled=page===0;
@@ -893,7 +1066,7 @@ const navs=sections.map((s,i)=>{
 });
 function go(i){
  if(i<0||i>=sections.length)return;
- if(page===lastPage&&i!==lastPage)film.pause();
+ if(page===lastPage&&i!==lastPage)leaveTour();
  if(page===routePage&&i!==routePage)leaveWalk();
  if(page===3&&i!==3)releaseLayer();
  if(i!==0){scrubbing=false;resumeAfterSeek=false;original.pause()}
@@ -904,9 +1077,10 @@ function go(i){
  set('count',pad(i+1)+' / '+pad(sections.length));
  if(i===0&&!original.hasAttribute('src'))startSource();
  if(i===1)showLevel();
+ if(i===4)room('俯视对照');
  if(i===2){if(!galleryCards.length)initGallery();refRail.update()}
  if(i===routePage)playWalk(true);
- if(i===lastPage)chooseFilm(currentMovie);
+ if(i===lastPage)showTour();
  if(!panel.hidden)notes();
  if(i===3){
   if(!modelCards.length)initModels();
@@ -919,7 +1093,7 @@ function go(i){
 function atHash(){go(Math.max(0,sections.findIndex(s=>s.id===location.hash.slice(1))))}
 window.onhashchange=atHash;
 function reset(){
- chosen=0;example='G020';gallery.scrollTop=0;if(modelCards.length){setLargeTiles(false);filterModels('全部')}room('餐厨');go(0);original.muted=true;startSource(true)
+ chosen=0;example='G020';gallery.scrollTop=0;if(modelCards.length){setLargeTiles(false);filterModels('全部')}go(0);original.muted=true;startSource(true)
 }
 el('home').onclick=reset;el('prev').onclick=()=>go(page-1);
 el('next').onclick=()=>page===lastPage?reset():go(page+1);
@@ -946,7 +1120,7 @@ document.addEventListener('keydown',e=>{
  if(dialog.open||e.metaKey||e.altKey||e.ctrlKey||e.target.tagName==='VIDEO')return;
  if(page===2&&refRail.onKey(e))return;
  if(page===3&&modelRail.onKey(e))return;
- if((e.target===seek||e.target===routeSeek)&&['Home','End','PageUp','PageDown'].includes(e.key))return;
+ if((e.target===seek||e.target===routeSeek||e.target===tourSeek)&&['Home','End','PageUp','PageDown'].includes(e.key))return;
  if(e.target.tagName==='INPUT'&&e.key.startsWith('Arrow'))return;
  if(e.key==='Escape'&&!panel.hidden){toggleSpeech(false);return}
  if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(page+1)}
@@ -956,10 +1130,10 @@ document.addEventListener('keydown',e=>{
  if(e.key===' '&&page===0&&!e.repeat&&!['sourceRestart','sourceSound','full','resources','speech','directions','closeScript'].includes(e.target.id)){e.preventDefault();toggleSource()}
  if(page===1&&/^[0-4]$/.test(e.key))showLevel(Number(e.key)-1);
  if(e.key===' '&&page===routePage&&!e.repeat&&e.target.id!=='routeRestart'){e.preventDefault();toggleWalk()}
- if(e.key===' '&&page===lastPage){e.preventDefault();film.paused?play():film.pause()}
+ if(e.key===' '&&page===lastPage&&!e.repeat&&!['again','tourSound','full','resources','speech','directions','closeScript','restoreFinal'].includes(e.target.id)){e.preventDefault();toggleTour()}
  if(e.key.toLowerCase()==='n')toggleSpeech(panel.hidden);
  if(e.key.toLowerCase()==='f')full();
 });
 all('input[type=range]').forEach(range=>range.addEventListener('pointerup',()=>range.blur()));
-initMap();initLevels();buildSpots();room('餐厨');path(0);atHash();
+initMap();initLevels();buildSpots();path(0);atHash();
 })();

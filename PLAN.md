@@ -2,19 +2,20 @@
 
 **项目目标**　以 @ni尤珍 的《270平叠墅｜今天用roomtour看我家》为参考，在 Blender 中逐件还原家具、软装和建筑空间，交付可编辑的全屋工程、独立资产库和接近实拍观感的 4K 漫游视频。
 
-**当前进度**　已核对 145 帧和 22 个关键机位，完成[家具与装饰图册](catalog/index.html)。[一层与后院 27 项主件](catalog/models.html)已出第一版，并已组装成[一层连续漫游工程](renders/ground-walk/一层连续漫游.blend)。全屋白模、地下与夹层、二层资产和跨层运镜待制作。
+**当前进度**　已核对 145 帧和 22 个关键机位，完成[家具与装饰图册](catalog/index.html)。[一层与后院 27 项主件](catalog/models.html)已出第一版，并已按修订俯视图完成[一层与后院的重新组装](renders/ground-walk-v2/一层连续漫游.blend)。全屋白模、地下与夹层、二层资产和跨层运镜待制作。
 
 **图生 3D 统一使用本地 Pixal3D 4K**。全部楼层沿用这一选型，包括次要家具和装饰品。停用 FLiTo 4 步，不再用于试形、批处理或备用生成。建筑、规则硬表面、结构校正和材质精修继续在 Blender 中完成。4K 指 AI 模型输出的 4096 × 4096 贴图，视频分辨率另行设定。
 
 ### 一层与后院 · Room Tour
 
-**[播放配乐标注版](renders/ground-walk/一层-RoomTour.mp4) · [播放无字幕环境声版](renders/ground-walk/一层-无字幕环境声.mp4) · [视频与同步路线图](renders/ground-walk/index.html)**
+**[播放配乐标注版](renders/ground-walk-v2/一层-RoomTour.mp4) · [播放无字幕环境声版](renders/ground-walk-v2/一层-无字幕环境声.mp4) · [视频与同步路线图](renders/ground-walk-v2/index.html)**
 
-一层成片按参考截帧画幅输出 1080 × 1920、30 fps、36 秒。全程使用单台摄影机，保持走位、朝向与曝光连续。按已确认的灰模路线完成本机 Cycles 渲染、相邻帧去闪、连续调色及声音设计。全屋正式交付的 4K 目标保持不变。
+对照[一层概念图](villa-concept/方案A/原片层级校准稿/01-一层与后院俯视-修订.png)与[组装俯视渲染](renders/ground-walk-v2/组装/plan.jpg)，入户门在底边中央，阅读角在左下，健身房占据右下角，电梯紧挨楼梯。按这一布局重新设置相机走位和朝向，并完成灰模、九组全景和全片渲染。可在[组装页](index.html#assembly)查看同一场景的各个角度。
 
-- [新版灰模](renders/ground-walk/一层-连续运镜-60帧.mp4)长 36 秒，720 × 1280，60 fps。沿玄关 → 阅读角 → 餐桌旁过道 → 咖啡柜 → 镜墙健身区 → 餐桌与岛台 → 后院，行进约 19.4 米。[复核页](renders/ground-walk/index.html)支持同步平面图、切换版本、半速和逐帧查看。
-- [工程检查](renders/ground-walk/path-check.json)与[预演检查](renders/ground-walk/preview-check.json)记录走位、通行余量和 8 段画面的亮度变化。实际灯光、材质、反射和细叶另用 Cycles 测试。[花束同机位对照](renders/ground-walk/花束-同机位去闪对照.mp4)采用同一段初版运镜、同一裁切和播放速度。
-- [新版写实小样](renders/ground-walk/餐桌-新路线写实测试.mp4)对应连续路线约第 18–20 秒。[成片检查](renders/ground-walk/成片检查.json)和[一层说明](renders/ground-walk/README.md)记录成片参数和复现步骤。
+- [灰模预演](renders/ground-walk-v2/一层-连续运镜-60帧.mp4)为 720 × 1280、60 fps。单台相机从玄关出发，经阅读角、餐桌旁过道、电梯厅、健身房门口、餐桌和岛台走向后院，行进约 23.5 米。
+- [组装检查](renders/ground-walk-v2/layout-check.json)和[路径检查](renders/ground-walk-v2/path-check.json)记录房间与家具位置、相机路线和抽测间距。尺寸由原片推定。
+- 一层成片为 1080 × 1920、30 fps、36 秒。[成片检查](renders/ground-walk-v2/成片检查.json)和[一层复排说明](renders/ground-walk-v2/README.md)记录了渲染与检查过程。全屋正式交付的 4K 目标保持不变。
+- [上一版漫游](renders/ground-walk/index.html)与[早期花束去闪对照](renders/ground-walk/花束-同机位去闪对照.mp4)单独保留，方便复查。
 
 ### 一层与后院 · 3D 资产初版
 
@@ -123,7 +124,8 @@ blenderhouse/
 ├── tools/tour/                     一层搭建、机位、渲染、声音与后期脚本
 ├── work/walk/                      连续漫游的逐帧原图和检查中间文件
 ├── renders/ground-tour/            旧分镜和初版场景存档
-└── renders/ground-walk/            一层连续漫游工程、成片、预演与检查记录
+├── renders/ground-walk/            初版漫游与测试帧
+└── renders/ground-walk-v2/         一层复排工程、俯视与全景、成片、预演与检查记录
 ```
 
 ## 6. 阶段交付与验收

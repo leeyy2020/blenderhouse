@@ -41,7 +41,7 @@ def tab(p):
  p.paragraph_format.tab_stops.add_tab_stop(Inches(6.5),WD_TAB_ALIGNMENT.RIGHT)
  p.add_run('\t')
 header=section.header.paragraphs[0];header.style='Running';header.add_run('北大 AI 创业训练营');tab(header);header.add_run('五分钟项目面试稿')
-footer=section.footer.paragraphs[0];footer.style='Running';footer.add_run('A 宅的 AI 三维创作手记');tab(footer)
+footer=section.footer.paragraphs[0];footer.style='Running';footer.add_run('叠墅漫游 · AI 三维创作手记');tab(footer)
 num=OxmlElement('w:fldSimple');num.set(qn('w:instr'),'PAGE');footer._p.append(num)
 def boldpart(txt,phrase):
  p=doc.add_paragraph()
@@ -50,7 +50,7 @@ def boldpart(txt,phrase):
  else:p.add_run(txt)
  return p
 doc.add_paragraph('走进视频，再拍一遍','Title')
-hints=['自己走进去，再拍一遍','楼梯和电梯挨在一起','那道缝，得留着','四分四十六秒','其余二十四项','先转头看一眼，脚才跟过去','带着第二段视频回来']
+hints=['自己走进去，再拍一遍','楼梯和电梯挨在一起','那道缝，得留着','四分四十六秒','楼梯和电梯就能同时入镜了','先转头看一眼，脚才跟过去','带着第二段视频回来']
 for i,row in enumerate(texts()):
  h=doc.add_paragraph(style='Heading 1')
  if i==4:h.paragraph_format.page_break_before=True;h.paragraph_format.space_before=Pt(0)

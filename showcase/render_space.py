@@ -2,13 +2,14 @@
 import bpy,os
 from pathlib import Path
 from mathutils import Vector
-P=Path(os.environ.get('OUTPUT',str(Path(__file__).resolve().parent/'media/space')))
-P.mkdir(exist_ok=True,parents=True)
 s=bpy.context.scene
 s.frame_set(98)
 s.timeline_markers.clear()
 s.animation_data_clear()
 v2='版本' in s and '复排' in s.name
+default_dir=Path(bpy.data.filepath).parent/'组装' if v2 else Path(__file__).resolve().parent/'media/space'
+P=Path(os.environ.get('OUTPUT',default_dir))
+P.mkdir(exist_ok=True,parents=True)
 if v2:
  # The apartment door is at rest for stills and 360s. Do not change the saved animation.
  hinge=bpy.data.objects['入户门 · 合页']
@@ -39,7 +40,7 @@ views={row['id']:row['camera'] for row in json.loads(Path(os.getenv('SPACE_VIEWS
 def render(key):
  s.render.filepath=str(P/(key+'.jpg'))
  bpy.ops.render.render(write_still=True)
-selected=os.getenv('VIEWS','wide,island,return,reading,plan').split(',')
+selected=os.getenv('VIEWS',','.join([*views,'plan']) if v2 else 'wide,island,return,reading,plan').split(',')
 for key in selected:
  if key=='plan':continue
  pos,target,lens,exposure,shift=views[key]
